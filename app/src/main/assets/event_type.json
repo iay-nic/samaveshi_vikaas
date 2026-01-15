@@ -1,0 +1,14 @@
+[
+  {
+    "Event_Code": "2",
+    "Event_Type": "Field",
+    "Event_Type_Hindi": "स्थल",
+    "Type": "Field"
+  },
+
+  {
+    "Event_Code": "1",
+    "Event_Type": "National",
+    "Event_Type_Hindi": "राष्ट्रीय",
+    "Type": "National"
+  }]

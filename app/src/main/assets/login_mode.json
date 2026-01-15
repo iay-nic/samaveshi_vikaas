@@ -1,0 +1,20 @@
+[
+  {
+    "Login_Code": "1",
+    "Login_Type": "Offline",
+    "Login_Type_Hindi": "ऑफलाइन",
+    "Type": "1"
+  },
+
+  {
+    "Login_Code": "2",
+    "Login_Type": "Online",
+    "Login_Type_Hindi": "ऑनलाइन",
+    "Type": "2"
+  },
+  {
+  "Login_Code": "3",
+  "Login_Type": "Both",
+  "Login_Type_Hindi": "दोनों",
+  "Type": "3"
+  }]

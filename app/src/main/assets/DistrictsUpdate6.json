@@ -1,0 +1,4436 @@
+[
+  {
+    "LGD_State_Code": "19",
+    "District_Code": "3215",
+    "LGD_District_Code": "303",
+    "District_Name": "24 PARGANAS (NORTH)"
+  },
+  {
+    "LGD_State_Code": "19",
+    "District_Code": "3216",
+    "LGD_District_Code": "304",
+    "District_Name": "24 PARGANAS SOUTH"
+  },
+  {
+    "LGD_State_Code": "36",
+    "District_Code": "3619",
+    "LGD_District_Code": "501",
+    "District_Name": "Adilabad"
+  },
+  {
+    "LGD_State_Code": "23",
+    "District_Code": "1751",
+    "LGD_District_Code": "667",
+    "District_Name": "AGAR-MALWA"
+  },
+  {
+    "LGD_State_Code": "9",
+    "District_Code": "3120",
+    "LGD_District_Code": "118",
+    "District_Name": "AGRA"
+  },
+  {
+    "LGD_State_Code": "24",
+    "District_Code": "1112",
+    "LGD_District_Code": "438",
+    "District_Name": "AHMADABAD"
+  },
+  {
+    "LGD_State_Code": "27",
+    "District_Code": "1809",
+    "LGD_District_Code": "466",
+    "District_Name": "AHMEDNAGAR"
+  },
+  {
+    "LGD_State_Code": "15",
+    "District_Code": "2201",
+    "LGD_District_Code": "261",
+    "District_Name": "AIZAWL"
+  },
+  {
+    "LGD_State_Code": "8",
+    "District_Code": "2721",
+    "LGD_District_Code": "86",
+    "District_Name": "AJMER"
+  },
+  {
+    "LGD_State_Code": "27",
+    "District_Code": "1823",
+    "LGD_District_Code": "467",
+    "District_Name": "AKOLA"
+  },
+  {
+    "LGD_State_Code": "32",
+    "District_Code": "1611",
+    "LGD_District_Code": "554",
+    "District_Name": "ALAPPUZHA"
+  },
+  {
+    "LGD_State_Code": "9",
+    "District_Code": "3118",
+    "LGD_District_Code": "119",
+    "District_Name": "ALIGARH"
+  },
+  {
+    "LGD_State_Code": "19",
+    "District_Code": "3220",
+    "LGD_District_Code": "664",
+    "District_Name": "ALIPURDUAR"
+  },
+  {
+    "LGD_State_Code": "23",
+    "District_Code": "1749",
+    "LGD_District_Code": "639",
+    "District_Name": "ALIRAJPUR"
+  },
+  {
+    "LGD_State_Code": "28",
+    "District_Code": "0214",
+    "LGD_District_Code": "745",
+    "District_Name": "ALLURI SITHARAMA RAJU"
+  },
+  {
+    "LGD_State_Code": "5",
+    "District_Code": "3507",
+    "LGD_District_Code": "45",
+    "District_Name": "ALMORA"
+  },
+  {
+    "LGD_State_Code": "8",
+    "District_Code": "2706",
+    "LGD_District_Code": "87",
+    "District_Name": "ALWAR"
+  },
+  {
+    "LGD_State_Code": "6",
+    "District_Code": "1201",
+    "LGD_District_Code": "58",
+    "District_Name": "AMBALA"
+  },
+  {
+    "LGD_State_Code": "9",
+    "District_Code": "3178",
+    "LGD_District_Code": "121",
+    "District_Name": "AMBEDKAR NAGAR"
+  },
+  {
+    "LGD_State_Code": "9",
+    "District_Code": "3181",
+    "LGD_District_Code": "640",
+    "District_Name": "AMETHI"
+  },
+  {
+    "LGD_State_Code": "27",
+    "District_Code": "1824",
+    "LGD_District_Code": "468",
+    "District_Name": "AMRAVATI"
+  },
+  {
+    "LGD_State_Code": "24",
+    "District_Code": "1105",
+    "LGD_District_Code": "439",
+    "District_Name": "AMRELI"
+  },
+  {
+    "LGD_State_Code": "3",
+    "District_Code": "2602",
+    "LGD_District_Code": "27",
+    "District_Name": "AMRITSAR"
+  },
+  {
+    "LGD_State_Code": "9",
+    "District_Code": "3167",
+    "LGD_District_Code": "154",
+    "District_Name": "AMROHA"
+  },
+  {
+    "LGD_State_Code": "28",
+    "District_Code": "0215",
+    "LGD_District_Code": "744",
+    "District_Name": "ANAKAPALLI"
+  },
+  {
+    "LGD_State_Code": "24",
+    "District_Code": "1122",
+    "LGD_District_Code": "440",
+    "District_Name": "ANAND"
+  },
+  {
+    "LGD_State_Code": "28",
+    "District_Code": "0212",
+    "LGD_District_Code": "502",
+    "District_Name": "ANANTAPUR"
+  },
+  {
+    "LGD_State_Code": "1",
+    "District_Code": "1406",
+    "LGD_District_Code": "1",
+    "District_Name": "ANANTNAG"
+  },
+  {
+    "LGD_State_Code": "21",
+    "District_Code": "2421",
+    "LGD_District_Code": "344",
+    "District_Name": "ANGUL"
+  },
+  {
+    "LGD_State_Code": "12",
+    "District_Code": "0317",
+    "LGD_District_Code": "628",
+    "District_Name": "ANJAW"
+  },
+  {
+    "LGD_State_Code": "28",
+    "District_Code": "0223",
+    "LGD_District_Code": "753",
+    "District_Name": "ANNAMAYYA"
+  },
+  {
+    "LGD_State_Code": "23",
+    "District_Code": "1746",
+    "LGD_District_Code": "390",
+    "District_Name": "ANUPPUR"
+  },
+  {
+    "LGD_State_Code": "10",
+    "District_Code": "0541",
+    "LGD_District_Code": "188",
+    "District_Name": "ARARIA"
+  },
+  {
+    "LGD_State_Code": "33",
+    "District_Code": "2931",
+    "LGD_District_Code": "610",
+    "District_Name": "ARIYALUR"
+  },
+  {
+    "LGD_State_Code": "24",
+    "District_Code": "1130",
+    "LGD_District_Code": "672",
+    "District_Name": "ARVALLI"
+  },
+  {
+    "LGD_State_Code": "10",
+    "District_Code": "0551",
+    "LGD_District_Code": "611",
+    "District_Name": "ARWAL"
+  },
+  {
+    "LGD_State_Code": "23",
+    "District_Code": "1748",
+    "LGD_District_Code": "391",
+    "District_Name": "ASHOK NAGAR"
+  },
+  {
+    "LGD_State_Code": "9",
+    "District_Code": "3169",
+    "LGD_District_Code": "122",
+    "District_Name": "AURAIYA"
+  },
+  {
+    "LGD_State_Code": "10",
+    "District_Code": "0505",
+    "LGD_District_Code": "189",
+    "District_Name": "AURANAGABAD"
+  },
+  {
+    "LGD_State_Code": "27",
+    "District_Code": "1815",
+    "LGD_District_Code": "469",
+    "District_Name": "AURANGABAD"
+  },
+  {
+    "LGD_State_Code": "9",
+    "District_Code": "3149",
+    "LGD_District_Code": "140",
+    "District_Name": "AYODHYA"
+  },
+  {
+    "LGD_State_Code": "9",
+    "District_Code": "3157",
+    "LGD_District_Code": "123",
+    "District_Name": "AZAMGARH"
+  },
+  {
+    "LGD_State_Code": "1",
+    "District_Code": "1404",
+    "LGD_District_Code": "2",
+    "District_Name": "BADGAM"
+  },
+  {
+    "LGD_State_Code": "29",
+    "District_Code": "1501",
+    "LGD_District_Code": "524",
+    "District_Name": "BAGALKOTE"
+  },
+  {
+    "LGD_State_Code": "5",
+    "District_Code": "3512",
+    "LGD_District_Code": "46",
+    "District_Name": "BAGESHWAR"
+  },
+  {
+    "LGD_State_Code": "9",
+    "District_Code": "3165",
+    "LGD_District_Code": "124",
+    "District_Name": "BAGHPAT"
+  },
+  {
+    "LGD_State_Code": "9",
+    "District_Code": "3146",
+    "LGD_District_Code": "125",
+    "District_Name": "BAHRAICH"
+  },
+  {
+    "LGD_State_Code": "18",
+    "District_Code": "0433",
+    "LGD_District_Code": "739",
+    "District_Name": "BAJALI"
+  },
+  {
+    "LGD_State_Code": "18",
+    "District_Code": "0424",
+    "LGD_District_Code": "616",
+    "District_Name": "BAKSA"
+  },
+  {
+    "LGD_State_Code": "23",
+    "District_Code": "1738",
+    "LGD_District_Code": "392",
+    "District_Name": "BALAGHAT"
+  },
+  {
+    "LGD_State_Code": "21",
+    "District_Code": "2405",
+    "LGD_District_Code": "346",
+    "District_Name": "BALESHWAR"
+  },
+  {
+    "LGD_State_Code": "29",
+    "District_Code": "1505",
+    "LGD_District_Code": "528",
+    "District_Name": "BALLARI"
+  },
+  {
+    "LGD_State_Code": "9",
+    "District_Code": "3159",
+    "LGD_District_Code": "126",
+    "District_Name": "BALLIA"
+  },
+  {
+    "LGD_State_Code": "22",
+    "District_Code": "3322",
+    "LGD_District_Code": "646",
+    "District_Name": "BALOD"
+  },
+  {
+    "LGD_State_Code": "22",
+    "District_Code": "3319",
+    "LGD_District_Code": "644",
+    "District_Name": "BALODA BAZAR"
+  },
+  {
+    "LGD_State_Code": "22",
+    "District_Code": "3327",
+    "LGD_District_Code": "649",
+    "District_Name": "BALRAMPUR"
+  },
+  {
+    "LGD_State_Code": "9",
+    "District_Code": "3175",
+    "LGD_District_Code": "127",
+    "District_Name": "BALRAMPUR"
+  },
+  {
+    "LGD_State_Code": "24",
+    "District_Code": "1108",
+    "LGD_District_Code": "441",
+    "District_Name": "BANAS KANTHA"
+  },
+  {
+    "LGD_State_Code": "9",
+    "District_Code": "3142",
+    "LGD_District_Code": "128",
+    "District_Name": "BANDA"
+  },
+  {
+    "LGD_State_Code": "1",
+    "District_Code": "1419",
+    "LGD_District_Code": "623",
+    "District_Name": "BANDIPORA"
+  },
+  {
+    "LGD_State_Code": "10",
+    "District_Code": "0545",
+    "LGD_District_Code": "190",
+    "District_Name": "BANKA"
+  },
+  {
+    "LGD_State_Code": "19",
+    "District_Code": "3213",
+    "LGD_District_Code": "305",
+    "District_Name": "BANKURA"
+  },
+  {
+    "LGD_State_Code": "8",
+    "District_Code": "2728",
+    "LGD_District_Code": "88",
+    "District_Name": "BANSWARA"
+  },
+  {
+    "LGD_State_Code": "28",
+    "District_Code": "0219",
+    "LGD_District_Code": "750",
+    "District_Name": "BAPATLA"
+  },
+  {
+    "LGD_State_Code": "9",
+    "District_Code": "3148",
+    "LGD_District_Code": "129",
+    "District_Name": "BARABANKI"
+  },
+  {
+    "LGD_State_Code": "1",
+    "District_Code": "1402",
+    "LGD_District_Code": "3",
+    "District_Name": "BARAMULLA"
+  },
+  {
+    "LGD_State_Code": "8",
+    "District_Code": "2731",
+    "LGD_District_Code": "89",
+    "District_Name": "BARAN"
+  },
+  {
+    "LGD_State_Code": "9",
+    "District_Code": "3125",
+    "LGD_District_Code": "130",
+    "District_Name": "BAREILLY"
+  },
+  {
+    "LGD_State_Code": "21",
+    "District_Code": "2414",
+    "LGD_District_Code": "347",
+    "District_Name": "BARGARH"
+  },
+  {
+    "LGD_State_Code": "8",
+    "District_Code": "2717",
+    "LGD_District_Code": "90",
+    "District_Name": "BARMER"
+  },
+  {
+    "LGD_State_Code": "3",
+    "District_Code": "2621",
+    "LGD_District_Code": "605",
+    "District_Name": "BARNALA"
+  },
+  {
+    "LGD_State_Code": "18",
+    "District_Code": "0405",
+    "LGD_District_Code": "280",
+    "District_Name": "BARPETA"
+  },
+  {
+    "LGD_State_Code": "23",
+    "District_Code": "1742",
+    "LGD_District_Code": "393",
+    "District_Name": "BARWANI"
+  },
+  {
+    "LGD_State_Code": "22",
+    "District_Code": "3311",
+    "LGD_District_Code": "374",
+    "District_Name": "BASTAR"
+  },
+  {
+    "LGD_State_Code": "9",
+    "District_Code": "3153",
+    "LGD_District_Code": "131",
+    "District_Name": "BASTI"
+  },
+  {
+    "LGD_State_Code": "27",
+    "District_Code": "1818",
+    "LGD_District_Code": "470",
+    "District_Name": "BEED"
+  },
+  {
+    "LGD_State_Code": "10",
+    "District_Code": "0517",
+    "LGD_District_Code": "191",
+    "District_Name": "BEGUSARAI"
+  },
+  {
+    "LGD_State_Code": "29",
+    "District_Code": "1504",
+    "LGD_District_Code": "527",
+    "District_Name": "BELAGAVI"
+  },
+  {
+    "LGD_State_Code": "22",
+    "District_Code": "3321",
+    "LGD_District_Code": "650",
+    "District_Name": "BEMETARA"
+  },
+  {
+    "LGD_State_Code": "29",
+    "District_Code": "1502",
+    "LGD_District_Code": "525",
+    "District_Name": "BENGALURU"
+  },
+  {
+    "LGD_State_Code": "29",
+    "District_Code": "1503",
+    "LGD_District_Code": "526",
+    "District_Name": "BENGALURU RURAL"
+  },
+  {
+    "LGD_State_Code": "23",
+    "District_Code": "1731",
+    "LGD_District_Code": "394",
+    "District_Name": "BETUL"
+  },
+  {
+    "LGD_State_Code": "36",
+    "District_Code": "3630",
+    "LGD_District_Code": "690",
+    "District_Name": "Bhadradri Kothagudem"
+  },
+  {
+    "LGD_State_Code": "21",
+    "District_Code": "2417",
+    "LGD_District_Code": "348",
+    "District_Name": "BHADRAK"
+  },
+  {
+    "LGD_State_Code": "10",
+    "District_Code": "0527",
+    "LGD_District_Code": "192",
+    "District_Name": "BHAGALPUR"
+  },
+  {
+    "LGD_State_Code": "27",
+    "District_Code": "1828",
+    "LGD_District_Code": "471",
+    "District_Name": "BHANDARA"
+  },
+  {
+    "LGD_State_Code": "8",
+    "District_Code": "2707",
+    "LGD_District_Code": "91",
+    "District_Name": "BHARATPUR"
+  },
+  {
+    "LGD_State_Code": "24",
+    "District_Code": "1116",
+    "LGD_District_Code": "442",
+    "District_Name": "BHARUCH"
+  },
+  {
+    "LGD_State_Code": "3",
+    "District_Code": "2611",
+    "LGD_District_Code": "28",
+    "District_Name": "BHATINDA"
+  },
+  {
+    "LGD_State_Code": "24",
+    "District_Code": "1104",
+    "LGD_District_Code": "443",
+    "District_Name": "BHAVNAGAR"
+  },
+  {
+    "LGD_State_Code": "8",
+    "District_Code": "2724",
+    "LGD_District_Code": "92",
+    "District_Name": "BHILWARA"
+  },
+  {
+    "LGD_State_Code": "23",
+    "District_Code": "1702",
+    "LGD_District_Code": "395",
+    "District_Name": "BHIND"
+  },
+  {
+    "LGD_State_Code": "6",
+    "District_Code": "1213",
+    "LGD_District_Code": "59",
+    "District_Name": "BHIWANI"
+  },
+  {
+    "LGD_State_Code": "10",
+    "District_Code": "0503",
+    "LGD_District_Code": "193",
+    "District_Name": "BHOJPUR"
+  },
+  {
+    "LGD_State_Code": "23",
+    "District_Code": "1728",
+    "LGD_District_Code": "396",
+    "District_Name": "BHOPAL"
+  },
+  {
+    "LGD_State_Code": "29",
+    "District_Code": "1506",
+    "LGD_District_Code": "529",
+    "District_Name": "BIDAR"
+  },
+  {
+    "LGD_State_Code": "22",
+    "District_Code": "3317",
+    "LGD_District_Code": "636",
+    "District_Name": "BIJAPUR"
+  },
+  {
+    "LGD_State_Code": "9",
+    "District_Code": "3109",
+    "LGD_District_Code": "132",
+    "District_Name": "BIJNOR"
+  },
+  {
+    "LGD_State_Code": "8",
+    "District_Code": "2703",
+    "LGD_District_Code": "93",
+    "District_Name": "BIKANER"
+  },
+  {
+    "LGD_State_Code": "22",
+    "District_Code": "3301",
+    "LGD_District_Code": "375",
+    "District_Name": "BILASPUR"
+  },
+  {
+    "LGD_State_Code": "2",
+    "District_Code": "1301",
+    "LGD_District_Code": "15",
+    "District_Name": "BILASPUR"
+  },
+  {
+    "LGD_State_Code": "19",
+    "District_Code": "3203",
+    "LGD_District_Code": "307",
+    "District_Name": "BIRBHUM"
+  },
+  {
+    "LGD_State_Code": "14",
+    "District_Code": "2006",
+    "LGD_District_Code": "252",
+    "District_Name": "BISHNUPUR"
+  },
+  {
+    "LGD_State_Code": "18",
+    "District_Code": "0428",
+    "LGD_District_Code": "705",
+    "District_Name": "Biswanath"
+  },
+  {
+    "LGD_State_Code": "20",
+    "District_Code": "3420",
+    "LGD_District_Code": "322",
+    "District_Name": "BOKARO"
+  },
+  {
+    "LGD_State_Code": "21",
+    "District_Code": "2409",
+    "LGD_District_Code": "345",
+    "District_Name": "BOLANGIR"
+  },
+  {
+    "LGD_State_Code": "18",
+    "District_Code": "0403",
+    "LGD_District_Code": "281",
+    "District_Name": "BONGAIGAON"
+  },
+  {
+    "LGD_State_Code": "24",
+    "District_Code": "1128",
+    "LGD_District_Code": "676",
+    "District_Name": "Botad"
+  },
+  {
+    "LGD_State_Code": "21",
+    "District_Code": "2426",
+    "LGD_District_Code": "349",
+    "District_Name": "BOUDH"
+  },
+  {
+    "LGD_State_Code": "9",
+    "District_Code": "3124",
+    "LGD_District_Code": "133",
+    "District_Name": "BUDAUN"
+  },
+  {
+    "LGD_State_Code": "9",
+    "District_Code": "3117",
+    "LGD_District_Code": "134",
+    "District_Name": "BULANDSHAHR"
+  },
+  {
+    "LGD_State_Code": "27",
+    "District_Code": "1822",
+    "LGD_District_Code": "472",
+    "District_Name": "BULDHANA"
+  },
+  {
+    "LGD_State_Code": "8",
+    "District_Code": "2723",
+    "LGD_District_Code": "94",
+    "District_Name": "BUNDI"
+  },
+  {
+    "LGD_State_Code": "23",
+    "District_Code": "1747",
+    "LGD_District_Code": "397",
+    "District_Name": "BURHANPUR"
+  },
+  {
+    "LGD_State_Code": "10",
+    "District_Code": "0548",
+    "LGD_District_Code": "194",
+    "District_Name": "BUXAR"
+  },
+  {
+    "LGD_State_Code": "18",
+    "District_Code": "0423",
+    "LGD_District_Code": "282",
+    "District_Name": "CACHAR"
+  },
+  {
+    "LGD_State_Code": "29",
+    "District_Code": "1508",
+    "LGD_District_Code": "531",
+    "District_Name": "CHAMARAJA NAGARA"
+  },
+  {
+    "LGD_State_Code": "2",
+    "District_Code": "1302",
+    "LGD_District_Code": "16",
+    "District_Name": "CHAMBA"
+  },
+  {
+    "LGD_State_Code": "5",
+    "District_Code": "3504",
+    "LGD_District_Code": "47",
+    "District_Name": "CHAMOLI"
+  },
+  {
+    "LGD_State_Code": "5",
+    "District_Code": "3510",
+    "LGD_District_Code": "48",
+    "District_Name": "CHAMPAWAT"
+  },
+  {
+    "LGD_State_Code": "15",
+    "District_Code": "2206",
+    "LGD_District_Code": "262",
+    "District_Name": "CHAMPHAI"
+  },
+  {
+    "LGD_State_Code": "9",
+    "District_Code": "3171",
+    "LGD_District_Code": "135",
+    "District_Name": "CHANDAULI"
+  },
+  {
+    "LGD_State_Code": "14",
+    "District_Code": "2004",
+    "LGD_District_Code": "253",
+    "District_Name": "CHANDEL"
+  },
+  {
+    "LGD_State_Code": "27",
+    "District_Code": "1829",
+    "LGD_District_Code": "473",
+    "District_Name": "CHANDRAPUR"
+  },
+  {
+    "LGD_State_Code": "12",
+    "District_Code": "0310",
+    "LGD_District_Code": "229",
+    "District_Name": "CHANGLANG"
+  },
+  {
+    "LGD_State_Code": "18",
+    "District_Code": "0430",
+    "LGD_District_Code": "708",
+    "District_Name": "CHARAIDEO"
+  },
+  {
+    "LGD_State_Code": "6",
+    "District_Code": "1222",
+    "LGD_District_Code": "701",
+    "District_Name": "CHARKI DADRI"
+  },
+  {
+    "LGD_State_Code": "20",
+    "District_Code": "3417",
+    "LGD_District_Code": "323",
+    "District_Name": "CHATRA"
+  },
+  {
+    "LGD_State_Code": "33",
+    "District_Code": "2933",
+    "LGD_District_Code": "730",
+    "District_Name": "CHENGALPATTU"
+  },
+  {
+    "LGD_State_Code": "23",
+    "District_Code": "1708",
+    "LGD_District_Code": "398",
+    "District_Name": "CHHATARPUR"
+  },
+  {
+    "LGD_State_Code": "23",
+    "District_Code": "1736",
+    "LGD_District_Code": "399",
+    "District_Name": "CHHINDWARA"
+  },
+  {
+    "LGD_State_Code": "24",
+    "District_Code": "1129",
+    "LGD_District_Code": "668",
+    "District_Name": "Chhotaudepur"
+  },
+  {
+    "LGD_State_Code": "29",
+    "District_Code": "1528",
+    "LGD_District_Code": "630",
+    "District_Name": "CHIKKABALLAPURA"
+  },
+  {
+    "LGD_State_Code": "29",
+    "District_Code": "1509",
+    "LGD_District_Code": "532",
+    "District_Name": "CHIKKAMAGALURU"
+  },
+  {
+    "LGD_State_Code": "18",
+    "District_Code": "0425",
+    "LGD_District_Code": "612",
+    "District_Name": "CHIRANG"
+  },
+  {
+    "LGD_State_Code": "29",
+    "District_Code": "1510",
+    "LGD_District_Code": "533",
+    "District_Name": "CHITRADURGA"
+  },
+  {
+    "LGD_State_Code": "9",
+    "District_Code": "3177",
+    "LGD_District_Code": "136",
+    "District_Name": "CHITRAKOOT"
+  },
+  {
+    "LGD_State_Code": "28",
+    "District_Code": "0210",
+    "LGD_District_Code": "503",
+    "District_Name": "CHITTOOR"
+  },
+  {
+    "LGD_State_Code": "8",
+    "District_Code": "2729",
+    "LGD_District_Code": "95",
+    "District_Name": "CHITTORGARH"
+  },
+  {
+    "LGD_State_Code": "14",
+    "District_Code": "2003",
+    "LGD_District_Code": "254",
+    "District_Name": "CHURACHANDPUR"
+  },
+  {
+    "LGD_State_Code": "8",
+    "District_Code": "2704",
+    "LGD_District_Code": "96",
+    "District_Name": "CHURU"
+  },
+  {
+    "LGD_State_Code": "33",
+    "District_Code": "2911",
+    "LGD_District_Code": "569",
+    "District_Name": "COIMBATORE"
+  },
+  {
+    "LGD_State_Code": "19",
+    "District_Code": "3208",
+    "LGD_District_Code": "308",
+    "District_Name": "COOCHBEHAR"
+  },
+  {
+    "LGD_State_Code": "33",
+    "District_Code": "2903",
+    "LGD_District_Code": "570",
+    "District_Name": "CUDDALORE"
+  },
+  {
+    "LGD_State_Code": "28",
+    "District_Code": "0211",
+    "LGD_District_Code": "504",
+    "District_Name": "CUDDAPAH"
+  },
+  {
+    "LGD_State_Code": "21",
+    "District_Code": "2406",
+    "LGD_District_Code": "350",
+    "District_Name": "CUTTACK"
+  },
+  {
+    "LGD_State_Code": "38",
+    "District_Code": "0701",
+    "LGD_District_Code": "465",
+    "District_Name": "DADRA AND NAGAR HAVELI"
+  },
+  {
+    "LGD_State_Code": "29",
+    "District_Code": "1511",
+    "LGD_District_Code": "534",
+    "District_Name": "DAKSHINA KANNADA"
+  },
+  {
+    "LGD_State_Code": "25",
+    "District_Code": "0801",
+    "LGD_District_Code": "463",
+    "District_Name": "DAMAN"
+  },
+  {
+    "LGD_State_Code": "38",
+    "District_Code": "0702",
+    "LGD_District_Code": "463",
+    "District_Name": "DAMAN"
+  },
+  {
+    "LGD_State_Code": "23",
+    "District_Code": "1711",
+    "LGD_District_Code": "400",
+    "District_Name": "DAMOH"
+  },
+  {
+    "LGD_State_Code": "24",
+    "District_Code": "1119",
+    "LGD_District_Code": "444",
+    "District_Name": "DANG"
+  },
+  {
+    "LGD_State_Code": "22",
+    "District_Code": "3312",
+    "LGD_District_Code": "376",
+    "District_Name": "DANTEWADA"
+  },
+  {
+    "LGD_State_Code": "10",
+    "District_Code": "0519",
+    "LGD_District_Code": "195",
+    "District_Name": "DARBHANGA"
+  },
+  {
+    "LGD_State_Code": "19",
+    "District_Code": "3219",
+    "LGD_District_Code": "3219",
+    "District_Name": "Darjeeling Gorkha Hill Council (DGHC)"
+  },
+  {
+    "LGD_State_Code": "18",
+    "District_Code": "0408",
+    "LGD_District_Code": "283",
+    "District_Name": "DARRANG"
+  },
+  {
+    "LGD_State_Code": "23",
+    "District_Code": "1704",
+    "LGD_District_Code": "401",
+    "District_Name": "DATIA"
+  },
+  {
+    "LGD_State_Code": "8",
+    "District_Code": "2711",
+    "LGD_District_Code": "97",
+    "District_Name": "DAUSA"
+  },
+  {
+    "LGD_State_Code": "29",
+    "District_Code": "1512",
+    "LGD_District_Code": "535",
+    "District_Name": "DAVANAGERE"
+  },
+  {
+    "LGD_State_Code": "5",
+    "District_Code": "3502",
+    "LGD_District_Code": "49",
+    "District_Name": "DEHRADUN"
+  },
+  {
+    "LGD_State_Code": "21",
+    "District_Code": "2416",
+    "LGD_District_Code": "351",
+    "District_Name": "DEOGARH"
+  },
+  {
+    "LGD_State_Code": "20",
+    "District_Code": "3422",
+    "LGD_District_Code": "324",
+    "District_Name": "DEOGHAR"
+  },
+  {
+    "LGD_State_Code": "9",
+    "District_Code": "3155",
+    "LGD_District_Code": "137",
+    "District_Name": "DEORIA"
+  },
+  {
+    "LGD_State_Code": "24",
+    "District_Code": "1132",
+    "LGD_District_Code": "674",
+    "District_Name": "DEVBHUMI DWARKA"
+  },
+  {
+    "LGD_State_Code": "23",
+    "District_Code": "1720",
+    "LGD_District_Code": "402",
+    "District_Name": "DEWAS"
+  },
+  {
+    "LGD_State_Code": "16",
+    "District_Code": "3004",
+    "LGD_District_Code": "269",
+    "District_Name": "DHALAI"
+  },
+  {
+    "LGD_State_Code": "22",
+    "District_Code": "3309",
+    "LGD_District_Code": "377",
+    "District_Name": "DHAMTARI"
+  },
+  {
+    "LGD_State_Code": "20",
+    "District_Code": "3421",
+    "LGD_District_Code": "325",
+    "District_Name": "DHANBAD"
+  },
+  {
+    "LGD_State_Code": "23",
+    "District_Code": "1722",
+    "LGD_District_Code": "403",
+    "District_Name": "DHAR"
+  },
+  {
+    "LGD_State_Code": "33",
+    "District_Code": "2909",
+    "LGD_District_Code": "571",
+    "District_Name": "DHARMAPURI"
+  },
+  {
+    "LGD_State_Code": "29",
+    "District_Code": "1513",
+    "LGD_District_Code": "536",
+    "District_Name": "DHARWAR"
+  },
+  {
+    "LGD_State_Code": "18",
+    "District_Code": "0411",
+    "LGD_District_Code": "284",
+    "District_Name": "DHEMAJI"
+  },
+  {
+    "LGD_State_Code": "21",
+    "District_Code": "2407",
+    "LGD_District_Code": "352",
+    "District_Name": "DHENKANAL"
+  },
+  {
+    "LGD_State_Code": "8",
+    "District_Code": "2708",
+    "LGD_District_Code": "98",
+    "District_Name": "DHOLPUR"
+  },
+  {
+    "LGD_State_Code": "18",
+    "District_Code": "0401",
+    "LGD_District_Code": "285",
+    "District_Name": "DHUBRI"
+  },
+  {
+    "LGD_State_Code": "27",
+    "District_Code": "1807",
+    "LGD_District_Code": "474",
+    "District_Name": "DHULE"
+  },
+  {
+    "LGD_State_Code": "18",
+    "District_Code": "0417",
+    "LGD_District_Code": "286",
+    "District_Name": "DIBRUGARH"
+  },
+  {
+    "LGD_State_Code": "18",
+    "District_Code": "0420",
+    "LGD_District_Code": "299",
+    "District_Name": "Dima Hasao"
+  },
+  {
+    "LGD_State_Code": "13",
+    "District_Code": "2308",
+    "LGD_District_Code": "244",
+    "District_Name": "DIMAPUR"
+  },
+  {
+    "LGD_State_Code": "19",
+    "District_Code": "3217",
+    "LGD_District_Code": "310",
+    "District_Name": "DINAJPUR DAKSHIN"
+  },
+  {
+    "LGD_State_Code": "19",
+    "District_Code": "3218",
+    "LGD_District_Code": "311",
+    "District_Name": "DINAJPUR UTTAR"
+  },
+  {
+    "LGD_State_Code": "33",
+    "District_Code": "2922",
+    "LGD_District_Code": "572",
+    "District_Name": "DINDIGUL"
+  },
+  {
+    "LGD_State_Code": "23",
+    "District_Code": "1745",
+    "LGD_District_Code": "404",
+    "District_Name": "DINDORI"
+  },
+  {
+    "LGD_State_Code": "25",
+    "District_Code": "0802",
+    "LGD_District_Code": "464",
+    "District_Name": "DIU"
+  },
+  {
+    "LGD_State_Code": "38",
+    "District_Code": "0703",
+    "LGD_District_Code": "464",
+    "District_Name": "DIU"
+  },
+  {
+    "LGD_State_Code": "1",
+    "District_Code": "1409",
+    "LGD_District_Code": "4",
+    "District_Name": "DODA"
+  },
+  {
+    "LGD_State_Code": "24",
+    "District_Code": "1123",
+    "LGD_District_Code": "445",
+    "District_Name": "DOHAD"
+  },
+  {
+    "LGD_State_Code": "20",
+    "District_Code": "3411",
+    "LGD_District_Code": "326",
+    "District_Name": "DUMKA"
+  },
+  {
+    "LGD_State_Code": "8",
+    "District_Code": "2727",
+    "LGD_District_Code": "99",
+    "District_Name": "DUNGARPUR"
+  },
+  {
+    "LGD_State_Code": "22",
+    "District_Code": "3303",
+    "LGD_District_Code": "378",
+    "District_Name": "DURG"
+  },
+  {
+    "LGD_State_Code": "11",
+    "District_Code": "2802",
+    "LGD_District_Code": "225",
+    "District_Name": "EAST DISTRICT"
+  },
+  {
+    "LGD_State_Code": "17",
+    "District_Code": "2104",
+    "LGD_District_Code": "273",
+    "District_Name": "EAST GARO HILLS"
+  },
+  {
+    "LGD_State_Code": "28",
+    "District_Code": "0204",
+    "LGD_District_Code": "505",
+    "District_Name": "EAST GODAVARI"
+  },
+  {
+    "LGD_State_Code": "17",
+    "District_Code": "2108",
+    "LGD_District_Code": "657",
+    "District_Name": "East Jaintia Hills"
+  },
+  {
+    "LGD_State_Code": "12",
+    "District_Code": "0303",
+    "LGD_District_Code": "231",
+    "District_Name": "EAST KAMENG"
+  },
+  {
+    "LGD_State_Code": "17",
+    "District_Code": "2102",
+    "LGD_District_Code": "274",
+    "District_Name": "EAST KHASI HILLS"
+  },
+  {
+    "LGD_State_Code": "12",
+    "District_Code": "0307",
+    "LGD_District_Code": "232",
+    "District_Name": "EAST SIANG"
+  },
+  {
+    "LGD_State_Code": "20",
+    "District_Code": "3410",
+    "LGD_District_Code": "327",
+    "District_Name": "EAST SINGHBUM"
+  },
+  {
+    "LGD_State_Code": "28",
+    "District_Code": "0217",
+    "LGD_District_Code": "748",
+    "District_Name": "ELURU"
+  },
+  {
+    "LGD_State_Code": "32",
+    "District_Code": "1608",
+    "LGD_District_Code": "555",
+    "District_Name": "ERNAKULAM"
+  },
+  {
+    "LGD_State_Code": "33",
+    "District_Code": "2910",
+    "LGD_District_Code": "573",
+    "District_Name": "ERODE"
+  },
+  {
+    "LGD_State_Code": "9",
+    "District_Code": "3122",
+    "LGD_District_Code": "138",
+    "District_Name": "ETAH"
+  },
+  {
+    "LGD_State_Code": "9",
+    "District_Code": "3135",
+    "LGD_District_Code": "139",
+    "District_Name": "ETAWAH"
+  },
+  {
+    "LGD_State_Code": "6",
+    "District_Code": "1209",
+    "LGD_District_Code": "60",
+    "District_Name": "FARIDABAD"
+  },
+  {
+    "LGD_State_Code": "3",
+    "District_Code": "2612",
+    "LGD_District_Code": "29",
+    "District_Name": "FARIDKOT"
+  },
+  {
+    "LGD_State_Code": "9",
+    "District_Code": "3134",
+    "LGD_District_Code": "141",
+    "District_Name": "FARRUKHABAD"
+  },
+  {
+    "LGD_State_Code": "6",
+    "District_Code": "1218",
+    "LGD_District_Code": "61",
+    "District_Name": "FATEHABAD"
+  },
+  {
+    "LGD_State_Code": "3",
+    "District_Code": "2618",
+    "LGD_District_Code": "30",
+    "District_Name": "FATEHGARH SAHIB"
+  },
+  {
+    "LGD_State_Code": "9",
+    "District_Code": "3143",
+    "LGD_District_Code": "142",
+    "District_Name": "FATEHPUR"
+  },
+  {
+    "LGD_State_Code": "3",
+    "District_Code": "2623",
+    "LGD_District_Code": "651",
+    "District_Name": "Fazilka"
+  },
+  {
+    "LGD_State_Code": "3",
+    "District_Code": "2603",
+    "LGD_District_Code": "31",
+    "District_Name": "FEROZEPUR"
+  },
+  {
+    "LGD_State_Code": "9",
+    "District_Code": "3121",
+    "LGD_District_Code": "143",
+    "District_Name": "FIROZABAD"
+  },
+  {
+    "LGD_State_Code": "29",
+    "District_Code": "1514",
+    "LGD_District_Code": "537",
+    "District_Name": "GADAG"
+  },
+  {
+    "LGD_State_Code": "27",
+    "District_Code": "1830",
+    "LGD_District_Code": "475",
+    "District_Name": "GADCHIROLI"
+  },
+  {
+    "LGD_State_Code": "21",
+    "District_Code": "2424",
+    "LGD_District_Code": "353",
+    "District_Name": "GAJAPATI"
+  },
+  {
+    "LGD_State_Code": "1",
+    "District_Code": "1420",
+    "LGD_District_Code": "626",
+    "District_Name": "GANDERBAL"
+  },
+  {
+    "LGD_State_Code": "24",
+    "District_Code": "1111",
+    "LGD_District_Code": "446",
+    "District_Name": "GANDHINAGAR"
+  },
+  {
+    "LGD_State_Code": "21",
+    "District_Code": "2412",
+    "LGD_District_Code": "354",
+    "District_Name": "GANJAM"
+  },
+  {
+    "LGD_State_Code": "20",
+    "District_Code": "3407",
+    "LGD_District_Code": "328",
+    "District_Name": "GARHWA"
+  },
+  {
+    "LGD_State_Code": "22",
+    "District_Code": "3320",
+    "LGD_District_Code": "645",
+    "District_Name": "GARIYABAND"
+  },
+  {
+    "LGD_State_Code": "22",
+    "District_Code": "3328",
+    "LGD_District_Code": "734",
+    "District_Name": "GAURELA PENDRA MARWAHI"
+  },
+  {
+    "LGD_State_Code": "9",
+    "District_Code": "3164",
+    "LGD_District_Code": "144",
+    "District_Name": "GAUTAM BUDDHA NAGAR"
+  },
+  {
+    "LGD_State_Code": "10",
+    "District_Code": "0507",
+    "LGD_District_Code": "196",
+    "District_Name": "GAYA"
+  },
+  {
+    "LGD_State_Code": "9",
+    "District_Code": "3116",
+    "LGD_District_Code": "145",
+    "District_Name": "GHAZIABAD"
+  },
+  {
+    "LGD_State_Code": "9",
+    "District_Code": "3160",
+    "LGD_District_Code": "146",
+    "District_Name": "GHAZIPUR"
+  },
+  {
+    "LGD_State_Code": "24",
+    "District_Code": "1131",
+    "LGD_District_Code": "675",
+    "District_Name": "GIR SOMNATH"
+  },
+  {
+    "LGD_State_Code": "20",
+    "District_Code": "3419",
+    "LGD_District_Code": "329",
+    "District_Name": "GIRIDIH"
+  },
+  {
+    "LGD_State_Code": "18",
+    "District_Code": "0404",
+    "LGD_District_Code": "287",
+    "District_Name": "GOALPARA"
+  },
+  {
+    "LGD_State_Code": "20",
+    "District_Code": "3415",
+    "LGD_District_Code": "330",
+    "District_Name": "GODDA"
+  },
+  {
+    "LGD_State_Code": "18",
+    "District_Code": "0414",
+    "LGD_District_Code": "288",
+    "District_Name": "GOLAGHAT"
+  },
+  {
+    "LGD_State_Code": "16",
+    "District_Code": "3008",
+    "LGD_District_Code": "654",
+    "District_Name": "Gomati"
+  },
+  {
+    "LGD_State_Code": "9",
+    "District_Code": "3147",
+    "LGD_District_Code": "147",
+    "District_Name": "GONDA"
+  },
+  {
+    "LGD_State_Code": "27",
+    "District_Code": "1833",
+    "LGD_District_Code": "476",
+    "District_Name": "GONDIA"
+  },
+  {
+    "LGD_State_Code": "10",
+    "District_Code": "0511",
+    "LGD_District_Code": "197",
+    "District_Name": "GOPALGANJ"
+  },
+  {
+    "LGD_State_Code": "9",
+    "District_Code": "3154",
+    "LGD_District_Code": "148",
+    "District_Name": "GORAKHPUR"
+  },
+  {
+    "LGD_State_Code": "20",
+    "District_Code": "3403",
+    "LGD_District_Code": "331",
+    "District_Name": "GUMLA"
+  },
+  {
+    "LGD_State_Code": "23",
+    "District_Code": "1706",
+    "LGD_District_Code": "406",
+    "District_Name": "GUNA"
+  },
+  {
+    "LGD_State_Code": "28",
+    "District_Code": "0207",
+    "LGD_District_Code": "506",
+    "District_Name": "GUNTUR"
+  },
+  {
+    "LGD_State_Code": "3",
+    "District_Code": "2601",
+    "LGD_District_Code": "32",
+    "District_Name": "GURDASPUR"
+  },
+  {
+    "LGD_State_Code": "6",
+    "District_Code": "1210",
+    "LGD_District_Code": "62",
+    "District_Name": "GURUGRAM"
+  },
+  {
+    "LGD_State_Code": "23",
+    "District_Code": "1703",
+    "LGD_District_Code": "407",
+    "District_Name": "GWALIOR"
+  },
+  {
+    "LGD_State_Code": "18",
+    "District_Code": "0422",
+    "LGD_District_Code": "289",
+    "District_Name": "HAILAKANDI"
+  },
+  {
+    "LGD_State_Code": "2",
+    "District_Code": "1303",
+    "LGD_District_Code": "17",
+    "District_Name": "HAMIRPUR"
+  },
+  {
+    "LGD_State_Code": "9",
+    "District_Code": "3141",
+    "LGD_District_Code": "149",
+    "District_Name": "HAMIRPUR"
+  },
+  {
+    "LGD_State_Code": "36",
+    "District_Code": "3625",
+    "LGD_District_Code": "686",
+    "District_Name": "HANUMAKONDA"
+  },
+  {
+    "LGD_State_Code": "8",
+    "District_Code": "2702",
+    "LGD_District_Code": "101",
+    "District_Name": "HANUMANGARH"
+  },
+  {
+    "LGD_State_Code": "9",
+    "District_Code": "3182",
+    "LGD_District_Code": "661",
+    "District_Name": "HAPUR"
+  },
+  {
+    "LGD_State_Code": "23",
+    "District_Code": "1743",
+    "LGD_District_Code": "408",
+    "District_Name": "HARDA"
+  },
+  {
+    "LGD_State_Code": "9",
+    "District_Code": "3130",
+    "LGD_District_Code": "150",
+    "District_Name": "HARDOI"
+  },
+  {
+    "LGD_State_Code": "5",
+    "District_Code": "3503",
+    "LGD_District_Code": "50",
+    "District_Name": "HARIDWAR"
+  },
+  {
+    "LGD_State_Code": "29",
+    "District_Code": "1516",
+    "LGD_District_Code": "539",
+    "District_Name": "HASSAN"
+  },
+  {
+    "LGD_State_Code": "9",
+    "District_Code": "3166",
+    "LGD_District_Code": "163",
+    "District_Name": "HATHRAS"
+  },
+  {
+    "LGD_State_Code": "29",
+    "District_Code": "1517",
+    "LGD_District_Code": "540",
+    "District_Name": "HAVERI"
+  },
+  {
+    "LGD_State_Code": "20",
+    "District_Code": "3416",
+    "LGD_District_Code": "332",
+    "District_Name": "HAZARIBAGH"
+  },
+  {
+    "LGD_State_Code": "27",
+    "District_Code": "1834",
+    "LGD_District_Code": "477",
+    "District_Name": "HINGOLI"
+  },
+  {
+    "LGD_State_Code": "6",
+    "District_Code": "1215",
+    "LGD_District_Code": "63",
+    "District_Name": "HISAR"
+  },
+  {
+    "LGD_State_Code": "15",
+    "District_Code": "2209",
+    "LGD_District_Code": "726",
+    "District_Name": "HNAHTHIAL"
+  },
+  {
+    "LGD_State_Code": "18",
+    "District_Code": "0429",
+    "LGD_District_Code": "709",
+    "District_Name": "HOJAI"
+  },
+  {
+    "LGD_State_Code": "19",
+    "District_Code": "3206",
+    "LGD_District_Code": "312",
+    "District_Name": "HOOGHLY"
+  },
+  {
+    "LGD_State_Code": "23",
+    "District_Code": "1732",
+    "LGD_District_Code": "409",
+    "District_Name": "HOSHANGABAD"
+  },
+  {
+    "LGD_State_Code": "3",
+    "District_Code": "2607",
+    "LGD_District_Code": "33",
+    "District_Name": "HOSHIARPUR"
+  },
+  {
+    "LGD_State_Code": "19",
+    "District_Code": "3205",
+    "LGD_District_Code": "313",
+    "District_Name": "HOWRAH"
+  },
+  {
+    "LGD_State_Code": "32",
+    "District_Code": "1609",
+    "LGD_District_Code": "556",
+    "District_Name": "IDUKKI"
+  },
+  {
+    "LGD_State_Code": "14",
+    "District_Code": "2009",
+    "LGD_District_Code": "255",
+    "District_Name": "IMPHAL EAST"
+  },
+  {
+    "LGD_State_Code": "14",
+    "District_Code": "2007",
+    "LGD_District_Code": "256",
+    "District_Name": "IMPHAL WEST"
+  },
+  {
+    "LGD_State_Code": "23",
+    "District_Code": "1723",
+    "LGD_District_Code": "410",
+    "District_Name": "INDORE"
+  },
+  {
+    "LGD_State_Code": "23",
+    "District_Code": "1733",
+    "LGD_District_Code": "411",
+    "District_Name": "JABALPUR"
+  },
+  {
+    "LGD_State_Code": "21",
+    "District_Code": "2419",
+    "LGD_District_Code": "355",
+    "District_Name": "JAGATSINGHAPUR"
+  },
+  {
+    "LGD_State_Code": "36",
+    "District_Code": "3626",
+    "LGD_District_Code": "681",
+    "District_Name": "Jagtial"
+  },
+  {
+    "LGD_State_Code": "8",
+    "District_Code": "2712",
+    "LGD_District_Code": "102",
+    "District_Name": "JAIPUR"
+  },
+  {
+    "LGD_State_Code": "8",
+    "District_Code": "2716",
+    "LGD_District_Code": "103",
+    "District_Name": "JAISALMER"
+  },
+  {
+    "LGD_State_Code": "21",
+    "District_Code": "2420",
+    "LGD_District_Code": "356",
+    "District_Name": "JAJPUR"
+  },
+  {
+    "LGD_State_Code": "3",
+    "District_Code": "2605",
+    "LGD_District_Code": "34",
+    "District_Name": "JALANDHAR"
+  },
+  {
+    "LGD_State_Code": "9",
+    "District_Code": "3138",
+    "LGD_District_Code": "151",
+    "District_Name": "JALAUN"
+  },
+  {
+    "LGD_State_Code": "27",
+    "District_Code": "1808",
+    "LGD_District_Code": "478",
+    "District_Name": "JALGAON"
+  },
+  {
+    "LGD_State_Code": "27",
+    "District_Code": "1816",
+    "LGD_District_Code": "479",
+    "District_Name": "JALNA"
+  },
+  {
+    "LGD_State_Code": "8",
+    "District_Code": "2718",
+    "LGD_District_Code": "104",
+    "District_Name": "JALORE"
+  },
+  {
+    "LGD_State_Code": "19",
+    "District_Code": "3207",
+    "LGD_District_Code": "314",
+    "District_Name": "JALPAIGURI"
+  },
+  {
+    "LGD_State_Code": "1",
+    "District_Code": "1413",
+    "LGD_District_Code": "5",
+    "District_Name": "JAMMU"
+  },
+  {
+    "LGD_State_Code": "24",
+    "District_Code": "1101",
+    "LGD_District_Code": "447",
+    "District_Name": "JAMNAGAR"
+  },
+  {
+    "LGD_State_Code": "20",
+    "District_Code": "3412",
+    "LGD_District_Code": "333",
+    "District_Name": "JAMTARA"
+  },
+  {
+    "LGD_State_Code": "10",
+    "District_Code": "0550",
+    "LGD_District_Code": "198",
+    "District_Name": "JAMUI"
+  },
+  {
+    "LGD_State_Code": "36",
+    "District_Code": "3627",
+    "LGD_District_Code": "689",
+    "District_Name": "Jangaon"
+  },
+  {
+    "LGD_State_Code": "22",
+    "District_Code": "3314",
+    "LGD_District_Code": "379",
+    "District_Name": "JANJGIR-CHAMPA"
+  },
+  {
+    "LGD_State_Code": "22",
+    "District_Code": "3307",
+    "LGD_District_Code": "380",
+    "District_Name": "JASHPUR"
+  },
+  {
+    "LGD_State_Code": "9",
+    "District_Code": "3158",
+    "LGD_District_Code": "152",
+    "District_Name": "JAUNPUR"
+  },
+  {
+    "LGD_State_Code": "36",
+    "District_Code": "3628",
+    "LGD_District_Code": "687",
+    "District_Name": "Jayashanker Bhopalapally"
+  },
+  {
+    "LGD_State_Code": "10",
+    "District_Code": "0506",
+    "LGD_District_Code": "199",
+    "District_Name": "JEHANABAD"
+  },
+  {
+    "LGD_State_Code": "23",
+    "District_Code": "1721",
+    "LGD_District_Code": "412",
+    "District_Name": "JHABUA"
+  },
+  {
+    "LGD_State_Code": "6",
+    "District_Code": "1220",
+    "LGD_District_Code": "64",
+    "District_Name": "JHAJJAR"
+  },
+  {
+    "LGD_State_Code": "8",
+    "District_Code": "2732",
+    "LGD_District_Code": "105",
+    "District_Name": "JHALAWAR"
+  },
+  {
+    "LGD_State_Code": "9",
+    "District_Code": "3139",
+    "LGD_District_Code": "153",
+    "District_Name": "JHANSI"
+  },
+  {
+    "LGD_State_Code": "19",
+    "District_Code": "3222",
+    "LGD_District_Code": "703",
+    "District_Name": "JHARGRAM"
+  },
+  {
+    "LGD_State_Code": "21",
+    "District_Code": "2415",
+    "LGD_District_Code": "357",
+    "District_Name": "JHARSUGUDA"
+  },
+  {
+    "LGD_State_Code": "8",
+    "District_Code": "2705",
+    "LGD_District_Code": "106",
+    "District_Name": "JHUNJHUNU"
+  },
+  {
+    "LGD_State_Code": "6",
+    "District_Code": "1214",
+    "LGD_District_Code": "65",
+    "District_Name": "JIND"
+  },
+  {
+    "LGD_State_Code": "14",
+    "District_Code": "2010",
+    "LGD_District_Code": "713",
+    "District_Name": "JIRIBAM"
+  },
+  {
+    "LGD_State_Code": "8",
+    "District_Code": "2715",
+    "LGD_District_Code": "107",
+    "District_Name": "JODHPUR"
+  },
+  {
+    "LGD_State_Code": "36",
+    "District_Code": "3624",
+    "LGD_District_Code": "695",
+    "District_Name": "Jogulamba Gadwal"
+  },
+  {
+    "LGD_State_Code": "18",
+    "District_Code": "0415",
+    "LGD_District_Code": "290",
+    "District_Name": "JORHAT"
+  },
+  {
+    "LGD_State_Code": "24",
+    "District_Code": "1106",
+    "LGD_District_Code": "448",
+    "District_Name": "JUNAGADH"
+  },
+  {
+    "LGD_State_Code": "24",
+    "District_Code": "1107",
+    "LGD_District_Code": "449",
+    "District_Name": "KACHCHH"
+  },
+  {
+    "LGD_State_Code": "10",
+    "District_Code": "0549",
+    "LGD_District_Code": "200",
+    "District_Name": "KAIMUR (BHABUA)"
+  },
+  {
+    "LGD_State_Code": "6",
+    "District_Code": "1204",
+    "LGD_District_Code": "66",
+    "District_Name": "KAITHAL"
+  },
+  {
+    "LGD_State_Code": "14",
+    "District_Code": "2012",
+    "LGD_District_Code": "711",
+    "District_Name": "KAKCHING"
+  },
+  {
+    "LGD_State_Code": "28",
+    "District_Code": "0226",
+    "LGD_District_Code": "746",
+    "District_Name": "KAKINADA"
+  },
+  {
+    "LGD_State_Code": "29",
+    "District_Code": "1515",
+    "LGD_District_Code": "538",
+    "District_Name": "KALABURAGI"
+  },
+  {
+    "LGD_State_Code": "21",
+    "District_Code": "2410",
+    "LGD_District_Code": "358",
+    "District_Name": "KALAHANDI"
+  },
+  {
+    "LGD_State_Code": "19",
+    "District_Code": "3221",
+    "LGD_District_Code": "702",
+    "District_Name": "KALIMPONG"
+  },
+  {
+    "LGD_State_Code": "33",
+    "District_Code": "2937",
+    "LGD_District_Code": "729",
+    "District_Name": "KALLAKURICHI"
+  },
+  {
+    "LGD_State_Code": "36",
+    "District_Code": "3629",
+    "LGD_District_Code": "685",
+    "District_Name": "Kamareddy"
+  },
+  {
+    "LGD_State_Code": "14",
+    "District_Code": "2013",
+    "LGD_District_Code": "717",
+    "District_Name": "KAMJONG"
+  },
+  {
+    "LGD_State_Code": "12",
+    "District_Code": "0325",
+    "LGD_District_Code": "718",
+    "District_Name": "KAMLE"
+  },
+  {
+    "LGD_State_Code": "18",
+    "District_Code": "0407",
+    "LGD_District_Code": "291",
+    "District_Name": "KAMRUP"
+  },
+  {
+    "LGD_State_Code": "18",
+    "District_Code": "0426",
+    "LGD_District_Code": "618",
+    "District_Name": "KAMRUP (METRO)"
+  },
+  {
+    "LGD_State_Code": "33",
+    "District_Code": "2901",
+    "LGD_District_Code": "574",
+    "District_Name": "KANCHIPURAM"
+  },
+  {
+    "LGD_State_Code": "21",
+    "District_Code": "2408",
+    "LGD_District_Code": "359",
+    "District_Name": "KANDHAMAL"
+  },
+  {
+    "LGD_State_Code": "14",
+    "District_Code": "2011",
+    "LGD_District_Code": "712",
+    "District_Name": "KANGPOKPI"
+  },
+  {
+    "LGD_State_Code": "2",
+    "District_Code": "1304",
+    "LGD_District_Code": "18",
+    "District_Name": "KANGRA"
+  },
+  {
+    "LGD_State_Code": "22",
+    "District_Code": "3310",
+    "LGD_District_Code": "381",
+    "District_Name": "KANKER"
+  },
+  {
+    "LGD_State_Code": "9",
+    "District_Code": "3168",
+    "LGD_District_Code": "155",
+    "District_Name": "KANNAUJ"
+  },
+  {
+    "LGD_State_Code": "33",
+    "District_Code": "2928",
+    "LGD_District_Code": "575",
+    "District_Name": "KANNIYAKUMARI"
+  },
+  {
+    "LGD_State_Code": "32",
+    "District_Code": "1602",
+    "LGD_District_Code": "557",
+    "District_Name": "KANNUR"
+  },
+  {
+    "LGD_State_Code": "9",
+    "District_Code": "3136",
+    "LGD_District_Code": "156",
+    "District_Name": "KANPUR DEHAT"
+  },
+  {
+    "LGD_State_Code": "9",
+    "District_Code": "3137",
+    "LGD_District_Code": "157",
+    "District_Name": "KANPUR NAGAR"
+  },
+  {
+    "LGD_State_Code": "3",
+    "District_Code": "2606",
+    "LGD_District_Code": "35",
+    "District_Name": "KAPURTHALA"
+  },
+  {
+    "LGD_State_Code": "34",
+    "District_Code": "2502",
+    "LGD_District_Code": "598",
+    "District_Name": "KARAIKAL"
+  },
+  {
+    "LGD_State_Code": "8",
+    "District_Code": "2709",
+    "LGD_District_Code": "108",
+    "District_Name": "KARAULI"
+  },
+  {
+    "LGD_State_Code": "18",
+    "District_Code": "0419",
+    "LGD_District_Code": "292",
+    "District_Name": "KARBI ANGLONG"
+  },
+  {
+    "LGD_State_Code": "1",
+    "District_Code": "1408",
+    "LGD_District_Code": "6",
+    "District_Name": "KARGIL"
+  },
+  {
+    "LGD_State_Code": "37",
+    "District_Code": "3708",
+    "LGD_District_Code": "6",
+    "District_Name": "KARGIL"
+  },
+  {
+    "LGD_State_Code": "18",
+    "District_Code": "0421",
+    "LGD_District_Code": "293",
+    "District_Name": "KARIMGANJ"
+  },
+  {
+    "LGD_State_Code": "36",
+    "District_Code": "3620",
+    "LGD_District_Code": "508",
+    "District_Name": "Karimnagar"
+  },
+  {
+    "LGD_State_Code": "6",
+    "District_Code": "1205",
+    "LGD_District_Code": "67",
+    "District_Name": "KARNAL"
+  },
+  {
+    "LGD_State_Code": "33",
+    "District_Code": "2917",
+    "LGD_District_Code": "576",
+    "District_Name": "KARUR"
+  },
+  {
+    "LGD_State_Code": "32",
+    "District_Code": "1601",
+    "LGD_District_Code": "558",
+    "District_Name": "KASARGOD"
+  },
+  {
+    "LGD_State_Code": "9",
+    "District_Code": "3180",
+    "LGD_District_Code": "633",
+    "District_Name": "KASHGANJ"
+  },
+  {
+    "LGD_State_Code": "1",
+    "District_Code": "1414",
+    "LGD_District_Code": "7",
+    "District_Name": "KATHUA"
+  },
+  {
+    "LGD_State_Code": "10",
+    "District_Code": "0524",
+    "LGD_District_Code": "201",
+    "District_Name": "KATIHAR"
+  },
+  {
+    "LGD_State_Code": "23",
+    "District_Code": "1744",
+    "LGD_District_Code": "413",
+    "District_Name": "KATNI"
+  },
+  {
+    "LGD_State_Code": "9",
+    "District_Code": "3170",
+    "LGD_District_Code": "158",
+    "District_Name": "KAUSHAMBI"
+  },
+  {
+    "LGD_State_Code": "22",
+    "District_Code": "3302",
+    "LGD_District_Code": "382",
+    "District_Name": "KAWARDHA"
+  },
+  {
+    "LGD_State_Code": "21",
+    "District_Code": "2418",
+    "LGD_District_Code": "360",
+    "District_Name": "KENDRAPARA"
+  },
+  {
+    "LGD_State_Code": "21",
+    "District_Code": "2403",
+    "LGD_District_Code": "361",
+    "District_Name": "KENDUJHAR"
+  },
+  {
+    "LGD_State_Code": "10",
+    "District_Code": "0525",
+    "LGD_District_Code": "202",
+    "District_Name": "KHAGARIA"
+  },
+  {
+    "LGD_State_Code": "36",
+    "District_Code": "3622",
+    "LGD_District_Code": "509",
+    "District_Name": "Khammam"
+  },
+  {
+    "LGD_State_Code": "23",
+    "District_Code": "1725",
+    "LGD_District_Code": "405",
+    "District_Name": "KHANDWA"
+  },
+  {
+    "LGD_State_Code": "23",
+    "District_Code": "1724",
+    "LGD_District_Code": "414",
+    "District_Name": "KHARGONE"
+  },
+  {
+    "LGD_State_Code": "15",
+    "District_Code": "2210",
+    "LGD_District_Code": "728",
+    "District_Name": "KHAWZAWL"
+  },
+  {
+    "LGD_State_Code": "24",
+    "District_Code": "1113",
+    "LGD_District_Code": "450",
+    "District_Name": "KHEDA"
+  },
+  {
+    "LGD_State_Code": "9",
+    "District_Code": "3128",
+    "LGD_District_Code": "159",
+    "District_Name": "KHERI"
+  },
+  {
+    "LGD_State_Code": "21",
+    "District_Code": "2423",
+    "LGD_District_Code": "362",
+    "District_Name": "KHORDHA"
+  },
+  {
+    "LGD_State_Code": "16",
+    "District_Code": "3006",
+    "LGD_District_Code": "652",
+    "District_Name": "Khowai"
+  },
+  {
+    "LGD_State_Code": "20",
+    "District_Code": "3424",
+    "LGD_District_Code": "606",
+    "District_Name": "KHUNTI"
+  },
+  {
+    "LGD_State_Code": "2",
+    "District_Code": "1305",
+    "LGD_District_Code": "19",
+    "District_Name": "KINNAUR"
+  },
+  {
+    "LGD_State_Code": "13",
+    "District_Code": "2309",
+    "LGD_District_Code": "614",
+    "District_Name": "KIPHIRE"
+  },
+  {
+    "LGD_State_Code": "10",
+    "District_Code": "0542",
+    "LGD_District_Code": "203",
+    "District_Name": "KISHANGANJ"
+  },
+  {
+    "LGD_State_Code": "1",
+    "District_Code": "1415",
+    "LGD_District_Code": "620",
+    "District_Name": "KISHTWAR"
+  },
+  {
+    "LGD_State_Code": "29",
+    "District_Code": "1518",
+    "LGD_District_Code": "541",
+    "District_Name": "KODAGU"
+  },
+  {
+    "LGD_State_Code": "20",
+    "District_Code": "3418",
+    "LGD_District_Code": "334",
+    "District_Name": "KODERMA"
+  },
+  {
+    "LGD_State_Code": "13",
+    "District_Code": "2301",
+    "LGD_District_Code": "245",
+    "District_Name": "KOHIMA"
+  },
+  {
+    "LGD_State_Code": "18",
+    "District_Code": "0402",
+    "LGD_District_Code": "294",
+    "District_Name": "KOKRAJHAR"
+  },
+  {
+    "LGD_State_Code": "29",
+    "District_Code": "1519",
+    "LGD_District_Code": "542",
+    "District_Name": "KOLAR"
+  },
+  {
+    "LGD_State_Code": "15",
+    "District_Code": "2205",
+    "LGD_District_Code": "263",
+    "District_Name": "KOLASIB"
+  },
+  {
+    "LGD_State_Code": "27",
+    "District_Code": "1814",
+    "LGD_District_Code": "480",
+    "District_Name": "KOLHAPUR"
+  },
+  {
+    "LGD_State_Code": "32",
+    "District_Code": "1613",
+    "LGD_District_Code": "559",
+    "District_Name": "KOLLAM"
+  },
+  {
+    "LGD_State_Code": "28",
+    "District_Code": "0216",
+    "LGD_District_Code": "747",
+    "District_Name": "KONASEEMA"
+  },
+  {
+    "LGD_State_Code": "22",
+    "District_Code": "3323",
+    "LGD_District_Code": "643",
+    "District_Name": "KONDAGAON"
+  },
+  {
+    "LGD_State_Code": "29",
+    "District_Code": "1520",
+    "LGD_District_Code": "543",
+    "District_Name": "KOPPAL"
+  },
+  {
+    "LGD_State_Code": "21",
+    "District_Code": "2411",
+    "LGD_District_Code": "363",
+    "District_Name": "KORAPUT"
+  },
+  {
+    "LGD_State_Code": "22",
+    "District_Code": "3308",
+    "LGD_District_Code": "383",
+    "District_Name": "KORBA"
+  },
+  {
+    "LGD_State_Code": "22",
+    "District_Code": "3306",
+    "LGD_District_Code": "384",
+    "District_Name": "KOREA"
+  },
+  {
+    "LGD_State_Code": "8",
+    "District_Code": "2730",
+    "LGD_District_Code": "109",
+    "District_Name": "KOTA"
+  },
+  {
+    "LGD_State_Code": "32",
+    "District_Code": "1610",
+    "LGD_District_Code": "560",
+    "District_Name": "KOTTAYAM"
+  },
+  {
+    "LGD_State_Code": "32",
+    "District_Code": "1604",
+    "LGD_District_Code": "561",
+    "District_Name": "KOZHIKODE"
+  },
+  {
+    "LGD_State_Code": "12",
+    "District_Code": "0319",
+    "LGD_District_Code": "677",
+    "District_Name": "KRA-DAADI"
+  },
+  {
+    "LGD_State_Code": "28",
+    "District_Code": "0206",
+    "LGD_District_Code": "510",
+    "District_Name": "KRISHNA"
+  },
+  {
+    "LGD_State_Code": "33",
+    "District_Code": "2930",
+    "LGD_District_Code": "577",
+    "District_Name": "KRISHNAGIRI"
+  },
+  {
+    "LGD_State_Code": "1",
+    "District_Code": "1421",
+    "LGD_District_Code": "622",
+    "District_Name": "KULGAM"
+  },
+  {
+    "LGD_State_Code": "2",
+    "District_Code": "1306",
+    "LGD_District_Code": "20",
+    "District_Name": "KULLU"
+  },
+  {
+    "LGD_State_Code": "36",
+    "District_Code": "3631",
+    "LGD_District_Code": "699",
+    "District_Name": "Kumram Bheem(Asifabad)"
+  },
+  {
+    "LGD_State_Code": "1",
+    "District_Code": "1401",
+    "LGD_District_Code": "8",
+    "District_Name": "KUPWARA"
+  },
+  {
+    "LGD_State_Code": "28",
+    "District_Code": "0213",
+    "LGD_District_Code": "511",
+    "District_Name": "KURNOOL"
+  },
+  {
+    "LGD_State_Code": "6",
+    "District_Code": "1203",
+    "LGD_District_Code": "68",
+    "District_Name": "KURUKSHETRA"
+  },
+  {
+    "LGD_State_Code": "12",
+    "District_Code": "0316",
+    "LGD_District_Code": "233",
+    "District_Name": "KURUNG KUMEY"
+  },
+  {
+    "LGD_State_Code": "9",
+    "District_Code": "3172",
+    "LGD_District_Code": "160",
+    "District_Name": "KUSHI NAGAR"
+  },
+  {
+    "LGD_State_Code": "2",
+    "District_Code": "1307",
+    "LGD_District_Code": "21",
+    "District_Name": "LAHUL AND SPITI"
+  },
+  {
+    "LGD_State_Code": "18",
+    "District_Code": "0410",
+    "LGD_District_Code": "295",
+    "District_Name": "LAKHIMPUR"
+  },
+  {
+    "LGD_State_Code": "10",
+    "District_Code": "0546",
+    "LGD_District_Code": "204",
+    "District_Name": "LAKHISARAI"
+  },
+  {
+    "LGD_State_Code": "31",
+    "District_Code": "1901",
+    "LGD_District_Code": "553",
+    "District_Name": "LAKSHADWEEP DISTRICT"
+  },
+  {
+    "LGD_State_Code": "9",
+    "District_Code": "3140",
+    "LGD_District_Code": "161",
+    "District_Name": "LALITPUR"
+  },
+  {
+    "LGD_State_Code": "20",
+    "District_Code": "3406",
+    "LGD_District_Code": "335",
+    "District_Name": "LATEHAR"
+  },
+  {
+    "LGD_State_Code": "27",
+    "District_Code": "1821",
+    "LGD_District_Code": "481",
+    "District_Name": "LATUR"
+  },
+  {
+    "LGD_State_Code": "15",
+    "District_Code": "2208",
+    "LGD_District_Code": "264",
+    "District_Name": "LAWNGTLAI"
+  },
+  {
+    "LGD_State_Code": "37",
+    "District_Code": "3707",
+    "LGD_District_Code": "9",
+    "District_Name": "LEH (LADAKH)"
+  },
+  {
+    "LGD_State_Code": "1",
+    "District_Code": "1407",
+    "LGD_District_Code": "9",
+    "District_Name": "LEH (LADAKH)"
+  },
+  {
+    "LGD_State_Code": "12",
+    "District_Code": "0324",
+    "LGD_District_Code": "724",
+    "District_Name": "LEPARADA"
+  },
+  {
+    "LGD_State_Code": "20",
+    "District_Code": "3402",
+    "LGD_District_Code": "336",
+    "District_Name": "LOHARDAGA"
+  },
+  {
+    "LGD_State_Code": "12",
+    "District_Code": "0309",
+    "LGD_District_Code": "234",
+    "District_Name": "LOHIT"
+  },
+  {
+    "LGD_State_Code": "12",
+    "District_Code": "0318",
+    "LGD_District_Code": "666",
+    "District_Name": "LONGDING"
+  },
+  {
+    "LGD_State_Code": "13",
+    "District_Code": "2310",
+    "LGD_District_Code": "615",
+    "District_Name": "LONGLENG"
+  },
+  {
+    "LGD_State_Code": "12",
+    "District_Code": "0314",
+    "LGD_District_Code": "235",
+    "District_Name": "LOWER DIBANG VALLEY"
+  },
+  {
+    "LGD_State_Code": "12",
+    "District_Code": "0326",
+    "LGD_District_Code": "719",
+    "District_Name": "LOWER SIANG"
+  },
+  {
+    "LGD_State_Code": "12",
+    "District_Code": "0304",
+    "LGD_District_Code": "236",
+    "District_Name": "LOWER SUBANSIRI"
+  },
+  {
+    "LGD_State_Code": "9",
+    "District_Code": "3132",
+    "LGD_District_Code": "162",
+    "District_Name": "LUCKNOW"
+  },
+  {
+    "LGD_State_Code": "3",
+    "District_Code": "2604",
+    "LGD_District_Code": "36",
+    "District_Name": "LUDHIANA"
+  },
+  {
+    "LGD_State_Code": "15",
+    "District_Code": "2202",
+    "LGD_District_Code": "265",
+    "District_Name": "LUNGLEI"
+  },
+  {
+    "LGD_State_Code": "10",
+    "District_Code": "0522",
+    "LGD_District_Code": "205",
+    "District_Name": "MADHEPURA"
+  },
+  {
+    "LGD_State_Code": "10",
+    "District_Code": "0520",
+    "LGD_District_Code": "206",
+    "District_Name": "MADHUBANI"
+  },
+  {
+    "LGD_State_Code": "33",
+    "District_Code": "2920",
+    "LGD_District_Code": "578",
+    "District_Name": "MADURAI"
+  },
+  {
+    "LGD_State_Code": "36",
+    "District_Code": "3632",
+    "LGD_District_Code": "688",
+    "District_Name": "Mahabubabad"
+  },
+  {
+    "LGD_State_Code": "36",
+    "District_Code": "3614",
+    "LGD_District_Code": "512",
+    "District_Name": "Mahabubnagar"
+  },
+  {
+    "LGD_State_Code": "9",
+    "District_Code": "3152",
+    "LGD_District_Code": "164",
+    "District_Name": "MAHARAJGANJ"
+  },
+  {
+    "LGD_State_Code": "22",
+    "District_Code": "3315",
+    "LGD_District_Code": "385",
+    "District_Name": "MAHASAMUND"
+  },
+  {
+    "LGD_State_Code": "6",
+    "District_Code": "1212",
+    "LGD_District_Code": "69",
+    "District_Name": "MAHENDRAGARH"
+  },
+  {
+    "LGD_State_Code": "24",
+    "District_Code": "1110",
+    "LGD_District_Code": "451",
+    "District_Name": "MAHESANA"
+  },
+  {
+    "LGD_State_Code": "24",
+    "District_Code": "1133",
+    "LGD_District_Code": "669",
+    "District_Name": "MAHISAGAR"
+  },
+  {
+    "LGD_State_Code": "9",
+    "District_Code": "3179",
+    "LGD_District_Code": "165",
+    "District_Name": "MAHOBA"
+  },
+  {
+    "LGD_State_Code": "9",
+    "District_Code": "3123",
+    "LGD_District_Code": "166",
+    "District_Name": "MAINPURI"
+  },
+  {
+    "LGD_State_Code": "18",
+    "District_Code": "0432",
+    "LGD_District_Code": "706",
+    "District_Name": "MAJULI"
+  },
+  {
+    "LGD_State_Code": "32",
+    "District_Code": "1605",
+    "LGD_District_Code": "562",
+    "District_Name": "MALAPPURAM"
+  },
+  {
+    "LGD_State_Code": "19",
+    "District_Code": "3209",
+    "LGD_District_Code": "316",
+    "District_Name": "MALDAH"
+  },
+  {
+    "LGD_State_Code": "3",
+    "District_Code": "2624",
+    "LGD_District_Code": "737",
+    "District_Name": "MALERKOTLA"
+  },
+  {
+    "LGD_State_Code": "21",
+    "District_Code": "2431",
+    "LGD_District_Code": "364",
+    "District_Name": "MALKANGIRI"
+  },
+  {
+    "LGD_State_Code": "15",
+    "District_Code": "2204",
+    "LGD_District_Code": "266",
+    "District_Name": "MAMIT"
+  },
+  {
+    "LGD_State_Code": "36",
+    "District_Code": "3634",
+    "LGD_District_Code": "684",
+    "District_Name": "Mancherial"
+  },
+  {
+    "LGD_State_Code": "2",
+    "District_Code": "1308",
+    "LGD_District_Code": "22",
+    "District_Name": "MANDI"
+  },
+  {
+    "LGD_State_Code": "23",
+    "District_Code": "1735",
+    "LGD_District_Code": "415",
+    "District_Name": "MANDLA"
+  },
+  {
+    "LGD_State_Code": "23",
+    "District_Code": "1716",
+    "LGD_District_Code": "416",
+    "District_Name": "MANDSAUR"
+  },
+  {
+    "LGD_State_Code": "29",
+    "District_Code": "1521",
+    "LGD_District_Code": "544",
+    "District_Name": "MANDYA"
+  },
+  {
+    "LGD_State_Code": "3",
+    "District_Code": "2617",
+    "LGD_District_Code": "37",
+    "District_Name": "MANSA"
+  },
+  {
+    "LGD_State_Code": "9",
+    "District_Code": "3119",
+    "LGD_District_Code": "167",
+    "District_Name": "MATHURA"
+  },
+  {
+    "LGD_State_Code": "9",
+    "District_Code": "3156",
+    "LGD_District_Code": "168",
+    "District_Name": "MAU"
+  },
+  {
+    "LGD_State_Code": "33",
+    "District_Code": "2938",
+    "LGD_District_Code": "735",
+    "District_Name": "MAYILADUTHURAI"
+  },
+  {
+    "LGD_State_Code": "21",
+    "District_Code": "2404",
+    "LGD_District_Code": "365",
+    "District_Name": "MAYURBHANJ"
+  },
+  {
+    "LGD_State_Code": "36",
+    "District_Code": "3617",
+    "LGD_District_Code": "513",
+    "District_Name": "Medak"
+  },
+  {
+    "LGD_State_Code": "36",
+    "District_Code": "3633",
+    "LGD_District_Code": "700",
+    "District_Name": "Medchal"
+  },
+  {
+    "LGD_State_Code": "9",
+    "District_Code": "3115",
+    "LGD_District_Code": "169",
+    "District_Name": "MEERUT"
+  },
+  {
+    "LGD_State_Code": "6",
+    "District_Code": "1219",
+    "LGD_District_Code": "604",
+    "District_Name": "MEWAT"
+  },
+  {
+    "LGD_State_Code": "9",
+    "District_Code": "3162",
+    "LGD_District_Code": "170",
+    "District_Name": "MIRZAPUR"
+  },
+  {
+    "LGD_State_Code": "3",
+    "District_Code": "2615",
+    "LGD_District_Code": "38",
+    "District_Name": "MOGA"
+  },
+  {
+    "LGD_State_Code": "13",
+    "District_Code": "2305",
+    "LGD_District_Code": "246",
+    "District_Name": "MOKOKCHUNG"
+  },
+  {
+    "LGD_State_Code": "13",
+    "District_Code": "2307",
+    "LGD_District_Code": "247",
+    "District_Name": "MON"
+  },
+  {
+    "LGD_State_Code": "9",
+    "District_Code": "3110",
+    "LGD_District_Code": "171",
+    "District_Name": "MORADABAD"
+  },
+  {
+    "LGD_State_Code": "24",
+    "District_Code": "1127",
+    "LGD_District_Code": "673",
+    "District_Name": "Morbi"
+  },
+  {
+    "LGD_State_Code": "23",
+    "District_Code": "1701",
+    "LGD_District_Code": "417",
+    "District_Name": "MORENA"
+  },
+  {
+    "LGD_State_Code": "18",
+    "District_Code": "0412",
+    "LGD_District_Code": "296",
+    "District_Name": "Morigaon"
+  },
+  {
+    "LGD_State_Code": "3",
+    "District_Code": "2616",
+    "LGD_District_Code": "39",
+    "District_Name": "MUKATSAR"
+  },
+  {
+    "LGD_State_Code": "36",
+    "District_Code": "3645",
+    "LGD_District_Code": "720",
+    "District_Name": "Mulugu"
+  },
+  {
+    "LGD_State_Code": "22",
+    "District_Code": "3325",
+    "LGD_District_Code": "647",
+    "District_Name": "MUNGELI"
+  },
+  {
+    "LGD_State_Code": "10",
+    "District_Code": "0526",
+    "LGD_District_Code": "207",
+    "District_Name": "MUNGER"
+  },
+  {
+    "LGD_State_Code": "19",
+    "District_Code": "3212",
+    "LGD_District_Code": "319",
+    "District_Name": "MURSHIDABAD"
+  },
+  {
+    "LGD_State_Code": "9",
+    "District_Code": "3114",
+    "LGD_District_Code": "172",
+    "District_Name": "MUZAFFARNAGAR"
+  },
+  {
+    "LGD_State_Code": "10",
+    "District_Code": "0515",
+    "LGD_District_Code": "208",
+    "District_Name": "MUZAFFARPUR"
+  },
+  {
+    "LGD_State_Code": "29",
+    "District_Code": "1522",
+    "LGD_District_Code": "545",
+    "District_Name": "MYSURU"
+  },
+  {
+    "LGD_State_Code": "21",
+    "District_Code": "2430",
+    "LGD_District_Code": "366",
+    "District_Name": "NABARANGAPUR"
+  },
+  {
+    "LGD_State_Code": "19",
+    "District_Code": "3201",
+    "LGD_District_Code": "320",
+    "District_Name": "NADIA"
+  },
+  {
+    "LGD_State_Code": "18",
+    "District_Code": "0413",
+    "LGD_District_Code": "297",
+    "District_Name": "NAGAON"
+  },
+  {
+    "LGD_State_Code": "33",
+    "District_Code": "2914",
+    "LGD_District_Code": "579",
+    "District_Name": "NAGAPATTINAM"
+  },
+  {
+    "LGD_State_Code": "36",
+    "District_Code": "3635",
+    "LGD_District_Code": "694",
+    "District_Name": "Nagarkurnool"
+  },
+  {
+    "LGD_State_Code": "8",
+    "District_Code": "2714",
+    "LGD_District_Code": "110",
+    "District_Name": "NAGAUR"
+  },
+  {
+    "LGD_State_Code": "27",
+    "District_Code": "1827",
+    "LGD_District_Code": "484",
+    "District_Name": "NAGPUR"
+  },
+  {
+    "LGD_State_Code": "5",
+    "District_Code": "3508",
+    "LGD_District_Code": "51",
+    "District_Name": "NAINITAL"
+  },
+  {
+    "LGD_State_Code": "10",
+    "District_Code": "0502",
+    "LGD_District_Code": "209",
+    "District_Name": "NALANDA"
+  },
+  {
+    "LGD_State_Code": "18",
+    "District_Code": "0406",
+    "LGD_District_Code": "298",
+    "District_Name": "NALBARI"
+  },
+  {
+    "LGD_State_Code": "36",
+    "District_Code": "3623",
+    "LGD_District_Code": "514",
+    "District_Name": "Nalgonda"
+  },
+  {
+    "LGD_State_Code": "33",
+    "District_Code": "2908",
+    "LGD_District_Code": "580",
+    "District_Name": "NAMAKKAL"
+  },
+  {
+    "LGD_State_Code": "12",
+    "District_Code": "0321",
+    "LGD_District_Code": "678",
+    "District_Name": "NAMSAI"
+  },
+  {
+    "LGD_State_Code": "27",
+    "District_Code": "1819",
+    "LGD_District_Code": "485",
+    "District_Name": "NANDED"
+  },
+  {
+    "LGD_State_Code": "27",
+    "District_Code": "1831",
+    "LGD_District_Code": "486",
+    "District_Name": "NANDURBAR"
+  },
+  {
+    "LGD_State_Code": "28",
+    "District_Code": "0221",
+    "LGD_District_Code": "755",
+    "District_Name": "NANDYAL"
+  },
+  {
+    "LGD_State_Code": "36",
+    "District_Code": "3646",
+    "LGD_District_Code": "721",
+    "District_Name": "Narayanpet"
+  },
+  {
+    "LGD_State_Code": "22",
+    "District_Code": "3318",
+    "LGD_District_Code": "637",
+    "District_Name": "NARAYANPUR"
+  },
+  {
+    "LGD_State_Code": "24",
+    "District_Code": "1124",
+    "LGD_District_Code": "452",
+    "District_Name": "NARMADA"
+  },
+  {
+    "LGD_State_Code": "23",
+    "District_Code": "1734",
+    "LGD_District_Code": "418",
+    "District_Name": "NARSINGHPUR"
+  },
+  {
+    "LGD_State_Code": "27",
+    "District_Code": "1806",
+    "LGD_District_Code": "487",
+    "District_Name": "NASHIK"
+  },
+  {
+    "LGD_State_Code": "24",
+    "District_Code": "1125",
+    "LGD_District_Code": "453",
+    "District_Name": "NAVSARI"
+  },
+  {
+    "LGD_State_Code": "10",
+    "District_Code": "0508",
+    "LGD_District_Code": "210",
+    "District_Name": "NAWADA"
+  },
+  {
+    "LGD_State_Code": "3",
+    "District_Code": "2614",
+    "LGD_District_Code": "40",
+    "District_Name": "NAWANSHAHR"
+  },
+  {
+    "LGD_State_Code": "21",
+    "District_Code": "2422",
+    "LGD_District_Code": "367",
+    "District_Name": "NAYAGARH"
+  },
+  {
+    "LGD_State_Code": "23",
+    "District_Code": "1741",
+    "LGD_District_Code": "419",
+    "District_Name": "NEEMUCH"
+  },
+  {
+    "LGD_State_Code": "28",
+    "District_Code": "0209",
+    "LGD_District_Code": "515",
+    "District_Name": "NELLORE"
+  },
+  {
+    "LGD_State_Code": "35",
+    "District_Code": "0102",
+    "LGD_District_Code": "603",
+    "District_Name": "NICOBARS"
+  },
+  {
+    "LGD_State_Code": "36",
+    "District_Code": "3636",
+    "LGD_District_Code": "680",
+    "District_Name": "Nirmal"
+  },
+  {
+    "LGD_State_Code": "36",
+    "District_Code": "3618",
+    "LGD_District_Code": "516",
+    "District_Name": "Nizamabad"
+  },
+  {
+    "LGD_State_Code": "14",
+    "District_Code": "2014",
+    "LGD_District_Code": "714",
+    "District_Name": "NONEY"
+  },
+  {
+    "LGD_State_Code": "35",
+    "District_Code": "0103",
+    "LGD_District_Code": "632",
+    "District_Name": "NORTH AND MIDDLE ANDAMAN"
+  },
+  {
+    "LGD_State_Code": "11",
+    "District_Code": "2801",
+    "LGD_District_Code": "226",
+    "District_Name": "NORTH DISTRICT"
+  },
+  {
+    "LGD_State_Code": "17",
+    "District_Code": "2109",
+    "LGD_District_Code": "656",
+    "District_Name": "NORTH GARO HILLS"
+  },
+  {
+    "LGD_State_Code": "30",
+    "District_Code": "1001",
+    "LGD_District_Code": "551",
+    "District_Name": "NORTH GOA"
+  },
+  {
+    "LGD_State_Code": "16",
+    "District_Code": "3003",
+    "LGD_District_Code": "270",
+    "District_Name": "NORTH TRIPURA"
+  },
+  {
+    "LGD_State_Code": "28",
+    "District_Code": "0218",
+    "LGD_District_Code": "749",
+    "District_Name": "NTR"
+  },
+  {
+    "LGD_State_Code": "21",
+    "District_Code": "2428",
+    "LGD_District_Code": "368",
+    "District_Name": "NUAPADA"
+  },
+  {
+    "LGD_State_Code": "27",
+    "District_Code": "1820",
+    "LGD_District_Code": "488",
+    "District_Name": "OSMANABAD"
+  },
+  {
+    "LGD_State_Code": "12",
+    "District_Code": "0323",
+    "LGD_District_Code": "723",
+    "District_Name": "PAKKE KESSANG"
+  },
+  {
+    "LGD_State_Code": "20",
+    "District_Code": "3414",
+    "LGD_District_Code": "337",
+    "District_Name": "PAKUR"
+  },
+  {
+    "LGD_State_Code": "11",
+    "District_Code": "2806",
+    "LGD_District_Code": "741",
+    "District_Name": "PAKYONG"
+  },
+  {
+    "LGD_State_Code": "32",
+    "District_Code": "1606",
+    "LGD_District_Code": "563",
+    "District_Name": "PALAKKAD"
+  },
+  {
+    "LGD_State_Code": "20",
+    "District_Code": "3405",
+    "LGD_District_Code": "338",
+    "District_Name": "PALAMU"
+  },
+  {
+    "LGD_State_Code": "27",
+    "District_Code": "1835",
+    "LGD_District_Code": "665",
+    "District_Name": "PALGHAR"
+  },
+  {
+    "LGD_State_Code": "8",
+    "District_Code": "2720",
+    "LGD_District_Code": "111",
+    "District_Name": "PALI"
+  },
+  {
+    "LGD_State_Code": "28",
+    "District_Code": "0220",
+    "LGD_District_Code": "751",
+    "District_Name": "PALNADU"
+  },
+  {
+    "LGD_State_Code": "6",
+    "District_Code": "1221",
+    "LGD_District_Code": "619",
+    "District_Name": "PALWAL"
+  },
+  {
+    "LGD_State_Code": "24",
+    "District_Code": "1114",
+    "LGD_District_Code": "454",
+    "District_Name": "PANCH MAHALS"
+  },
+  {
+    "LGD_State_Code": "6",
+    "District_Code": "1217",
+    "LGD_District_Code": "70",
+    "District_Name": "PANCHKULA"
+  },
+  {
+    "LGD_State_Code": "6",
+    "District_Code": "1206",
+    "LGD_District_Code": "71",
+    "District_Name": "PANIPAT"
+  },
+  {
+    "LGD_State_Code": "23",
+    "District_Code": "1709",
+    "LGD_District_Code": "420",
+    "District_Name": "PANNA"
+  },
+  {
+    "LGD_State_Code": "12",
+    "District_Code": "0312",
+    "LGD_District_Code": "237",
+    "District_Name": "PAPUM PARE"
+  },
+  {
+    "LGD_State_Code": "27",
+    "District_Code": "1817",
+    "LGD_District_Code": "489",
+    "District_Name": "PARBHANI"
+  },
+  {
+    "LGD_State_Code": "28",
+    "District_Code": "0225",
+    "LGD_District_Code": "743",
+    "District_Name": "PARVATHIPURAM MANYAM"
+  },
+  {
+    "LGD_State_Code": "19",
+    "District_Code": "3202",
+    "LGD_District_Code": "704",
+    "District_Name": "PASCHIM BARDHAMAN"
+  },
+  {
+    "LGD_State_Code": "19",
+    "District_Code": "3210",
+    "LGD_District_Code": "318",
+    "District_Name": "PASCHIM MEDINIPUR"
+  },
+  {
+    "LGD_State_Code": "10",
+    "District_Code": "0512",
+    "LGD_District_Code": "211",
+    "District_Name": "PASHCHIM CHAMPARAN"
+  },
+  {
+    "LGD_State_Code": "24",
+    "District_Code": "1120",
+    "LGD_District_Code": "455",
+    "District_Name": "PATAN"
+  },
+  {
+    "LGD_State_Code": "32",
+    "District_Code": "1612",
+    "LGD_District_Code": "564",
+    "District_Name": "PATHANAMTHITTA"
+  },
+  {
+    "LGD_State_Code": "3",
+    "District_Code": "2622",
+    "LGD_District_Code": "662",
+    "District_Name": "Pathankot"
+  },
+  {
+    "LGD_State_Code": "3",
+    "District_Code": "2609",
+    "LGD_District_Code": "41",
+    "District_Name": "PATIALA"
+  },
+  {
+    "LGD_State_Code": "10",
+    "District_Code": "0501",
+    "LGD_District_Code": "212",
+    "District_Name": "PATNA"
+  },
+  {
+    "LGD_State_Code": "5",
+    "District_Code": "3505",
+    "LGD_District_Code": "52",
+    "District_Name": "PAURI GARHWAL"
+  },
+  {
+    "LGD_State_Code": "36",
+    "District_Code": "3637",
+    "LGD_District_Code": "682",
+    "District_Name": "Peddapalli"
+  },
+  {
+    "LGD_State_Code": "33",
+    "District_Code": "2918",
+    "LGD_District_Code": "581",
+    "District_Name": "PERAMBALUR"
+  },
+  {
+    "LGD_State_Code": "13",
+    "District_Code": "2311",
+    "LGD_District_Code": "613",
+    "District_Name": "PEREN"
+  },
+  {
+    "LGD_State_Code": "13",
+    "District_Code": "2302",
+    "LGD_District_Code": "248",
+    "District_Name": "PHEK"
+  },
+  {
+    "LGD_State_Code": "14",
+    "District_Code": "2015",
+    "LGD_District_Code": "715",
+    "District_Name": "PHERZAWL"
+  },
+  {
+    "LGD_State_Code": "9",
+    "District_Code": "3126",
+    "LGD_District_Code": "173",
+    "District_Name": "PILIBHIT"
+  },
+  {
+    "LGD_State_Code": "5",
+    "District_Code": "3511",
+    "LGD_District_Code": "53",
+    "District_Name": "PITHORAGARH"
+  },
+  {
+    "LGD_State_Code": "34",
+    "District_Code": "2501",
+    "LGD_District_Code": "600",
+    "District_Name": "PONDICHERRY"
+  },
+  {
+    "LGD_State_Code": "1",
+    "District_Code": "1411",
+    "LGD_District_Code": "10",
+    "District_Name": "POONCH"
+  },
+  {
+    "LGD_State_Code": "24",
+    "District_Code": "1121",
+    "LGD_District_Code": "456",
+    "District_Name": "PORBANDAR"
+  },
+  {
+    "LGD_State_Code": "28",
+    "District_Code": "0208",
+    "LGD_District_Code": "517",
+    "District_Name": "PRAKASAM"
+  },
+  {
+    "LGD_State_Code": "8",
+    "District_Code": "2733",
+    "LGD_District_Code": "629",
+    "District_Name": "PRATAPGARH"
+  },
+  {
+    "LGD_State_Code": "9",
+    "District_Code": "3144",
+    "LGD_District_Code": "174",
+    "District_Name": "PRATAPGARH"
+  },
+  {
+    "LGD_State_Code": "9",
+    "District_Code": "3145",
+    "LGD_District_Code": "120",
+    "District_Name": "PRAYAGRAJ"
+  },
+  {
+    "LGD_State_Code": "33",
+    "District_Code": "2919",
+    "LGD_District_Code": "582",
+    "District_Name": "PUDUKKOTTAI"
+  },
+  {
+    "LGD_State_Code": "1",
+    "District_Code": "1405",
+    "LGD_District_Code": "11",
+    "District_Name": "PULWAMA"
+  },
+  {
+    "LGD_State_Code": "27",
+    "District_Code": "1810",
+    "LGD_District_Code": "490",
+    "District_Name": "PUNE"
+  },
+  {
+    "LGD_State_Code": "19",
+    "District_Code": "3225",
+    "LGD_District_Code": "306",
+    "District_Name": "PURBA BARDHAMAN"
+  },
+  {
+    "LGD_State_Code": "19",
+    "District_Code": "3211",
+    "LGD_District_Code": "317",
+    "District_Name": "PURBA MEDINIPUR"
+  },
+  {
+    "LGD_State_Code": "10",
+    "District_Code": "0513",
+    "LGD_District_Code": "213",
+    "District_Name": "PURBI CHAMPARAN"
+  },
+  {
+    "LGD_State_Code": "21",
+    "District_Code": "2413",
+    "LGD_District_Code": "369",
+    "District_Name": "PURI"
+  },
+  {
+    "LGD_State_Code": "10",
+    "District_Code": "0523",
+    "LGD_District_Code": "214",
+    "District_Name": "PURNIA"
+  },
+  {
+    "LGD_State_Code": "19",
+    "District_Code": "3214",
+    "LGD_District_Code": "321",
+    "District_Name": "PURULIA"
+  },
+  {
+    "LGD_State_Code": "9",
+    "District_Code": "3133",
+    "LGD_District_Code": "175",
+    "District_Name": "RAE BARELI"
+  },
+  {
+    "LGD_State_Code": "29",
+    "District_Code": "1523",
+    "LGD_District_Code": "546",
+    "District_Name": "RAICHUR"
+  },
+  {
+    "LGD_State_Code": "27",
+    "District_Code": "1803",
+    "LGD_District_Code": "491",
+    "District_Name": "RAIGAD"
+  },
+  {
+    "LGD_State_Code": "22",
+    "District_Code": "3313",
+    "LGD_District_Code": "386",
+    "District_Name": "RAIGARH"
+  },
+  {
+    "LGD_State_Code": "22",
+    "District_Code": "3316",
+    "LGD_District_Code": "387",
+    "District_Name": "RAIPUR"
+  },
+  {
+    "LGD_State_Code": "23",
+    "District_Code": "1730",
+    "LGD_District_Code": "421",
+    "District_Name": "RAISEN"
+  },
+  {
+    "LGD_State_Code": "36",
+    "District_Code": "3641",
+    "LGD_District_Code": "683",
+    "District_Name": "Rajanna Sirsilla"
+  },
+  {
+    "LGD_State_Code": "1",
+    "District_Code": "1412",
+    "LGD_District_Code": "12",
+    "District_Name": "RAJAURI"
+  },
+  {
+    "LGD_State_Code": "23",
+    "District_Code": "1726",
+    "LGD_District_Code": "422",
+    "District_Name": "RAJGARH"
+  },
+  {
+    "LGD_State_Code": "24",
+    "District_Code": "1102",
+    "LGD_District_Code": "457",
+    "District_Name": "RAJKOT"
+  },
+  {
+    "LGD_State_Code": "22",
+    "District_Code": "3304",
+    "LGD_District_Code": "388",
+    "District_Name": "RAJNANDAGON"
+  },
+  {
+    "LGD_State_Code": "8",
+    "District_Code": "2725",
+    "LGD_District_Code": "112",
+    "District_Name": "RAJSAMAND"
+  },
+  {
+    "LGD_State_Code": "29",
+    "District_Code": "1529",
+    "LGD_District_Code": "631",
+    "District_Name": "RAMANAGARA"
+  },
+  {
+    "LGD_State_Code": "33",
+    "District_Code": "2923",
+    "LGD_District_Code": "583",
+    "District_Name": "RAMANATHAPURAM"
+  },
+  {
+    "LGD_State_Code": "1",
+    "District_Code": "1416",
+    "LGD_District_Code": "621",
+    "District_Name": "RAMBAN"
+  },
+  {
+    "LGD_State_Code": "20",
+    "District_Code": "3423",
+    "LGD_District_Code": "607",
+    "District_Name": "RAMGARH"
+  },
+  {
+    "LGD_State_Code": "9",
+    "District_Code": "3111",
+    "LGD_District_Code": "176",
+    "District_Name": "RAMPUR"
+  },
+  {
+    "LGD_State_Code": "20",
+    "District_Code": "3401",
+    "LGD_District_Code": "339",
+    "District_Name": "RANCHI"
+  },
+  {
+    "LGD_State_Code": "36",
+    "District_Code": "3639",
+    "LGD_District_Code": "518",
+    "District_Name": "Rangareddy"
+  },
+  {
+    "LGD_State_Code": "33",
+    "District_Code": "2934",
+    "LGD_District_Code": "731",
+    "District_Name": "Ranipet"
+  },
+  {
+    "LGD_State_Code": "23",
+    "District_Code": "1717",
+    "LGD_District_Code": "423",
+    "District_Name": "RATLAM"
+  },
+  {
+    "LGD_State_Code": "27",
+    "District_Code": "1804",
+    "LGD_District_Code": "492",
+    "District_Name": "RATNAGIRI"
+  },
+  {
+    "LGD_State_Code": "21",
+    "District_Code": "2429",
+    "LGD_District_Code": "370",
+    "District_Name": "RAYAGADA"
+  },
+  {
+    "LGD_State_Code": "1",
+    "District_Code": "1417",
+    "LGD_District_Code": "627",
+    "District_Name": "REASI"
+  },
+  {
+    "LGD_State_Code": "23",
+    "District_Code": "1713",
+    "LGD_District_Code": "424",
+    "District_Name": "REWA"
+  },
+  {
+    "LGD_State_Code": "6",
+    "District_Code": "1211",
+    "LGD_District_Code": "72",
+    "District_Name": "REWARI"
+  },
+  {
+    "LGD_State_Code": "17",
+    "District_Code": "2107",
+    "LGD_District_Code": "276",
+    "District_Name": "RI BHOI"
+  },
+  {
+    "LGD_State_Code": "6",
+    "District_Code": "1208",
+    "LGD_District_Code": "73",
+    "District_Name": "ROHTAK"
+  },
+  {
+    "LGD_State_Code": "10",
+    "District_Code": "0504",
+    "LGD_District_Code": "215",
+    "District_Name": "ROHTAS"
+  },
+  {
+    "LGD_State_Code": "3",
+    "District_Code": "2608",
+    "LGD_District_Code": "42",
+    "District_Name": "ROPAR"
+  },
+  {
+    "LGD_State_Code": "5",
+    "District_Code": "3506",
+    "LGD_District_Code": "54",
+    "District_Name": "RUDRA PRAYAG"
+  },
+  {
+    "LGD_State_Code": "24",
+    "District_Code": "1109",
+    "LGD_District_Code": "458",
+    "District_Name": "SABAR KANTHA"
+  },
+  {
+    "LGD_State_Code": "23",
+    "District_Code": "1710",
+    "LGD_District_Code": "425",
+    "District_Name": "SAGAR"
+  },
+  {
+    "LGD_State_Code": "9",
+    "District_Code": "3112",
+    "LGD_District_Code": "177",
+    "District_Name": "SAHARANPUR"
+  },
+  {
+    "LGD_State_Code": "10",
+    "District_Code": "0521",
+    "LGD_District_Code": "216",
+    "District_Name": "SAHARSA"
+  },
+  {
+    "LGD_State_Code": "20",
+    "District_Code": "3413",
+    "LGD_District_Code": "340",
+    "District_Name": "SAHEBGANJ"
+  },
+  {
+    "LGD_State_Code": "15",
+    "District_Code": "2203",
+    "LGD_District_Code": "267",
+    "District_Name": "SAIHA"
+  },
+  {
+    "LGD_State_Code": "15",
+    "District_Code": "2211",
+    "LGD_District_Code": "727",
+    "District_Name": "SAITUAL"
+  },
+  {
+    "LGD_State_Code": "33",
+    "District_Code": "2907",
+    "LGD_District_Code": "584",
+    "District_Name": "SALEM"
+  },
+  {
+    "LGD_State_Code": "10",
+    "District_Code": "0518",
+    "LGD_District_Code": "217",
+    "District_Name": "SAMASTIPUR"
+  },
+  {
+    "LGD_State_Code": "1",
+    "District_Code": "1418",
+    "LGD_District_Code": "624",
+    "District_Name": "SAMBA"
+  },
+  {
+    "LGD_State_Code": "21",
+    "District_Code": "2401",
+    "LGD_District_Code": "371",
+    "District_Name": "SAMBALPUR"
+  },
+  {
+    "LGD_State_Code": "9",
+    "District_Code": "3184",
+    "LGD_District_Code": "659",
+    "District_Name": "SAMBHAL"
+  },
+  {
+    "LGD_State_Code": "36",
+    "District_Code": "3638",
+    "LGD_District_Code": "691",
+    "District_Name": "Sangareddy"
+  },
+  {
+    "LGD_State_Code": "27",
+    "District_Code": "1812",
+    "LGD_District_Code": "493",
+    "District_Name": "SANGLI"
+  },
+  {
+    "LGD_State_Code": "3",
+    "District_Code": "2610",
+    "LGD_District_Code": "43",
+    "District_Name": "SANGRUR"
+  },
+  {
+    "LGD_State_Code": "9",
+    "District_Code": "3174",
+    "LGD_District_Code": "178",
+    "District_Name": "SANT KABEER NAGAR"
+  },
+  {
+    "LGD_State_Code": "9",
+    "District_Code": "3173",
+    "LGD_District_Code": "179",
+    "District_Name": "SANT RAVIDAS NAGAR"
+  },
+  {
+    "LGD_State_Code": "20",
+    "District_Code": "3409",
+    "LGD_District_Code": "341",
+    "District_Name": "SARAIKELA KHARSAWAN"
+  },
+  {
+    "LGD_State_Code": "10",
+    "District_Code": "0509",
+    "LGD_District_Code": "218",
+    "District_Name": "SARAN"
+  },
+  {
+    "LGD_State_Code": "3",
+    "District_Code": "2619",
+    "LGD_District_Code": "608",
+    "District_Name": "SAS NAGAR MOHALI"
+  },
+  {
+    "LGD_State_Code": "27",
+    "District_Code": "1811",
+    "LGD_District_Code": "494",
+    "District_Name": "SATARA"
+  },
+  {
+    "LGD_State_Code": "23",
+    "District_Code": "1712",
+    "LGD_District_Code": "426",
+    "District_Name": "SATNA"
+  },
+  {
+    "LGD_State_Code": "8",
+    "District_Code": "2710",
+    "LGD_District_Code": "113",
+    "District_Name": "SAWAI MADHOPUR"
+  },
+  {
+    "LGD_State_Code": "23",
+    "District_Code": "1729",
+    "LGD_District_Code": "427",
+    "District_Name": "SEHORE"
+  },
+  {
+    "LGD_State_Code": "14",
+    "District_Code": "2001",
+    "LGD_District_Code": "257",
+    "District_Name": "SENAPATI"
+  },
+  {
+    "LGD_State_Code": "23",
+    "District_Code": "1737",
+    "LGD_District_Code": "428",
+    "District_Name": "SEONI"
+  },
+  {
+    "LGD_State_Code": "16",
+    "District_Code": "3007",
+    "LGD_District_Code": "653",
+    "District_Name": "Sepahijala"
+  },
+  {
+    "LGD_State_Code": "15",
+    "District_Code": "2207",
+    "LGD_District_Code": "268",
+    "District_Name": "SERCHHIP"
+  },
+  {
+    "LGD_State_Code": "23",
+    "District_Code": "1714",
+    "LGD_District_Code": "429",
+    "District_Name": "SHAHDOL"
+  },
+  {
+    "LGD_State_Code": "9",
+    "District_Code": "3127",
+    "LGD_District_Code": "180",
+    "District_Name": "SHAHJAHANPUR"
+  },
+  {
+    "LGD_State_Code": "23",
+    "District_Code": "1719",
+    "LGD_District_Code": "430",
+    "District_Name": "SHAJAPUR"
+  },
+  {
+    "LGD_State_Code": "9",
+    "District_Code": "3183",
+    "LGD_District_Code": "660",
+    "District_Name": "SHAMLI"
+  },
+  {
+    "LGD_State_Code": "10",
+    "District_Code": "0547",
+    "LGD_District_Code": "219",
+    "District_Name": "Sheikhpura"
+  },
+  {
+    "LGD_State_Code": "10",
+    "District_Code": "0543",
+    "LGD_District_Code": "220",
+    "District_Name": "SHEOHAR"
+  },
+  {
+    "LGD_State_Code": "23",
+    "District_Code": "1739",
+    "LGD_District_Code": "431",
+    "District_Name": "SHEOPUR"
+  },
+  {
+    "LGD_State_Code": "12",
+    "District_Code": "0322",
+    "LGD_District_Code": "725",
+    "District_Name": "SHI YOMI"
+  },
+  {
+    "LGD_State_Code": "2",
+    "District_Code": "1309",
+    "LGD_District_Code": "23",
+    "District_Name": "SHIMLA"
+  },
+  {
+    "LGD_State_Code": "29",
+    "District_Code": "1524",
+    "LGD_District_Code": "547",
+    "District_Name": "SHIVAMOGGA"
+  },
+  {
+    "LGD_State_Code": "23",
+    "District_Code": "1705",
+    "LGD_District_Code": "432",
+    "District_Name": "SHIVPURI"
+  },
+  {
+    "LGD_State_Code": "1",
+    "District_Code": "1422",
+    "LGD_District_Code": "625",
+    "District_Name": "SHOPIAN"
+  },
+  {
+    "LGD_State_Code": "9",
+    "District_Code": "3176",
+    "LGD_District_Code": "181",
+    "District_Name": "SHRAVASTI"
+  },
+  {
+    "LGD_State_Code": "12",
+    "District_Code": "0320",
+    "LGD_District_Code": "679",
+    "District_Name": "SIANG"
+  },
+  {
+    "LGD_State_Code": "9",
+    "District_Code": "3151",
+    "LGD_District_Code": "182",
+    "District_Name": "SIDDHARTH NAGAR"
+  },
+  {
+    "LGD_State_Code": "36",
+    "District_Code": "3640",
+    "LGD_District_Code": "692",
+    "District_Name": "Siddipet"
+  },
+  {
+    "LGD_State_Code": "23",
+    "District_Code": "1715",
+    "LGD_District_Code": "433",
+    "District_Name": "SIDHI"
+  },
+  {
+    "LGD_State_Code": "8",
+    "District_Code": "2713",
+    "LGD_District_Code": "114",
+    "District_Name": "SIKAR"
+  },
+  {
+    "LGD_State_Code": "19",
+    "District_Code": "3204",
+    "LGD_District_Code": "309",
+    "District_Name": "SILIGURI MAHAKUMA PARISAD"
+  },
+  {
+    "LGD_State_Code": "20",
+    "District_Code": "3404",
+    "LGD_District_Code": "342",
+    "District_Name": "SIMDEGA"
+  },
+  {
+    "LGD_State_Code": "27",
+    "District_Code": "1805",
+    "LGD_District_Code": "495",
+    "District_Name": "SINDHUDURG"
+  },
+  {
+    "LGD_State_Code": "23",
+    "District_Code": "1750",
+    "LGD_District_Code": "638",
+    "District_Name": "SINGRAULI"
+  },
+  {
+    "LGD_State_Code": "2",
+    "District_Code": "1310",
+    "LGD_District_Code": "24",
+    "District_Name": "SIRMAUR"
+  },
+  {
+    "LGD_State_Code": "8",
+    "District_Code": "2719",
+    "LGD_District_Code": "115",
+    "District_Name": "SIROHI"
+  },
+  {
+    "LGD_State_Code": "6",
+    "District_Code": "1216",
+    "LGD_District_Code": "74",
+    "District_Name": "SIRSA"
+  },
+  {
+    "LGD_State_Code": "10",
+    "District_Code": "0514",
+    "LGD_District_Code": "221",
+    "District_Name": "SITAMARHI"
+  },
+  {
+    "LGD_State_Code": "9",
+    "District_Code": "3129",
+    "LGD_District_Code": "183",
+    "District_Name": "SITAPUR"
+  },
+  {
+    "LGD_State_Code": "33",
+    "District_Code": "2925",
+    "LGD_District_Code": "585",
+    "District_Name": "SIVAGANGAI"
+  },
+  {
+    "LGD_State_Code": "18",
+    "District_Code": "0416",
+    "LGD_District_Code": "300",
+    "District_Name": "SIVASAGAR"
+  },
+  {
+    "LGD_State_Code": "10",
+    "District_Code": "0510",
+    "LGD_District_Code": "222",
+    "District_Name": "SIWAN"
+  },
+  {
+    "LGD_State_Code": "2",
+    "District_Code": "1311",
+    "LGD_District_Code": "25",
+    "District_Name": "SOLAN"
+  },
+  {
+    "LGD_State_Code": "27",
+    "District_Code": "1813",
+    "LGD_District_Code": "496",
+    "District_Name": "SOLAPUR"
+  },
+  {
+    "LGD_State_Code": "9",
+    "District_Code": "3163",
+    "LGD_District_Code": "184",
+    "District_Name": "SONBHADRA"
+  },
+  {
+    "LGD_State_Code": "21",
+    "District_Code": "2427",
+    "LGD_District_Code": "372",
+    "District_Name": "SONEPUR"
+  },
+  {
+    "LGD_State_Code": "6",
+    "District_Code": "1207",
+    "LGD_District_Code": "75",
+    "District_Name": "SONIPAT"
+  },
+  {
+    "LGD_State_Code": "18",
+    "District_Code": "0409",
+    "LGD_District_Code": "301",
+    "District_Name": "SONITPUR"
+  },
+  {
+    "LGD_State_Code": "11",
+    "District_Code": "2805",
+    "LGD_District_Code": "742",
+    "District_Name": "SORENG"
+  },
+  {
+    "LGD_State_Code": "35",
+    "District_Code": "0101",
+    "LGD_District_Code": "602",
+    "District_Name": "SOUTH ANDAMAN"
+  },
+  {
+    "LGD_State_Code": "11",
+    "District_Code": "2803",
+    "LGD_District_Code": "227",
+    "District_Name": "SOUTH DISTRICT"
+  },
+  {
+    "LGD_State_Code": "17",
+    "District_Code": "2106",
+    "LGD_District_Code": "277",
+    "District_Name": "SOUTH GARO HILLS"
+  },
+  {
+    "LGD_State_Code": "30",
+    "District_Code": "1002",
+    "LGD_District_Code": "552",
+    "District_Name": "SOUTH GOA"
+  },
+  {
+    "LGD_State_Code": "18",
+    "District_Code": "0431",
+    "LGD_District_Code": "707",
+    "District_Name": "SOUTH SALMARA-MANKACHAR"
+  },
+  {
+    "LGD_State_Code": "16",
+    "District_Code": "3002",
+    "LGD_District_Code": "271",
+    "District_Name": "SOUTH TRIPURA"
+  },
+  {
+    "LGD_State_Code": "17",
+    "District_Code": "2110",
+    "LGD_District_Code": "663",
+    "District_Name": "SOUTH WEST GARO HILLS"
+  },
+  {
+    "LGD_State_Code": "17",
+    "District_Code": "2111",
+    "LGD_District_Code": "658",
+    "District_Name": "SOUTH WEST KHASI HILLS"
+  },
+  {
+    "LGD_State_Code": "8",
+    "District_Code": "2701",
+    "LGD_District_Code": "100",
+    "District_Name": "SRI GANGANAGAR"
+  },
+  {
+    "LGD_State_Code": "28",
+    "District_Code": "0222",
+    "LGD_District_Code": "754",
+    "District_Name": "SRI SATHYA SAI"
+  },
+  {
+    "LGD_State_Code": "28",
+    "District_Code": "0201",
+    "LGD_District_Code": "519",
+    "District_Name": "SRIKAKULAM"
+  },
+  {
+    "LGD_State_Code": "1",
+    "District_Code": "1403",
+    "LGD_District_Code": "13",
+    "District_Name": "SRINAGAR"
+  },
+  {
+    "LGD_State_Code": "22",
+    "District_Code": "3324",
+    "LGD_District_Code": "642",
+    "District_Name": "SUKMA"
+  },
+  {
+    "LGD_State_Code": "9",
+    "District_Code": "3150",
+    "LGD_District_Code": "185",
+    "District_Name": "SULTANPUR"
+  },
+  {
+    "LGD_State_Code": "21",
+    "District_Code": "2402",
+    "LGD_District_Code": "373",
+    "District_Name": "SUNDARGARH"
+  },
+  {
+    "LGD_State_Code": "10",
+    "District_Code": "0544",
+    "LGD_District_Code": "223",
+    "District_Name": "SUPAUL"
+  },
+  {
+    "LGD_State_Code": "22",
+    "District_Code": "3326",
+    "LGD_District_Code": "648",
+    "District_Name": "SURAJPUR"
+  },
+  {
+    "LGD_State_Code": "24",
+    "District_Code": "1117",
+    "LGD_District_Code": "459",
+    "District_Name": "SURAT"
+  },
+  {
+    "LGD_State_Code": "24",
+    "District_Code": "1103",
+    "LGD_District_Code": "460",
+    "District_Name": "SURENDRANAGAR"
+  },
+  {
+    "LGD_State_Code": "22",
+    "District_Code": "3305",
+    "LGD_District_Code": "389",
+    "District_Name": "SURGUJA"
+  },
+  {
+    "LGD_State_Code": "36",
+    "District_Code": "3642",
+    "LGD_District_Code": "696",
+    "District_Name": "Suryapet"
+  },
+  {
+    "LGD_State_Code": "14",
+    "District_Code": "2002",
+    "LGD_District_Code": "258",
+    "District_Name": "TAMENGLONG"
+  },
+  {
+    "LGD_State_Code": "18",
+    "District_Code": "0435",
+    "LGD_District_Code": "756",
+    "District_Name": "TAMULPUR"
+  },
+  {
+    "LGD_State_Code": "24",
+    "District_Code": "1126",
+    "LGD_District_Code": "641",
+    "District_Name": "TAPI"
+  },
+  {
+    "LGD_State_Code": "3",
+    "District_Code": "2620",
+    "LGD_District_Code": "609",
+    "District_Name": "TARN TARAN"
+  },
+  {
+    "LGD_State_Code": "12",
+    "District_Code": "0301",
+    "LGD_District_Code": "238",
+    "District_Name": "TAWANG"
+  },
+  {
+    "LGD_State_Code": "5",
+    "District_Code": "3513",
+    "LGD_District_Code": "55",
+    "District_Name": "TEHRI GARHWAL"
+  },
+  {
+    "LGD_State_Code": "14",
+    "District_Code": "2016",
+    "LGD_District_Code": "716",
+    "District_Name": "TENGNOUPAL"
+  },
+  {
+    "LGD_State_Code": "33",
+    "District_Code": "2936",
+    "LGD_District_Code": "733",
+    "District_Name": "TENKASI"
+  },
+  {
+    "LGD_State_Code": "27",
+    "District_Code": "1802",
+    "LGD_District_Code": "497",
+    "District_Name": "THANE"
+  },
+  {
+    "LGD_State_Code": "33",
+    "District_Code": "2913",
+    "LGD_District_Code": "586",
+    "District_Name": "THANJAVUR"
+  },
+  {
+    "LGD_State_Code": "33",
+    "District_Code": "2912",
+    "LGD_District_Code": "587",
+    "District_Name": "THE NILGIRIS"
+  },
+  {
+    "LGD_State_Code": "33",
+    "District_Code": "2921",
+    "LGD_District_Code": "588",
+    "District_Name": "THENI"
+  },
+  {
+    "LGD_State_Code": "32",
+    "District_Code": "1614",
+    "LGD_District_Code": "565",
+    "District_Name": "THIRUVANANTHAPURAM"
+  },
+  {
+    "LGD_State_Code": "33",
+    "District_Code": "2927",
+    "LGD_District_Code": "594",
+    "District_Name": "THOOTHUKKUDI"
+  },
+  {
+    "LGD_State_Code": "14",
+    "District_Code": "2005",
+    "LGD_District_Code": "259",
+    "District_Name": "THOUBAL"
+  },
+  {
+    "LGD_State_Code": "32",
+    "District_Code": "1607",
+    "LGD_District_Code": "566",
+    "District_Name": "THRISSUR"
+  },
+  {
+    "LGD_State_Code": "23",
+    "District_Code": "1707",
+    "LGD_District_Code": "434",
+    "District_Name": "TIKAMGARH"
+  },
+  {
+    "LGD_State_Code": "18",
+    "District_Code": "0418",
+    "LGD_District_Code": "302",
+    "District_Name": "TINSUKIA"
+  },
+  {
+    "LGD_State_Code": "12",
+    "District_Code": "0311",
+    "LGD_District_Code": "239",
+    "District_Name": "TIRAP"
+  },
+  {
+    "LGD_State_Code": "33",
+    "District_Code": "2916",
+    "LGD_District_Code": "591",
+    "District_Name": "TIRUCHIRAPPALLI"
+  },
+  {
+    "LGD_State_Code": "33",
+    "District_Code": "2926",
+    "LGD_District_Code": "592",
+    "District_Name": "TIRUNELVELI"
+  },
+  {
+    "LGD_State_Code": "33",
+    "District_Code": "2935",
+    "LGD_District_Code": "732",
+    "District_Name": "TIRUPATHUR"
+  },
+  {
+    "LGD_State_Code": "28",
+    "District_Code": "0224",
+    "LGD_District_Code": "752",
+    "District_Name": "TIRUPATI"
+  },
+  {
+    "LGD_State_Code": "33",
+    "District_Code": "2932",
+    "LGD_District_Code": "634",
+    "District_Name": "TIRUPPUR"
+  },
+  {
+    "LGD_State_Code": "33",
+    "District_Code": "2902",
+    "LGD_District_Code": "589",
+    "District_Name": "TIRUVALLUR"
+  },
+  {
+    "LGD_State_Code": "33",
+    "District_Code": "2906",
+    "LGD_District_Code": "593",
+    "District_Name": "TIRUVANNAMALAI"
+  },
+  {
+    "LGD_State_Code": "33",
+    "District_Code": "2915",
+    "LGD_District_Code": "590",
+    "District_Name": "TIRUVARUR"
+  },
+  {
+    "LGD_State_Code": "8",
+    "District_Code": "2722",
+    "LGD_District_Code": "116",
+    "District_Name": "TONK"
+  },
+  {
+    "LGD_State_Code": "13",
+    "District_Code": "2306",
+    "LGD_District_Code": "249",
+    "District_Name": "TUENSANG"
+  },
+  {
+    "LGD_State_Code": "29",
+    "District_Code": "1525",
+    "LGD_District_Code": "548",
+    "District_Name": "TUMAKURU"
+  },
+  {
+    "LGD_State_Code": "8",
+    "District_Code": "2726",
+    "LGD_District_Code": "117",
+    "District_Name": "UDAIPUR"
+  },
+  {
+    "LGD_State_Code": "18",
+    "District_Code": "0427",
+    "LGD_District_Code": "617",
+    "District_Name": "UDALGURI"
+  },
+  {
+    "LGD_State_Code": "5",
+    "District_Code": "3509",
+    "LGD_District_Code": "56",
+    "District_Name": "UDAM SINGH NAGAR"
+  },
+  {
+    "LGD_State_Code": "1",
+    "District_Code": "1410",
+    "LGD_District_Code": "14",
+    "District_Name": "UDHAMPUR"
+  },
+  {
+    "LGD_State_Code": "29",
+    "District_Code": "1526",
+    "LGD_District_Code": "549",
+    "District_Name": "UDUPI"
+  },
+  {
+    "LGD_State_Code": "23",
+    "District_Code": "1718",
+    "LGD_District_Code": "435",
+    "District_Name": "UJJAIN"
+  },
+  {
+    "LGD_State_Code": "14",
+    "District_Code": "2008",
+    "LGD_District_Code": "260",
+    "District_Name": "UKHRUL"
+  },
+  {
+    "LGD_State_Code": "23",
+    "District_Code": "1740",
+    "LGD_District_Code": "436",
+    "District_Name": "UMARIA"
+  },
+  {
+    "LGD_State_Code": "2",
+    "District_Code": "1312",
+    "LGD_District_Code": "26",
+    "District_Name": "UNA"
+  },
+  {
+    "LGD_State_Code": "16",
+    "District_Code": "3005",
+    "LGD_District_Code": "655",
+    "District_Name": "Unakoti"
+  },
+  {
+    "LGD_State_Code": "9",
+    "District_Code": "3131",
+    "LGD_District_Code": "186",
+    "District_Name": "UNNAO"
+  },
+  {
+    "LGD_State_Code": "12",
+    "District_Code": "0315",
+    "LGD_District_Code": "230",
+    "District_Name": "UPPER DIBANG VALLEY"
+  },
+  {
+    "LGD_State_Code": "12",
+    "District_Code": "0313",
+    "LGD_District_Code": "240",
+    "District_Name": "UPPER SIANG"
+  },
+  {
+    "LGD_State_Code": "12",
+    "District_Code": "0305",
+    "LGD_District_Code": "241",
+    "District_Name": "UPPER SUBANSIRI"
+  },
+  {
+    "LGD_State_Code": "5",
+    "District_Code": "3501",
+    "LGD_District_Code": "57",
+    "District_Name": "UTTAR KASHI"
+  },
+  {
+    "LGD_State_Code": "29",
+    "District_Code": "1527",
+    "LGD_District_Code": "550",
+    "District_Name": "UTTARA KANNADA"
+  },
+  {
+    "LGD_State_Code": "24",
+    "District_Code": "1115",
+    "LGD_District_Code": "461",
+    "District_Name": "VADODARA"
+  },
+  {
+    "LGD_State_Code": "10",
+    "District_Code": "0516",
+    "LGD_District_Code": "224",
+    "District_Name": "VAISHALI"
+  },
+  {
+    "LGD_State_Code": "24",
+    "District_Code": "1118",
+    "LGD_District_Code": "462",
+    "District_Name": "VALSAD"
+  },
+  {
+    "LGD_State_Code": "9",
+    "District_Code": "3161",
+    "LGD_District_Code": "187",
+    "District_Name": "VARANASI"
+  },
+  {
+    "LGD_State_Code": "33",
+    "District_Code": "2905",
+    "LGD_District_Code": "595",
+    "District_Name": "VELLORE"
+  },
+  {
+    "LGD_State_Code": "23",
+    "District_Code": "1727",
+    "LGD_District_Code": "437",
+    "District_Name": "VIDISHA"
+  },
+  {
+    "LGD_State_Code": "29",
+    "District_Code": "1531",
+    "LGD_District_Code": "738",
+    "District_Name": "VIJAYANAGAR"
+  },
+  {
+    "LGD_State_Code": "29",
+    "District_Code": "1507",
+    "LGD_District_Code": "530",
+    "District_Name": "VIJAYPURA"
+  },
+  {
+    "LGD_State_Code": "36",
+    "District_Code": "3615",
+    "LGD_District_Code": "698",
+    "District_Name": "Vikarabad"
+  },
+  {
+    "LGD_State_Code": "33",
+    "District_Code": "2904",
+    "LGD_District_Code": "596",
+    "District_Name": "VILLUPURAM"
+  },
+  {
+    "LGD_State_Code": "33",
+    "District_Code": "2924",
+    "LGD_District_Code": "597",
+    "District_Name": "VIRUDHUNAGAR"
+  },
+  {
+    "LGD_State_Code": "28",
+    "District_Code": "0203",
+    "LGD_District_Code": "520",
+    "District_Name": "VISAKHAPATANAM"
+  },
+  {
+    "LGD_State_Code": "28",
+    "District_Code": "0202",
+    "LGD_District_Code": "521",
+    "District_Name": "VIZIANAGARAM"
+  },
+  {
+    "LGD_State_Code": "36",
+    "District_Code": "3643",
+    "LGD_District_Code": "693",
+    "District_Name": "Wanaparthy"
+  },
+  {
+    "LGD_State_Code": "36",
+    "District_Code": "3621",
+    "LGD_District_Code": "522",
+    "District_Name": "WARANGAL"
+  },
+  {
+    "LGD_State_Code": "27",
+    "District_Code": "1826",
+    "LGD_District_Code": "498",
+    "District_Name": "WARDHA"
+  },
+  {
+    "LGD_State_Code": "27",
+    "District_Code": "1832",
+    "LGD_District_Code": "499",
+    "District_Name": "WASHIM"
+  },
+  {
+    "LGD_State_Code": "32",
+    "District_Code": "1603",
+    "LGD_District_Code": "567",
+    "District_Name": "WAYANAD"
+  },
+  {
+    "LGD_State_Code": "11",
+    "District_Code": "2804",
+    "LGD_District_Code": "228",
+    "District_Name": "WEST DISTRICT"
+  },
+  {
+    "LGD_State_Code": "17",
+    "District_Code": "2105",
+    "LGD_District_Code": "278",
+    "District_Name": "WEST GARO HILLS"
+  },
+  {
+    "LGD_State_Code": "28",
+    "District_Code": "0205",
+    "LGD_District_Code": "523",
+    "District_Name": "WEST GODAVARI"
+  },
+  {
+    "LGD_State_Code": "17",
+    "District_Code": "2101",
+    "LGD_District_Code": "275",
+    "District_Name": "WEST JAINTIA HILLS"
+  },
+  {
+    "LGD_State_Code": "12",
+    "District_Code": "0302",
+    "LGD_District_Code": "242",
+    "District_Name": "WEST KAMENG"
+  },
+  {
+    "LGD_State_Code": "18",
+    "District_Code": "0434",
+    "LGD_District_Code": "710",
+    "District_Name": "WEST KARBI ANGLONG"
+  },
+  {
+    "LGD_State_Code": "17",
+    "District_Code": "2103",
+    "LGD_District_Code": "279",
+    "District_Name": "WEST KHASI HILLS"
+  },
+  {
+    "LGD_State_Code": "12",
+    "District_Code": "0306",
+    "LGD_District_Code": "243",
+    "District_Name": "WEST SIANG"
+  },
+  {
+    "LGD_State_Code": "20",
+    "District_Code": "3408",
+    "LGD_District_Code": "343",
+    "District_Name": "WEST SINGHBHUM"
+  },
+  {
+    "LGD_State_Code": "16",
+    "District_Code": "3001",
+    "LGD_District_Code": "272",
+    "District_Name": "WEST TRIPURA"
+  },
+  {
+    "LGD_State_Code": "13",
+    "District_Code": "2304",
+    "LGD_District_Code": "250",
+    "District_Name": "WOKHA"
+  },
+  {
+    "LGD_State_Code": "36",
+    "District_Code": "3644",
+    "LGD_District_Code": "697",
+    "District_Name": "Yadadri Bhuvanagiri"
+  },
+  {
+    "LGD_State_Code": "29",
+    "District_Code": "1530",
+    "LGD_District_Code": "635",
+    "District_Name": "Yadgir"
+  },
+  {
+    "LGD_State_Code": "6",
+    "District_Code": "1202",
+    "LGD_District_Code": "76",
+    "District_Name": "YAMUNANAGAR"
+  },
+  {
+    "LGD_State_Code": "27",
+    "District_Code": "1825",
+    "LGD_District_Code": "500",
+    "District_Name": "YAVATMAL"
+  },
+  {
+    "LGD_State_Code": "13",
+    "District_Code": "2303",
+    "LGD_District_Code": "251",
+    "District_Name": "ZUNHEBOTO"
+  }
+]

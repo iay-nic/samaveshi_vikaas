@@ -1,0 +1,14 @@
+[
+  {
+    "Login_Code": "o",
+    "Login_Type": "Officer's Login",
+    "Login_Type_Hindi": "अधिकारी लॉगिन",
+    "Type": "Officer"
+  },
+
+  {
+    "Login_Code": "c",
+    "Login_Type": "Citizen Login",
+    "Login_Type_Hindi": "नागरिक लॉगिन",
+    "Type": "Citizen"
+  }]

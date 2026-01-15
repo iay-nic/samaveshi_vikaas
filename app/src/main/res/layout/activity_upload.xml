@@ -1,0 +1,745 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    tools:context=".Login.CitizenUploadActivity">
+<!--    <ImageView-->
+<!--        android:layout_width="match_parent"-->
+<!--        android:layout_marginTop="250dp"-->
+<!--        android:layout_height="300dp"-->
+<!--        android:alpha="0.2"-->
+<!--        android:src="@drawable/logo_akam"-->
+<!--        android:textColor="@color/colorPrimaryDark"-->
+<!--        android:textSize="20sp" />-->
+
+
+
+
+
+
+
+
+
+
+<!--    <ImageView-->
+<!--        android:layout_width="200dp"-->
+<!--        android:layout_height="200dp"-->
+<!--        android:layout_alignParentBottom="true"-->
+<!--        android:layout_centerHorizontal="true"-->
+<!--        android:layout_marginBottom="10dp"-->
+<!--        android:alpha="0.5"-->
+<!--        android:src="@drawable/logo_gkra"-->
+<!--        android:textColor="@color/colorPrimaryDark"-->
+<!--        android:textSize="20sp" />-->
+    <include
+        android:id="@+id/tool"
+        layout="@layout/header" />
+
+    <include
+        android:id="@+id/footer"
+        layout="@layout/footer"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_alignParentBottom="true"
+        android:layout_alignParentLeft="true"
+        android:layout_alignParentStart="true" />
+
+    <ScrollView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_above="@+id/footer"
+        android:layout_below="@+id/tool">
+
+        <RelativeLayout
+            android:layout_width="wrap_content"
+            android:layout_height="fill_parent"
+            android:focusable="true"
+            android:focusableInTouchMode="true">
+
+
+            <TextView
+                android:id="@+id/text"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_below="@+id/imageView"
+                android:textColor="@color/white"
+                android:background="@color/app_color"
+                android:textSize="15sp"
+                android:layout_marginRight="10dp"
+                android:layout_marginLeft="10dp"
+                android:layout_marginTop="10dp"
+                android:paddingTop="8dp"
+                android:paddingBottom="8dp"
+                android:paddingRight="10dp"
+                android:paddingLeft="10dp"
+                android:textStyle="bold" />
+<!--            android:layout_alignParentStart="true"-->
+<!--            android:layout_alignParentEnd="true"-->
+<!--            android:layout_alignParentRight="true"-->
+<!--            android:layout_marginTop="10dp"-->
+<!--            android:background="@color/app_color"-->
+<!--            android:paddingTop="8dp"-->
+<!--            android:paddingBottom="8dp"-->
+<!--            android:text=""-->
+
+            <TextView
+                android:id="@+id/textViewDesc"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_below="@+id/text"
+                android:layout_alignStart="@+id/textView1"
+                android:layout_alignLeft="@+id/textView1"
+                android:text=""
+                android:textColor="@color/black"
+                android:textStyle="italic" />
+
+
+            <LinearLayout
+                android:id="@+id/linearLayout"
+                android:visibility="gone"
+                android:layout_width="match_parent"
+                android:layout_marginTop="10dp"
+                android:layout_below="@+id/textViewDesc"
+                android:layout_height="wrap_content"
+                android:orientation="horizontal">
+
+                <com.google.android.material.textfield.TextInputLayout
+                    android:id="@+id/inputLayoutStartDate"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:background="@drawable/shadow_background2"
+                    android:drawablePadding="5dp"
+                    android:drawableTint="@color/grey"
+                    android:layout_alignParentLeft="true"
+                    android:layout_below="@+id/floatingActionButton"
+                    android:layout_marginLeft="10dp"
+                    android:layout_marginRight="10dp"
+                    android:layout_weight="1">
+                    <EditText
+                        android:id="@+id/etStartDate"
+                        android:layout_width="match_parent"
+                        android:layout_height="45dp"
+                        android:background="@null"
+                        android:paddingLeft="10dp"
+                        android:layout_marginLeft="10dp"
+                        android:layout_marginRight="10dp"
+                        android:filterTouchesWhenObscured="true"
+                        android:focusable="false"
+                        android:textColorHint="@color/grey"
+                        android:focusableInTouchMode="false"
+                        android:hint="@string/event_start_date"
+                        android:inputType="none"
+
+                        android:maxLines="1" />
+                </com.google.android.material.textfield.TextInputLayout>
+
+                <com.google.android.material.textfield.TextInputLayout
+                    android:id="@+id/inputLayoutEndDate"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:background="@drawable/shadow_background2"
+                    android:drawablePadding="5dp"
+                    android:drawableTint="@color/grey"
+                    android:layout_alignParentLeft="true"
+                    android:layout_below="@+id/floatingActionButton"
+                    android:layout_marginLeft="10dp"
+                    android:layout_marginRight="10dp"
+                    android:layout_weight="1">
+
+
+                    <EditText
+                        android:id="@+id/etEndDate"
+                        android:layout_width="match_parent"
+                        android:layout_height="45dp"
+                        android:layout_marginLeft="10dp"
+                        android:layout_marginRight="10dp"
+                        android:paddingLeft="10dp"
+                        android:filterTouchesWhenObscured="true"
+                        android:focusable="false"
+                        android:background="@null"
+                        android:focusableInTouchMode="false"
+                        android:hint="@string/event_end_date"
+                        android:textColorHint="@color/grey"
+                        android:inputType="none"
+                        android:maxLines="1" />
+                </com.google.android.material.textfield.TextInputLayout>
+
+
+            </LinearLayout>
+            <com.weiwangcn.betterspinner.library.material.MaterialBetterSpinner
+                android:id="@+id/spinner1"
+                android:visibility="gone"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginLeft="15dp"
+                android:layout_marginRight="15dp"
+                android:layout_marginTop="10dp"
+                android:hint="@string/event_mode"
+                android:background="@drawable/shadow_background2"
+                android:textSize="18sp"
+                android:textColor="@color/highlightlogin"
+                android:textColorHint="@color/app_color"
+                android:layout_below="@+id/linearLayout"
+                app:met_floatingLabel="normal" />
+            <TextView
+                android:layout_width="wrap_content"
+                android:id="@+id/textselfee"
+                android:layout_height="wrap_content"
+                 android:textColor="@color/black"
+                android:textSize="15sp"
+                android:layout_marginLeft="10dp"
+                android:layout_marginTop="10dp"
+                android:textStyle="bold"
+                android:layout_below="@+id/spinner1"
+                android:text="@string/upload_with_logo" />
+
+            <TableRow
+                android:layout_width="match_parent"
+                android:id="@+id/tableRowselfie1"
+                android:layout_height="120dp"
+                android:layout_below="@+id/textselfee"
+                android:layout_marginTop="-5dp"
+                android:layout_weight="1"
+                android:orientation="horizontal"
+                android:padding="10dp">
+
+                <ImageView
+                    android:id="@+id/imageViewEyeBlink"
+                    android:layout_width="match_parent"
+                    android:layout_height="match_parent"
+                    android:layout_below="@+id/linearLayout2"
+                    android:layout_alignParentStart="true"
+                    android:layout_alignParentLeft="true"
+                    android:layout_weight="1"
+                    android:screenOrientation="landscape"
+                    android:paddingRight="5dp"
+                    android:scaleType="fitXY"
+                    app:srcCompat="@drawable/icon_selfie_color" />
+<!--                <com.xlythe.view.camera.CameraView-->
+<!--                    android:id="@+id/camera"-->
+<!--                    android:layout_width="match_parent"-->
+<!--                    android:layout_height="match_parent"-->
+<!--                    android:layout_gravity="center"-->
+<!--                    android:keepScreenOn="true"-->
+<!--                    app:cameraAudio="on"-->
+<!--                    app:cameraCropOutput="false"-->
+<!--                    app:cameraFacing="back"-->
+<!--                    app:cameraFlash="off"-->
+<!--                    app:cameraGestureLongTap="none"-->
+<!--                    app:cameraGesturePinch="zoom"-->
+<!--                    app:cameraGestureScrollHorizontal="exposureCorrection"-->
+<!--                    app:cameraGestureScrollVertical="none"-->
+<!--                    app:cameraGrid="off"-->
+<!--                    app:cameraJpegQuality="100"-->
+<!--                    app:cameraPlaySounds="true"-->
+<!--                    app:cameraSessionType="video"-->
+<!--                    app:cameraVideoQuality="max480p" />-->
+
+
+<!--                <com.xlythe.view.camera.CameraView-->
+<!--                    xmlns:camera="http://schemas.android.com/apk/res-auto"-->
+<!--                    android:id="@id/camera"-->
+<!--                    android:layout_width="match_parent"-->
+<!--                    android:layout_height="match_parent"-->
+<!--                    camera:quality="high"-->
+<!--                    camera:lensFacing="back"-->
+<!--                    camera:maxVideoDuration="10000"-->
+<!--                    camera:maxVideoSize="10000000" />-->
+
+
+
+<!--                app:cameraGestureTap="focus"-->
+                <ImageView
+                    android:layout_width="match_parent"
+                    android:layout_height="match_parent"
+                    android:layout_below="@+id/linearLayout2"
+                    android:layout_alignParentStart="true"
+                    android:layout_alignParentLeft="true"
+                    android:layout_weight="1"
+                    android:paddingRight="5dp"
+                    android:scaleType="fitXY"
+                    android:visibility="invisible"
+                    />
+
+                <ImageView
+                    android:layout_width="match_parent"
+                    android:layout_height="match_parent"
+                    android:layout_below="@+id/linearLayout2"
+                    android:layout_alignParentStart="true"
+                    android:layout_alignParentLeft="true"
+                    android:layout_weight="1"
+                    android:scaleType="fitXY"
+                    android:visibility="invisible" />
+
+
+            </TableRow>
+
+
+
+
+
+
+
+
+
+
+            <TextView
+                android:id="@+id/textView1"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_below="@+id/tableRowselfie1"
+                android:layout_marginLeft="10dp"
+                android:layout_marginTop="10dp"
+                android:text="@string/capture_image_text"
+                android:textColor="@color/black"
+                android:textSize="15sp"
+                android:textStyle="bold" />
+
+            <TableRow
+                android:id="@+id/tableRow1"
+                android:layout_width="match_parent"
+                android:layout_height="120dp"
+                android:layout_below="@+id/textView1"
+                android:layout_marginLeft="10dp"
+                android:layout_marginRight="10dp"
+                android:layout_weight="1"
+                android:orientation="horizontal"
+                android:padding="10dp">
+
+
+                <ImageView
+                    android:id="@+id/imageView1"
+                    android:layout_width="match_parent"
+                    android:layout_height="match_parent"
+                    android:layout_alignParentLeft="true"
+                    android:layout_alignParentStart="true"
+                    android:layout_below="@+id/linearLayout2"
+                    android:layout_weight="1"
+                    android:paddingRight="5dp"
+                    android:scaleType="fitXY"
+                    android:src="@drawable/icon_add_photo" />
+
+                <ImageView
+                    android:id="@+id/imageView2"
+                    android:layout_width="match_parent"
+                    android:layout_height="match_parent"
+                    android:layout_alignParentLeft="true"
+                    android:layout_alignParentStart="true"
+                    android:layout_below="@+id/linearLayout2"
+                    android:layout_weight="1"
+                    android:paddingRight="5dp"
+                    android:scaleType="fitXY"
+                    android:src="@drawable/icon_add_photo"
+                    android:visibility="invisible" />
+
+                <ImageView
+                    android:id="@+id/imageView3"
+                    android:layout_width="match_parent"
+                    android:layout_height="match_parent"
+                    android:layout_alignParentLeft="true"
+                    android:layout_alignParentStart="true"
+                    android:layout_below="@+id/linearLayout2"
+                    android:layout_weight="1"
+                    android:scaleType="fitXY"
+                    android:src="@drawable/icon_add_photo"
+                    android:visibility="invisible" />
+
+
+            </TableRow>
+
+
+
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:id="@+id/textvideo"
+                android:layout_height="wrap_content"
+                android:textColor="@color/black"
+                android:textSize="15sp"
+                android:layout_marginLeft="10dp"
+                android:layout_marginTop="10dp"
+                android:textStyle="bold"
+                android:layout_below="@+id/tableRow1"
+                android:text="@string/capture_video_text" />
+
+            <TableRow
+                android:layout_width="match_parent"
+                android:id="@+id/tableRowsVideo"
+                android:layout_height="120dp"
+                android:layout_marginLeft="10dp"
+                android:layout_below="@+id/textvideo"
+                android:layout_marginTop="5dp"
+                android:layout_weight="1"
+                android:orientation="horizontal"
+                android:padding="10dp">
+
+                <VideoView
+                    android:id="@+id/imageViewVideo"
+                    android:layout_width="120dp"
+                    android:layout_height="120dp"
+                    android:scaleType="fitXY"
+                    android:visibility="gone"
+
+
+                   />
+<!--                android:visibility="gone"-->
+
+                <ImageView
+                    android:id="@+id/imageView_video"
+                    android:layout_width="match_parent"
+                    android:layout_height="match_parent"
+                    android:layout_alignParentLeft="true"
+                    android:layout_alignParentStart="true"
+                    android:layout_below="@+id/linearLayout2"
+                    android:layout_weight="1"
+                    android:paddingRight="5dp"
+                    android:scaleType="fitXY"
+                    android:src="@drawable/icon_video" />
+<!--                <ImageView-->
+<!--                    android:id="@+id/imvideo"-->
+<!--                    android:layout_width="match_parent"-->
+<!--                    android:layout_height="match_parent"-->
+<!--                    android:layout_alignParentLeft="true"-->
+<!--                    android:visibility="gone"-->
+<!--                    android:layout_alignParentStart="true"-->
+<!--                    android:layout_below="@+id/linearLayout2"-->
+<!--                    android:paddingRight="5dp"-->
+<!--                    android:scaleType="fitXY"-->
+<!--                    android:src="@drawable/icon_video" />-->
+
+
+
+
+
+<!--                android:background="@drawable/video_icon"-->
+
+
+
+
+
+
+
+
+                <!--                <com.xlythe.view.camera.CameraView-->
+                <!--                    android:id="@+id/camera"-->
+                <!--                    android:layout_width="match_parent"-->
+                <!--                    android:layout_height="match_parent"-->
+                <!--                    android:layout_gravity="center"-->
+                <!--                    android:keepScreenOn="true"-->
+                <!--                    app:cameraAudio="on"-->
+                <!--                    app:cameraCropOutput="false"-->
+                <!--                    app:cameraFacing="back"-->
+                <!--                    app:cameraFlash="off"-->
+                <!--                    app:cameraGestureLongTap="none"-->
+                <!--                    app:cameraGesturePinch="zoom"-->
+                <!--                    app:cameraGestureScrollHorizontal="exposureCorrection"-->
+                <!--                    app:cameraGestureScrollVertical="none"-->
+                <!--                    app:cameraGrid="off"-->
+                <!--                    app:cameraJpegQuality="100"-->
+                <!--                    app:cameraPlaySounds="true"-->
+                <!--                    app:cameraSessionType="video"-->
+                <!--                    app:cameraVideoQuality="max480p" />-->
+
+
+                <!--                <com.xlythe.view.camera.CameraView-->
+                <!--                    xmlns:camera="http://schemas.android.com/apk/res-auto"-->
+                <!--                    android:id="@id/camera"-->
+                <!--                    android:layout_width="match_parent"-->
+                <!--                    android:layout_height="match_parent"-->
+                <!--                    camera:quality="high"-->
+                <!--                    camera:lensFacing="back"-->
+                <!--                    camera:maxVideoDuration="10000"-->
+                <!--                    camera:maxVideoSize="10000000" />-->
+
+
+
+                <!--                app:cameraGestureTap="focus"-->
+                <ImageView
+                    android:layout_width="match_parent"
+                    android:layout_height="match_parent"
+                    android:layout_below="@+id/linearLayout2"
+                    android:layout_alignParentStart="true"
+                    android:layout_alignParentLeft="true"
+                    android:layout_weight="1"
+                    android:paddingRight="5dp"
+                    android:scaleType="fitXY"
+                    android:visibility="invisible" />
+
+                <ImageView
+                    android:layout_width="match_parent"
+                    android:layout_height="match_parent"
+                    android:layout_below="@+id/linearLayout2"
+                    android:layout_alignParentStart="true"
+                    android:layout_alignParentLeft="true"
+                    android:layout_weight="1"
+                    android:scaleType="fitXY"
+                    android:visibility="invisible" />
+
+
+            </TableRow>
+
+
+
+
+
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:id="@+id/event_detail"
+                android:layout_height="wrap_content"
+                android:textColor="@color/black"
+                android:textSize="15sp"
+                android:visibility="gone"
+                android:layout_marginLeft="10dp"
+                android:layout_marginTop="10dp"
+                android:textStyle="bold"
+                android:layout_below="@+id/tableRowsVideo"
+                android:text="@string/event_details" />
+
+            <EditText
+                android:id="@+id/editTextEvent"
+                android:layout_width="wrap_content"
+                android:layout_height="100dp"
+                android:visibility="gone"
+                android:layout_marginTop="10dp"
+                android:layout_below="@+id/event_detail"
+                android:layout_alignStart="@+id/tableRow1"
+                android:layout_alignLeft="@+id/tableRow1"
+                android:layout_alignEnd="@+id/tableRow1"
+                android:layout_alignRight="@+id/tableRow1"
+                android:background="@drawable/shadow_background2"
+                android:ems="10"
+                android:hint="@string/event_details2"
+                android:inputType="textPersonName"
+                android:paddingLeft="10dp" />
+
+
+
+
+
+
+
+
+
+
+
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:id="@+id/janbhaderi"
+                android:layout_height="wrap_content"
+                android:textColor="@color/black"
+                android:visibility="gone"
+                android:textSize="15sp"
+                android:layout_marginLeft="10dp"
+                android:layout_marginTop="10dp"
+                android:textStyle="bold"
+                android:layout_below="@+id/editTextEvent"
+                android:text="@string/janbhagedari" />
+            <EditText
+                android:id="@+id/editTextJanbhagedari"
+                android:layout_width="wrap_content"
+                android:layout_height="50dp"
+                android:layout_marginTop="10dp"
+                android:visibility="gone"
+                android:layout_below="@+id/janbhaderi"
+                android:layout_alignStart="@+id/tableRow1"
+                android:layout_alignLeft="@+id/tableRow1"
+                android:layout_alignEnd="@+id/tableRow1"
+                android:layout_alignRight="@+id/tableRow1"
+                android:background="@drawable/shadow_background2"
+                android:ems="10"
+                android:digits="1234567890"
+                android:maxLength="10"
+                android:hint="@string/janbhagedari2"
+                android:inputType="numberDecimal"
+                android:paddingLeft="10dp" />
+
+
+
+
+
+
+
+
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:id="@+id/photocaption"
+                android:layout_height="wrap_content"
+                android:textColor="@color/black"
+                android:textSize="15sp"
+                android:layout_marginLeft="10dp"
+                android:layout_marginTop="10dp"
+                android:textStyle="bold"
+                android:layout_below="@+id/editTextJanbhagedari"
+                android:text="@string/add_remark" />
+
+
+
+
+
+
+            <EditText
+                android:id="@+id/editTextRemark"
+                android:layout_width="wrap_content"
+                android:layout_height="100dp"
+                android:layout_marginTop="10dp"
+                android:layout_below="@+id/photocaption"
+                android:layout_alignStart="@+id/tableRow1"
+                android:layout_alignLeft="@+id/tableRow1"
+                android:layout_alignEnd="@+id/tableRow1"
+                android:layout_alignRight="@+id/tableRow1"
+                android:background="@drawable/shadow_background2"
+                android:ems="10"
+                android:hint="@string/add_remark"
+                android:inputType="textPersonName"
+                android:paddingLeft="10dp" />
+
+            <TextView
+                android:id="@+id/textView2"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_below="@+id/editTextRemark"
+                android:layout_marginLeft="10dp"
+                android:text="Video"
+                android:textColor="@color/black"
+                android:textSize="15sp"
+                android:textStyle="bold"
+                android:visibility="gone" />
+
+            <VideoView
+                android:id="@+id/videoView"
+                android:layout_width="fill_parent"
+                android:layout_height="300dp"
+                android:layout_alignEnd="@+id/tableRow1"
+                android:layout_alignLeft="@+id/textView2"
+                android:layout_alignRight="@+id/tableRow1"
+                android:layout_alignStart="@+id/textView2"
+                android:layout_below="@+id/textView2"
+                android:visibility="gone" />
+
+            <TextView
+                android:id="@+id/textView3"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_below="@+id/videoView"
+                android:layout_marginLeft="10dp"
+                android:layout_marginTop="10dp"
+                android:text="@string/write_testimonial_text"
+                android:textColor="@color/black"
+                android:textSize="15sp"
+                android:textStyle="bold" />
+
+            <EditText
+                android:id="@+id/editTextTestimonial"
+                android:layout_width="fill_parent"
+                android:layout_height="100dp"
+                android:layout_below="@+id/textView3"
+                android:layout_marginBottom="10dp"
+                android:layout_marginLeft="10dp"
+                android:layout_marginRight="10dp"
+                android:layout_marginTop="5dp"
+                android:background="@drawable/shadow_background2"
+                android:drawablePadding="5dp"
+                android:drawableTint="@color/highlightlogin"
+                android:hint="@string/testimonial"
+                android:maxLines="1"
+                android:padding="10dp"
+                android:paddingLeft="30dp"
+                android:singleLine="true"
+                android:textColor="#000000" />
+
+            <CheckBox
+                android:id="@+id/checkBox"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginLeft="10dp"
+                android:layout_marginTop="10dp"
+                android:layout_below="@+id/editTextTestimonial"
+                android:visibility="visible"
+                android:text="@string/testimon_chk"/>
+             <TextView
+                 android:layout_width="wrap_content"
+                 android:id="@+id/rate"
+                 android:layout_below="@+id/checkBox"
+                 android:layout_marginLeft="10dp"
+                 android:layout_marginTop="10dp"
+                 android:textStyle="bold"
+                 android:textColor="@color/black"
+                 android:layout_height="wrap_content"
+                 android:text="@string/rate"/>
+
+            <RatingBar
+                android:id="@+id/ratingBar"
+                android:layout_width="wrap_content"
+                android:layout_height="40dp"
+                android:outlineAmbientShadowColor="@color/main_green_color"
+                android:layout_marginLeft="10dp"
+                android:layout_marginTop="10dp"
+                app:layout_constraintStart_toStartOf="parent"
+                 app:layout_constraintTop_toTopOf="parent"
+                android:layout_below="@+id/rate"
+                            />
+            <!--            app:layout_constraintStart_toStartOf="parent"-->
+<!--            app:layout_constraintTop_toTopOf="parent"-->
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:id="@+id/lin1"
+                android:layout_height="wrap_content"
+                android:layout_alignEnd="@+id/editTextTestimonial"
+                android:layout_alignLeft="@+id/editTextTestimonial"
+                android:layout_alignRight="@+id/editTextTestimonial"
+                android:layout_alignStart="@+id/editTextTestimonial"
+                android:layout_below="@+id/ratingBar"
+                android:layout_marginTop="20dp"
+                android:layout_marginBottom="10dp">
+
+                <Button
+                    android:id="@+id/buttonCancel"
+                    android:layout_width="fill_parent"
+                    android:layout_height="40dp"
+                    android:layout_alignLeft="@+id/checkBox"
+                    android:layout_alignStart="@+id/checkBox"
+                    android:layout_below="@+id/checkBox"
+                    android:layout_marginRight="10dp"
+                    android:layout_weight="0.1"
+                    android:background="@color/orange"
+                    android:text="@string/cancel"
+                    android:textAllCaps="false"
+                    android:textColor="@color/white" />
+
+                <Button
+                    android:id="@+id/buttonUpload"
+                    android:layout_width="fill_parent"
+                    android:layout_height="40dp"
+                    android:layout_alignEnd="@+id/checkBox2"
+                    android:layout_alignRight="@+id/checkBox2"
+                    android:layout_below="@+id/checkBox2"
+                    android:layout_marginLeft="10dp"
+                    android:layout_weight="0.1"
+                    android:background="@color/app_color"
+                    android:text="@string/upload"
+                    android:textAllCaps="false"
+                    android:textColor="@color/white" />
+            </LinearLayout>
+
+
+
+<!--            logo_akam-->
+
+            <ImageView
+                android:layout_width="match_parent"
+                android:layout_height="300dp"
+                android:src="@drawable/logo_id"
+                android:layout_below="@+id/lin1"
+                android:padding="70dp"
+                android:layout_centerHorizontal="true"
+                android:layout_alignParentBottom="true"
+                android:textColor="@color/colorPrimaryDark"
+                android:textSize="20sp" />
+        </RelativeLayout>
+    </ScrollView>
+</RelativeLayout>

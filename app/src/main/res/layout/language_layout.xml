@@ -1,0 +1,56 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#FAFAFA"
+    android:orientation="vertical">
+
+    <TextView
+        android:id="@+id/textView10"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:background="@color/app_color"
+        android:gravity="center"
+        android:padding="10dp"
+        android:textSize="18sp"
+        android:text="@string/choose_language"
+        android:textColor="@color/white" />
+
+    <RadioGroup
+        android:id="@+id/radio"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_alignEnd="@+id/textView10"
+        android:layout_alignLeft="@+id/textView10"
+        android:layout_alignRight="@+id/textView10"
+        android:layout_alignStart="@+id/textView10"
+        android:layout_below="@+id/textView10"
+        android:layout_marginLeft="10dp"
+        android:orientation="vertical">
+
+
+        <RadioButton
+            android:id="@+id/radioButtonHindi"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_alignLeft="@+id/loginText"
+            android:layout_alignStart="@+id/loginText"
+            android:layout_below="@+id/loginText"
+            android:layout_weight="1"
+            android:checked="true"
+            android:text="@string/hindi"
+            android:textSize="15sp" />
+
+        <RadioButton
+            android:id="@+id/radioButtonEnglish"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_alignEnd="@+id/loginText"
+            android:layout_alignRight="@+id/loginText"
+            android:layout_below="@+id/loginText"
+            android:layout_weight="1"
+            android:text="@string/english"
+            android:textSize="15sp" />
+    </RadioGroup>
+
+</RelativeLayout>

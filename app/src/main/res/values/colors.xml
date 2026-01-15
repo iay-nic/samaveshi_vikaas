@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="colorPrimary">#212121</color>
+<!--    212121-->
+    <color name="colorPrimaryDark">#0b59a8</color>
+    <color name="colorAccent">#148a1d</color>
+    <color name="app_color">#148a1d</color>
+    <color name="white">#fff</color>
+    <color name="highlightlogin">#696969</color>
+    <color name="orange">#E64A19</color>
+    <color name="dark_grey">#696969</color>
+    <color name="grey">#d2d2d2</color>
+    <color name="blue">#0a64ff</color>
+
+    <color name="purple_200">#FFBB86FC</color>
+    <color name="purple_500">#FF6200EE</color>
+</resources>

@@ -1,0 +1,224 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.drawerlayout.widget.DrawerLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/drawer_layout"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#ffffff"
+    tools:context=".Login.CitizenUploadActivity">
+
+    <FrameLayout
+        android:id="@+id/main_fragment_container"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent" />
+
+    <!-- The navigation drawer -->
+    <ListView
+        android:id="@+id/left_drawer"
+        android:layout_width="250dp"
+        android:layout_height="match_parent"
+        android:layout_gravity="start"
+        android:background="#fff"
+        android:choiceMode="singleChoice"
+        android:divider="@android:color/darker_gray"
+        android:dividerHeight="1dp" />
+
+    <RelativeLayout
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        tools:context=".Login.CitizenUploadActivity">
+
+
+<!--        <ImageView-->
+<!--            android:layout_width="match_parent"-->
+<!--            android:layout_height="300dp"-->
+<!--            android:src="@drawable/logo_id"-->
+<!--            android:padding="80dp"-->
+<!--            android:layout_alignParentBottom="true"-->
+<!--            android:textColor="@color/colorPrimaryDark"-->
+<!--            android:textSize="20sp" />-->
+
+        <include
+            android:id="@+id/tool"
+            layout="@layout/header" />
+
+        <include
+            android:id="@+id/footer"
+            layout="@layout/footer"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_alignParentBottom="true"
+            android:layout_alignParentLeft="true"
+            android:layout_alignParentStart="true" />
+
+        <ScrollView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_above="@id/footer"
+            android:layout_below="@+id/tool">
+
+            <RelativeLayout
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content">
+                <com.weiwangcn.betterspinner.library.material.MaterialBetterSpinner
+                    android:id="@+id/spinnerEventtype"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginLeft="10dp"
+                    android:layout_marginRight="10dp"
+                    android:layout_marginTop="10dp"
+                    android:hint="@string/select_event_type"
+                    android:textColor="@color/highlightlogin"
+                    android:textColorHint="@color/app_color"
+                    android:textSize="15sp"
+                    app:met_floatingLabel="normal" />
+
+                <com.weiwangcn.betterspinner.library.material.MaterialBetterSpinner
+                    android:id="@+id/spinner1"
+                    android:layout_below="@+id/spinnerEventtype"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginLeft="10dp"
+                    android:layout_marginRight="10dp"
+                    android:layout_marginTop="10dp"
+                    android:hint="@string/select_state"
+                    android:textColor="@color/highlightlogin"
+                    android:textColorHint="@color/app_color"
+                    android:textSize="15sp"
+                    app:met_floatingLabel="normal" />
+
+                <com.weiwangcn.betterspinner.library.material.MaterialBetterSpinner
+                    android:id="@+id/spinner2"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_below="@+id/spinner1"
+                    android:layout_marginLeft="10dp"
+                    android:layout_marginRight="10dp"
+                    android:layout_marginTop="10dp"
+                    android:hint="@string/select_district"
+                    android:textColor="@color/highlightlogin"
+                    android:textColorHint="@color/app_color"
+                    android:textSize="15sp"
+                    app:met_floatingLabel="normal" />
+
+                <com.weiwangcn.betterspinner.library.material.MaterialBetterSpinner
+                    android:id="@+id/spinner3"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_below="@+id/spinner2"
+                    android:layout_marginLeft="10dp"
+                    android:layout_marginRight="10dp"
+                    android:layout_marginTop="10dp"
+                    android:hint="@string/select_block"
+                    android:textColor="@color/highlightlogin"
+                    android:textColorHint="#05ab9a"
+                    android:textSize="15sp"
+                    app:met_floatingLabel="normal" />
+
+                <com.weiwangcn.betterspinner.library.material.MaterialBetterSpinner
+                    android:id="@+id/spinner4"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_below="@+id/spinner3"
+                    android:layout_marginLeft="10dp"
+                    android:layout_marginRight="10dp"
+                    android:layout_marginTop="10dp"
+                    android:hint="@string/select_panchayat"
+                    android:visibility="gone"
+                    android:textColor="@color/highlightlogin"
+                    android:textColorHint="#05ab9a"
+                    android:textSize="15sp"
+                    app:met_floatingLabel="normal" />
+
+
+                <com.weiwangcn.betterspinner.library.material.MaterialBetterSpinner
+                    android:id="@+id/spinner5"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_below="@+id/spinner4"
+                    android:layout_marginLeft="10dp"
+                    android:layout_marginTop="10dp"
+                    android:layout_marginRight="10dp"
+                    android:hint="@string/select_campaigns"
+                    android:textColor="@color/highlightlogin"
+                    android:textColorHint="#05ab9a"
+                    android:textSize="15sp"
+                    app:met_floatingLabel="normal" />
+                <com.weiwangcn.betterspinner.library.material.MaterialBetterSpinner
+                    android:id="@+id/spinner7"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_below="@+id/spinner5"
+                    android:layout_marginLeft="10dp"
+                    android:layout_marginTop="10dp"
+                    android:layout_marginRight="10dp"
+                    android:hint="@string/select_event"
+                    android:textColor="@color/highlightlogin"
+                    android:textColorHint="#05ab9a"
+                    android:textSize="15sp"
+                    app:met_floatingLabel="normal" />
+
+                <com.weiwangcn.betterspinner.library.material.MaterialBetterSpinner
+                    android:id="@+id/spinner6"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_below="@+id/spinner7"
+                    android:layout_marginLeft="10dp"
+                    android:layout_marginRight="10dp"
+                    android:layout_marginTop="10dp"
+                    android:hint="@string/select_sub_event"
+                    android:textColor="@color/highlightlogin"
+                    android:textColorHint="#05ab9a"
+                    android:textSize="15sp"
+                    app:met_floatingLabel="normal" />
+
+                <AutoCompleteTextView
+                    android:id="@+id/autoCompleteTextView"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_below="@+id/spinner6"
+                    android:layout_marginLeft="10dp"
+                    android:layout_marginRight="10dp"
+                    android:ems="10"
+                    android:visibility="gone"
+                    android:focusableInTouchMode="false"
+                    android:hint="@string/select_work_sub">
+
+                    <requestFocus />
+                </AutoCompleteTextView>
+
+
+                <Button
+                    android:id="@+id/buttonUpload"
+                    android:layout_width="wrap_content"
+                    android:layout_height="40dp"
+                    android:layout_below="@+id/autoCompleteTextView"
+                    android:layout_alignStart="@+id/spinner7"
+                    android:layout_alignLeft="@+id/spinner7"
+                    android:layout_alignEnd="@+id/spinner7"
+                    android:layout_alignRight="@+id/spinner7"
+                    android:layout_marginTop="10dp"
+                    android:background="@color/app_color"
+                    android:text="@string/upload_photo"
+                    android:textAllCaps="false"
+                    android:textColor="@color/white" />
+                <ImageView
+                    android:layout_width="match_parent"
+                    android:layout_height="100dp"
+                    android:layout_marginTop="20dp"
+                    android:src="@drawable/logo_id"
+                    android:layout_below="@+id/buttonUpload"
+                    android:textColor="@color/colorPrimaryDark"
+                    android:textSize="20sp" />
+                <TextView
+                    android:id="@+id/textViewMessage"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_below="@+id/spinner6"
+                    android:layout_centerHorizontal="true"
+                    android:layout_marginTop="5dp" />
+            </RelativeLayout>
+        </ScrollView>
+    </RelativeLayout>
+</androidx.drawerlayout.widget.DrawerLayout>

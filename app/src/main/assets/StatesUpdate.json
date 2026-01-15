@@ -1,0 +1,183 @@
+[
+  {
+    "State_Name": "ANDAMAN AND NICOBAR",
+    "State_Name_Hindi": "अंडमान व नोकोबार",
+    "LGD_State_Code": "35"
+  },
+  {
+    "State_Name": "ANDHRA PRADESH",
+    "State_Name_Hindi": "आंध्र प्रदेश",
+    "LGD_State_Code": "28"
+  },
+  {
+    "State_Name": "ARUNACHAL PRADESH",
+    "State_Name_Hindi": "अरुणाचल प्रदेश",
+    "LGD_State_Code": "12"
+  },
+  {
+    "State_Name": "ASSAM",
+    "State_Name_Hindi": "असम",
+    "LGD_State_Code": "18"
+  },
+  {
+    "State_Name": "BIHAR",
+    "State_Name_Hindi": "बिहार",
+    "LGD_State_Code": "10"
+  },
+  {
+    "State_Name": "CHHATTISGARH",
+    "State_Name_Hindi": "छत्तीसगढ़",
+    "LGD_State_Code": "22"
+  },
+
+  {
+    "State_Name": "GOA",
+    "State_Name_Hindi": "गोवा ",
+    "LGD_State_Code": "30"
+  },
+  {
+    "State_Name": "GUJARAT",
+    "State_Name_Hindi": "गुजरात",
+    "LGD_State_Code": "24"
+  },
+  {
+    "State_Name": "HARYANA",
+    "State_Name_Hindi": "हरियाणा",
+    "LGD_State_Code": "6"
+  },
+  {
+    "State_Name": "HIMACHAL PRADESH",
+    "State_Name_Hindi": "हिमाचल प्रदेश",
+    "LGD_State_Code": "2"
+  },
+  {
+    "State_Name": "JAMMU AND KASHMIR",
+    "State_Name_Hindi": "जम्मू कश्मीर",
+    "LGD_State_Code": "1"
+  },
+  {
+    "State_Name": "JHARKHAND",
+    "State_Name_Hindi": "झारखंड",
+    "LGD_State_Code": "20"
+  },
+  {
+    "State_Name": "KARNATAKA",
+    "State_Name_Hindi": "कर्नाटक",
+    "LGD_State_Code": "29"
+  },
+  {
+    "State_Name": "KERALA",
+    "State_Name_Hindi": "केरल",
+    "LGD_State_Code": "32"
+  },
+  {
+    "State_Name": "LADAKH",
+    "State_Name_Hindi": "लद्दाख",
+    "LGD_State_Code": "37"
+  },
+  {
+    "State_Name": "LAKSHADWEEP",
+    "State_Name_Hindi": "लक्षद्वीप",
+    "LGD_State_Code": "31"
+  },
+  {
+    "State_Name": "MADHYA PRADESH",
+    "State_Name_Hindi": "मध्य प्रदेश",
+    "LGD_State_Code": "23"
+  },
+  {
+    "State_Name": "MAHARASHTRA",
+    "State_Name_Hindi": "महाराष्ट्र",
+    "LGD_State_Code": "27"
+  },
+  {
+    "State_Name": "MANIPUR",
+    "State_Name_Hindi": "मणिपुर",
+    "LGD_State_Code": "14"
+  },
+  {
+    "State_Name": "MEGHALAYA",
+    "State_Name_Hindi": "मेघालय",
+    "LGD_State_Code": "17"
+  },
+  {
+    "State_Name": "MIZORAM",
+    "State_Name_Hindi": "मिजोरम",
+    "LGD_State_Code": "15"
+  },
+  {
+    "State_Name": "NAGALAND",
+    "State_Name_Hindi": "नागालैंड",
+    "LGD_State_Code": "13"
+  },
+  {
+    "State_Name": "ODISHA",
+    "State_Name_Hindi": "ओडिशा",
+    "LGD_State_Code": "21"
+  },
+  {
+    "State_Name": "PUDUCHERRY",
+    "State_Name_Hindi": "पुडुचेरी",
+    "LGD_State_Code": "34"
+  },
+  {
+    "State_Name": "PUNJAB",
+    "State_Name_Hindi": "पंजाब",
+    "LGD_State_Code": "3"
+  },
+  {
+    "State_Name": "RAJASTHAN",
+    "State_Name_Hindi": "राजस्थान",
+    "LGD_State_Code": "8"
+  },
+  {
+    "State_Name": "SIKKIM",
+    "State_Name_Hindi": "सिक्किम",
+    "LGD_State_Code": "11"
+  },
+  {
+    "State_Name": "TAMIL NADU",
+    "State_Name_Hindi": "तमिलनाडु",
+    "LGD_State_Code": "33"
+  },
+  {
+    "State_Name": "TELANGANA",
+    "State_Name_Hindi": "तेलंगाना",
+    "LGD_State_Code": "36"
+  },
+  {
+    "State_Name": "THE DADRA AND NAGAR HAVELI AND DAMAN AND DIU",
+    "State_Name_Hindi": "दादरा और नगर \n हवेली दमन और दीव",
+    "LGD_State_Code": "38"
+  },
+  {
+    "State_Name": "TRIPURA",
+    "State_Name_Hindi": "त्रिपुरा",
+    "LGD_State_Code": "16"
+  },
+  {
+    "State_Name": "UTTAR PRADESH",
+    "State_Name_Hindi": "उत्तर प्रदेश",
+    "LGD_State_Code": "9"
+  },
+  {
+    "State_Name": "UTTARAKHAND",
+    "State_Name_Hindi": "उत्तराखंड",
+    "LGD_State_Code": "5"
+  },
+  {
+    "State_Name": "WEST BENGAL",
+    "State_Name_Hindi": "पश्चिम बंगाल",
+    "LGD_State_Code": "19"
+  }
+]
+
+
+
+
+
+//{
+//  "State_Name": "DAMAN & DIU",
+//  "State_Name_Hindi": "दमन और दीव",
+//  "LGD_State_Code": "25"
+//},

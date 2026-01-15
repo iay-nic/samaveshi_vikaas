@@ -1,0 +1,447 @@
+[
+
+  {
+    "EventID": 101,
+    "Eventname": "Other",
+    "CAMPAIGNS_Code": "PJAIACINAD",
+    "LeadMinistry": "Other",
+    "Startdate": "2023-04-15T00:00:00",
+    "Enddate": "2023-07-31T00:00:00",
+    "Janbhagidari": "Other"
+  },
+  {
+    "EventID": 101,
+    "Eventname": "Other",
+    "CAMPAIGNS_Code": "FLATDL",
+    "LeadMinistry": "Other",
+    "Startdate": "2023-04-15T00:00:00",
+    "Enddate": "2023-07-31T00:00:00",
+    "Janbhagidari": "Other"
+  },
+
+
+
+  {
+    "EventID": 33,
+    "Eventname": "Digitization of the training Content",
+    "CAMPAIGNS_Code": "FLATDL",
+    "LeadMinistry": "Ministry of Rural Development",
+    "Startdate": "2023-04-15T00:00:00",
+    "Enddate": "2023-07-31T00:00:00",
+    "Janbhagidari": "SHG members, other rural population"
+  },
+  {
+    "EventID": 35,
+    "Eventname": "Facilitate enrolment under PMSBY & PMJJBY scheme",
+    "CAMPAIGNS_Code": "FLATDL",
+    "LeadMinistry": "State Rural Livelihoods Mission and Banks",
+    "Startdate": "2023-02-02T00:00:00",
+    "Enddate": "2023-08-15T00:00:00",
+    "Janbhagidari": "SHG members"
+  },
+  {
+    "EventID": 34,
+    "Eventname": "Financial literacy awareness and training to SHG households",
+    "CAMPAIGNS_Code": "FLATDL",
+    "LeadMinistry": "State Rural Livelihoods Mission and Banks",
+    "Startdate": "2023-02-02T00:00:00",
+    "Enddate": "2023-08-15T00:00:00",
+    "Janbhagidari": "SHG members, other rural population"
+  },
+  {
+    "EventID": 32,
+    "Eventname": "Launch of 750 SAKSHAM Centres",
+    "CAMPAIGNS_Code": "FLATDL",
+    "LeadMinistry": "State Rural Livelihoods Mission",
+    "Startdate": "2023-01-02T00:00:00",
+    "Enddate": "2023-06-30T00:00:00",
+    "Janbhagidari": "SHG members, public representative, rural population"
+  },
+  {
+    "EventID": 31,
+    "Eventname": "Launch of FL campaign at District level",
+    "CAMPAIGNS_Code": "FLATDL",
+    "LeadMinistry": "State Rural Livelihoods Mission",
+    "Startdate": "2023-01-02T00:00:00",
+    "Enddate": "2023-03-31T00:00:00",
+    "Janbhagidari": "SHG members, public representative"
+  },
+  {
+    "EventID": 30,
+    "Eventname": "National launch of Financial Literacy Campaign",
+    "CAMPAIGNS_Code": "FLATDL",
+    "LeadMinistry": "Ministry of Rural Development and National Academy of RUDSETI",
+    "Startdate": "2023-01-11T00:00:00",
+    "Enddate": "2023-01-11T00:00:00",
+    "Janbhagidari": "SHG members"
+  },
+  {
+    "EventID": 101,
+    "Eventname": "Other",
+    "CAMPAIGNS_Code": "NFWSHGW",
+    "LeadMinistry": "Other",
+    "Startdate": "2023-02-11T00:00:00",
+    "Enddate": "2023-02-11T00:00:00",
+    "Janbhagidari": "Other"
+  },
+
+
+  {
+    "EventID": 8,
+    "Eventname": "Webinar on  Skill and capacity building of women farmers  in organic and natural farming",
+    "CAMPAIGNS_Code": "NFWSHGW",
+    "LeadMinistry": "Ministry of Agriculture & Farmers Welfare",
+    "Startdate": "2023-02-11T00:00:00",
+    "Enddate": "2023-02-11T00:00:00",
+    "Janbhagidari": "Approx. 440 (Progressive Women farmers/ members of FPOs/RCs/SHGs and Krishi Sakhis of N/SRLMs/ Women Agri-prenurs"
+  },
+  {
+    "EventID": 9,
+    "Eventname": "Webinar on  Skill and capacity building of women farmers  in organic and natural farming",
+    "CAMPAIGNS_Code": "NFWSHGW",
+    "LeadMinistry": "Ministry of Agriculture & Farmers Welfare",
+    "Startdate": "2023-03-02T00:00:00",
+    "Enddate": "2023-03-02T00:00:00",
+    "Janbhagidari": "Farmers/ Progressive Women farmers/ members of FPOs/RCs/SHGs and Krishi Sakhis of N/SRLMs/Women Agri-prenurs"
+  },
+  {
+    "EventID": 10,
+    "Eventname": "Webinar on  Skill and capacity building of women farmers  in organic and natural farming",
+    "CAMPAIGNS_Code": "NFWSHGW",
+    "LeadMinistry": "Ministry of Agriculture & Farmers Welfare",
+    "Startdate": "2023-03-10T00:00:00",
+    "Enddate": "2023-03-17T00:00:00",
+    "Janbhagidari": null
+  },
+  {
+    "EventID": 11,
+    "Eventname": "Webinar on  Skill and capacity building of women farmers  in organic and natural farming",
+    "CAMPAIGNS_Code": "NFWSHGW",
+    "LeadMinistry": "Ministry of Agriculture & Farmers Welfare",
+    "Startdate": "2023-03-24T00:00:00",
+    "Enddate": "2023-03-24T00:00:00",
+    "Janbhagidari": null
+  },
+
+  {
+    "EventID": 101,
+    "Eventname": "Other",
+    "CAMPAIGNS_Code": "PDTATGPL",
+    "LeadMinistry": "Other",
+    "Startdate": "2023-02-01T00:00:00",
+    "Enddate": "2023-08-15T00:00:00",
+    "Janbhagidari": "Other"
+  },
+
+
+
+
+
+
+
+
+  {
+    "EventID": 43,
+    "Eventname": "Deployment of 20000 SHG Members as BC Sakhi/Digipay Sakhi/Pay points",
+    "CAMPAIGNS_Code": "PDTATGPL",
+    "LeadMinistry": "State Rural Livelihoods Mission Banks,CSC, Indi Post Payment Banks and other Fintechs",
+    "Startdate": "2023-02-01T00:00:00",
+    "Enddate": "2023-08-15T00:00:00",
+    "Janbhagidari": "Banks/CSC/Fintechs/India Post Payment Bank/Corporate BC/BC Sakhi/Digipay Sakhi/Block Officials/SHG members/other villagers/ public representatives etc"
+  },
+  {
+    "EventID": 42,
+    "Eventname": "Facilitating 3 Crore Digital Transactions for 10000 Cr value at GP Level",
+    "CAMPAIGNS_Code": "PDTATGPL",
+    "LeadMinistry": "State Rural Livelihoods Mission",
+    "Startdate": "2023-02-01T00:00:00",
+    "Enddate": "2023-08-15T00:00:00",
+    "Janbhagidari": "Banks/CSC/Fintechs/India Post Payment Bank/Corporate BC/BC Sakhi/Digipay Sakhi/Block Officials/SHG members/other villagers/ public representatives etc"
+  },
+  {
+    "EventID": 40,
+    "Eventname": "National launch of Campaign for promoting Digital Transactions at GP Level",
+    "CAMPAIGNS_Code": "PDTATGPL",
+    "LeadMinistry": "Ministry of Rural Development and SRLM",
+    "Startdate": "2023-04-13T00:00:00",
+    "Enddate": "2023-04-14T00:00:00",
+    "Janbhagidari": "SHG members, Pvt Sector Banks, Fintechs, Corporate BCs etc"
+  },
+  {
+    "EventID": 41,
+    "Eventname": "Rollout of Awareness Campaign for promoting Digital Transactions in  50,000 Gram Panchayat",
+    "CAMPAIGNS_Code": "PDTATGPL",
+    "LeadMinistry": "State Rural Livelihoods Mission",
+    "Startdate": "2023-02-01T00:00:00",
+    "Enddate": "2023-08-15T00:00:00",
+    "Janbhagidari": "Banks/CSC/Fintechs/India Post Payment Bank/Corporate BC/BC Sakhi/Digipay Sakhi/Block Officials/SHG members/other villagers/ public representatives etc"
+  },
+
+
+  {
+    "EventID": 101,
+    "Eventname": "Other",
+    "CAMPAIGNS_Code": "SACUPMAYG",
+    "LeadMinistry": "Other",
+    "Startdate": "2023-05-01T00:00:00",
+    "Enddate": "2023-05-31T00:00:00",
+    "Janbhagidari": null
+  },
+
+
+
+
+  {
+    "EventID": 4,
+    "Eventname": "A week camp to saturate convergence and seed the data on awaas soft. The process may be continued for upcoming sanctioned houses",
+    "CAMPAIGNS_Code": "SACUPMAYG",
+    "LeadMinistry": "Ministry of Rural Development",
+    "Startdate": "2023-05-01T00:00:00",
+    "Enddate": "2023-05-31T00:00:00",
+    "Janbhagidari": null
+  },
+  {
+    "EventID": 2,
+    "Eventname": "Awareness march for dissemination of messages and information on convergence benefit under PMAY-G (all States/UTs)",
+    "CAMPAIGNS_Code": "SACUPMAYG",
+    "LeadMinistry": "Ministry of Rural Development",
+    "Startdate": "2023-04-01T00:00:00",
+    "Enddate": "2023-04-30T00:00:00",
+    "Janbhagidari": null
+  },
+  {
+    "EventID": 1,
+    "Eventname": "Launching event of AKAM 2.0 @Varanasi, UP",
+    "CAMPAIGNS_Code": "SACUPMAYG",
+    "LeadMinistry": "Ministry of Rural Development",
+    "Startdate": "2023-04-01T00:00:00",
+    "Enddate": "2023-04-01T00:00:00",
+    "Janbhagidari": null
+  },
+  {
+    "EventID": 3,
+    "Eventname": "Social media campaign and mid media activities to promote objective of AKAM 2.0",
+    "CAMPAIGNS_Code": "SACUPMAYG",
+    "LeadMinistry": "Ministry of Rural Development",
+    "Startdate": "2023-04-10T00:00:00",
+    "Enddate": "2023-04-15T00:00:00",
+    "Janbhagidari": null
+  },
+  {
+    "EventID": 7,
+    "Eventname": "Social media campaign and mid media activities to showcase achievement of AKAM 2.0",
+    "CAMPAIGNS_Code": "SACUPMAYG",
+    "LeadMinistry": "Ministry of Rural Development",
+    "Startdate": "2023-04-01T00:00:00",
+    "Enddate": "2023-04-15T00:00:00",
+    "Janbhagidari": null
+  },
+  {
+    "EventID": 6,
+    "Eventname": "State Event for Grih-Pravesh in selected States",
+    "CAMPAIGNS_Code": "SACUPMAYG",
+    "LeadMinistry": "Ministry of Rural Development",
+    "Startdate": "2023-07-01T00:00:00",
+    "Enddate": "2023-07-31T00:00:00",
+    "Janbhagidari": null
+  },
+  {
+    "EventID": 5,
+    "Eventname": "State/District event for felicitating/acknowledging GP/Block with maximum convergence",
+    "CAMPAIGNS_Code": "SACUPMAYG",
+    "LeadMinistry": "Ministry of Rural Development",
+    "Startdate": "2023-06-01T00:00:00",
+    "Enddate": "2023-06-30T00:00:00",
+    "Janbhagidari": null
+  },
+
+  {
+    "EventID": 101,
+    "Eventname": "Other",
+    "CAMPAIGNS_Code": "SMOFERWINTOSHGN",
+    "LeadMinistry": "Ministry of Rural Development",
+    "Startdate": "2023-04-17T00:00:00",
+    "Enddate": "2023-04-17T00:00:00",
+    "Janbhagidari": "Other"
+  },
+
+
+
+  {
+    "EventID": 44,
+    "Eventname": "Launch event",
+    "CAMPAIGNS_Code": "SMOFERWINTOSHGN",
+    "LeadMinistry": "Ministry of Rural Development",
+    "Startdate": "2023-04-17T00:00:00",
+    "Enddate": "2023-04-17T00:00:00",
+    "Janbhagidari": "SHG members, CSO partners"
+  },
+  {
+    "EventID": 46,
+    "Eventname": "Social mobilisation of left out eligible rural women by community resource persons (CRPs) and community institutions",
+    "CAMPAIGNS_Code": "SMOFERWINTOSHGN",
+    "LeadMinistry": "Ministry of Rural Development",
+    "Startdate": "2023-04-17T00:00:00",
+    "Enddate": "2023-05-31T00:00:00",
+    "Janbhagidari": "All staff of SRLMs, SHG members, CRPs, CSO partner organisations etc."
+  },
+
+
+  {
+    "EventID": 101,
+    "Eventname": "Other",
+    "CAMPAIGNS_Code": "SMSMH",
+    "LeadMinistry": "Other",
+    "Startdate": "2023-07-01T00:00:00",
+    "Enddate": "2023-08-30T00:00:00",
+    "Janbhagidari": null
+  },
+
+  {
+    "EventID": 29,
+    "Eventname": "Launch Event AKAM 2.0 Inclusive Development",
+    "CAMPAIGNS_Code": "SMSMH",
+    "LeadMinistry": "Ministry of Rural Development",
+    "Startdate": "2023-07-01T00:00:00",
+    "Enddate": "2023-08-30T00:00:00",
+    "Janbhagidari": null
+  },
+  {
+    "EventID": 28,
+    "Eventname": "National level event on SVAMITVA Scheme",
+    "CAMPAIGNS_Code": "SMSMH",
+    "LeadMinistry": "Ministry of Panchayati Raj",
+    "Startdate": "2023-07-01T00:00:00",
+    "Enddate": "2023-07-31T00:00:00",
+    "Janbhagidari": "Would be prepared before the event"
+  },
+  {
+    "EventID": 27,
+    "Eventname": "Regional Workshop on thematic areas of the SVAMITVA Scheme",
+    "CAMPAIGNS_Code": "SMSMH",
+    "LeadMinistry": "Ministry of Panchayati Raj",
+    "Startdate": "2023-07-01T00:00:00",
+    "Enddate": "2023-07-31T00:00:00",
+    "Janbhagidari": "Would be prepared before the event"
+  },
+  {
+    "EventID": 101,
+    "Eventname": "Other",
+    "CAMPAIGNS_Code": "SMSS",
+    "LeadMinistry": "Other",
+    "Startdate": "2023-03-01T00:00:00",
+    "Enddate": "2023-03-31T00:00:00",
+    "Janbhagidari": "Other"
+  },
+
+
+
+  {
+    "EventID": 20,
+    "Eventname": "Ayushman Bharat - Health and Wellness Centres (AB-HWCs) – Health Mela",
+    "CAMPAIGNS_Code": "SMSS",
+    "LeadMinistry": "Ministry of Rural Development",
+    "Startdate": "2023-03-01T00:00:00",
+    "Enddate": "2023-03-31T00:00:00",
+    "Janbhagidari": "Approx. 2.84 lakh* women benefitted"
+  },
+  {
+    "EventID": 21,
+    "Eventname": "Ayushman Bharat - Health and Wellness Centres (AB-HWCs) – Health Mela",
+    "CAMPAIGNS_Code": "SMSS",
+    "LeadMinistry": "Ministry of Rural Development",
+    "Startdate": "2023-04-01T00:00:00",
+    "Enddate": "2023-04-30T00:00:00",
+    "Janbhagidari": "Approx. 2.84 lakh* women benefitted"
+  },
+  {
+    "EventID": 22,
+    "Eventname": "Ayushman Bharat - Health and Wellness Centres (AB-HWCs) – Health Mela",
+    "CAMPAIGNS_Code": "SMSS",
+    "LeadMinistry": "Ministry of Rural Development",
+    "Startdate": "2023-05-01T00:00:00",
+    "Enddate": "2023-05-31T00:00:00",
+    "Janbhagidari": "Approx. 2.84 lakh* women benefitted"
+  },
+  {
+    "EventID": 23,
+    "Eventname": "Ayushman Bharat - Health and Wellness Centres (AB-HWCs) – Health Mela",
+    "CAMPAIGNS_Code": "SMSS",
+    "LeadMinistry": "Ministry of Rural Development",
+    "Startdate": "2023-06-01T00:00:00",
+    "Enddate": "2023-06-30T00:00:00",
+    "Janbhagidari": "Approx. 2.84 lakh* women benefitted"
+  },
+  {
+    "EventID": 24,
+    "Eventname": "Ayushman Bharat - Health and Wellness Centres (AB-HWCs) – Health Mela",
+    "CAMPAIGNS_Code": "SMSS",
+    "LeadMinistry": "Ministry of Rural Development",
+    "Startdate": "2023-07-01T00:00:00",
+    "Enddate": "2023-07-31T00:00:00",
+    "Janbhagidari": "Approx. 2.84 lakh* women benefitted"
+  },
+  {
+    "EventID": 25,
+    "Eventname": "Ayushman Bharat - Health and Wellness Centres (AB-HWCs) – Health Mela",
+    "CAMPAIGNS_Code": "SMSS",
+    "LeadMinistry": "Ministry of Rural Development",
+    "Startdate": "2023-08-01T00:00:00",
+    "Enddate": "2023-08-30T00:00:00",
+    "Janbhagidari": "Approx. 2.84 lakh* women benefitted"
+  },
+  {
+    "EventID": 15,
+    "Eventname": "Ayushman Bharat - Health and Wellness Centres (AB-HWCs) – Health Mela",
+    "CAMPAIGNS_Code": "SMSS",
+    "LeadMinistry": "Ministry of Rural Development",
+    "Startdate": "2023-02-14T00:00:00",
+    "Enddate": "2023-02-14T00:00:00",
+    "Janbhagidari": "Approx. 2.84 lakh* women benefitted"
+  },
+  {
+    "EventID": 16,
+    "Eventname": "Ayushman Bharat - Health and Wellness Centres (AB-HWCs) – Health Mela",
+    "CAMPAIGNS_Code": "SMSS",
+    "LeadMinistry": "Ministry of Rural Development",
+    "Startdate": "2023-02-14T00:00:00",
+    "Enddate": "2023-02-14T00:00:00",
+    "Janbhagidari": "Approx. 2.84 lakh* women benefitted"
+  },
+  {
+    "EventID": 17,
+    "Eventname": "Ayushman Bharat - Health and Wellness Centres (AB-HWCs) – Health Mela",
+    "CAMPAIGNS_Code": "SMSS",
+    "LeadMinistry": "Ministry of Rural Development",
+    "Startdate": "2023-02-14T00:00:00",
+    "Enddate": "2023-02-14T00:00:00",
+    "Janbhagidari": "Approx. 2.84 lakh* women benefitted"
+  },
+  {
+    "EventID": 18,
+    "Eventname": "Ayushman Bharat - Health and Wellness Centres (AB-HWCs) – Health Mela",
+    "CAMPAIGNS_Code": "SMSS",
+    "LeadMinistry": "Ministry of Rural Development",
+    "Startdate": "2023-01-01T00:00:00",
+    "Enddate": "2023-01-31T00:00:00",
+    "Janbhagidari": "Approx. 2.84 lakh* women benefitted"
+  },
+  {
+    "EventID": 19,
+    "Eventname": "Ayushman Bharat - Health and Wellness Centres (AB-HWCs) – Health Mela",
+    "CAMPAIGNS_Code": "SMSS",
+    "LeadMinistry": "Ministry of Rural Development",
+    "Startdate": "2023-02-01T00:00:00",
+    "Enddate": "2023-02-28T00:00:00",
+    "Janbhagidari": "Approx. 2.84 lakh* women benefitted"
+  },
+  {
+    "EventID": 101,
+    "Eventname": "Other",
+    "CAMPAIGNS_Code": "PDONR",
+    "LeadMinistry": "Other",
+    "Startdate": "2023-02-01T00:00:00",
+    "Enddate": "2023-02-28T00:00:00",
+    "Janbhagidari": "Other"
+  }
+]

@@ -1,0 +1,177 @@
+<resources xmlns:tools="http://schemas.android.com/tools">
+<!--    //Created by Ajit Ranjan on    16/05/2023_time 04:23P-->
+    <!--    <string name="app_name">Shajhe Kadam</string>-->
+    <string name="app_name">Samaveshi Vikaas</string>
+    <!--    <string name="app_name">Azadi Ka Amrit Mahotsav</string>-->
+    <!--    <string name="app_name_heading" translatable="false">Azadi Ka Amrit Mahotsav</string>-->
+    <!--    <string name="app_name_heading" translatable="false">Vikas ki Ore Shajhe Kadam</string>-->
+    <string name="app_name_heading" translatable="false">Samaveshi Vikaas</string>
+    <string name="NIC1">Hosted and Maintained by National Informatics Centre.</string>
+    <string name="login">Login</string>
+
+    <string name="send_otp" translatable="false">Send OTP</string>
+    <string name="reset">Reset</string>
+    <string name="loading_data">Loading Data</string>
+    <string name="enter_username">Please enter username</string>
+    <string name="enter_password">Please Enter Password</string>
+    <string name="enter_mobile">Please enter Mobile</string>
+    <string name="failure">Failure</string>
+    <string name="ok">OK</string>
+    <string name="version" translatable="false">Version:1.1</string>
+
+
+    <string name="citizen_login">Citizen Login</string>
+    <string name="lat_long" translatable="false">Lat-Long</string>
+    <string name="location_matched" translatable="false">This Location does not match with selected District</string>
+
+
+    <string name="testimon_chk" translatable="false">Testimonial and Captured Photo are Related.</string>
+    <string name="otp_head1" translatable="false">A four-digit one-time password(OTP) has been sent to your mobile number or email id.</string>
+    <string name="wrong_otp" translatable="false">Wrong OTP</string>
+    <string name="number_validation" translatable="false">Please enter 10 digit mobile number</string>
+    <string name="otp_validation" translatable="false">Please enter 4 digit OTP</string>
+    <string name="otp_head2" translatable="false">Please enter the OTP sent on your mobile number or email id.</string>
+
+    <!--    <string name="submit" translatable="false">Submit</string>-->
+
+
+    <string name="data_entry_login">Officer\'s Login</string>
+    <string name="upload_photo">Upload Photo/ Testimonial</string>
+    <string name="select_state">Please Select State*</string>
+    <string name="select_login_type" translatable="false">Please Select Login Type*</string>
+
+    <string name="select_district">Please Select District*</string>
+    <string name="select_block">Please Select Block*</string>
+    <string name="no_block" translatable="false">No Block</string>
+
+
+    <string name="data_district">District updated successfully!!</string>
+    <string name="data_block">Block updated successfully!!</string>
+
+
+    <string name="select_panchayat">Select Panchayat*</string>
+    <!--    <string name="select_scheme">Select Scheme*</string>-->
+    <string name="error">Error</string>
+    <string name="officer" translatable="false">Officer</string>
+    <string name="citizen" translatable="false">Citizen</string>
+
+    <string name="unable_process">Unable to process</string>
+    <string name="forget_pwd">Forget Password?</string>
+    <string name="add_remark">Photo Caption</string>
+    <string name="gallery">Choose from Gallery</string>
+    <string name="camera">Capture using Camera</string>
+    <string name="upload">Upload</string>
+    <string name="name">Please Enter Name</string>
+    <string name="email_id" translatable="false">Email*</string>
+    <string name="phone">Phone*</string>
+    <string name="submit">Submit</string>
+    <string name="enter_phone">Enter Your Phone Number</string>
+    <string name="otp_string">You\'ll get a code via SMS</string>
+    <string name="otp">OTP</string>
+    <string name="mobileNumber">Mobile Number*</string>
+
+
+    <string name="compress" >Compressing... </string>
+
+    <string name="start_date_first" translatable="false">Please Choose Start date first.</string>
+    <string name="login_mode" translatable="false">Login Mode.</string>
+    <string name="event_mode" translatable="false">Event Mode.</string>
+    <string name="event_mode2" translatable="false">Please Select Event Mode.</string>कृपया इवेंट मोड चुनें
+    <string name="event_details" translatable="false">Event Details</string>
+    <string name="event_details2" translatable="false">Please Enter  Event Details </string>
+    <string name="start_date" translatable="false">Please Select Event Start Date.</string>
+
+    <string name="end_date" translatable="false">Please Select Event End Date.</string>
+    <string name="event_end_date" translatable="false"> Event End Date.</string>
+    <string name="event_start_date" translatable="false">Event Start Date.</string>
+    <string name="janbhagedari" translatable="false">Jan Bhagidari</string>
+    <string name="janbhagedari2" translatable="false">Please Enter Jan Bhagidari in Number.</string>
+
+    <string name="reset_pin" translatable="false">Reset Pin  </string>
+    <string name="enter_confirm_pin" translatable="false">Please Enter Confirm Pin * </string>
+    <string name="pin" translatable="false">Please Create Pin*</string>
+    <string name="notmatched_pin" translatable="false">Confirm Pin Not Matched *</string>
+    <string name="please_confirm_pin" translatable="false">Please Enter Confirm Pin*</string>
+
+
+    <!--    <string name="capture_image">Please capture image or write testimonial</string>-->
+    <string name="capture_image">Please capture image</string>
+    <string name="email">Email*</string>
+    <string name="enter_email">Please enter email</string>
+    <string name="enter_otp">Please Enter OTP</string>
+    <string name="enter_otp_length" translatable="false">four-digit one-time password(OTP) </string>
+    <string name="rate" translatable="false">Rate this Campaign</string>
+
+
+    <string name="blink_eye_to_capture" translatable="false">Blink Your Eyes To Capture The Selfie</string>
+    <string name="upload_with_logo" translatable="false">Selfie on Eyeblink</string>
+    <string name="upload_video_succss" translatable="false">Video Uploaded Successfully </string>
+    <string name="upload_video_succss_not" translatable="false">Video not Uploaded</string>
+    <string name="upload_video" translatable="false">Upload Video</string>
+
+
+    <string name="capture_image_text">Capture Image for the Event/Campaign</string>
+    <string name="capture_video_text" translatable="false">Capture Video for the Event/Campaign</string>
+    <string name="write_testimonial_text">Write Testimonial/Feedback for the Event/Campaign</string>
+    <string name="invalid_number">Invalid Mobile Number</string>
+    <string name="invalid_email">Invalid Email</string>
+    <string name="delete">Delete Image</string>
+    <string name="delete_image">Are you sure you want to delete the image?</string>
+    <string name="success">Success</string>
+    <string name="success_msg">Data Successfully Uploaded</string>
+    <string name="choose_date">Choose Date of the event/activity</string>
+    <string name="testimonial">Testimonial</string>
+    <string name="cancel">Cancel</string>
+    <string name="username">Name*</string>
+    <string name="password">Password*</string>
+    <string name="exit">Exit App</string>
+    <string name="exit_message">Are you sure you want to close the app?</string>
+    <string name="choose_date_error">Choose date</string>
+    <string name="otp_sent">OTP successfully sent to the entered number!</string>
+    <string name="drawer_open">Open</string>
+    <string name="drawer_close">Close</string>
+    <string name="logout">Logout</string>
+    <string name="or">OR</string>
+    <string name="select_event">Please Select Event*</string>
+    <string name="select_event_type" translatable="false"> Please Select Event Type*</string>
+    <string name="select_campaigns" translatable="false">Please Select Campaign*</string>
+    <!--    <string name="select_event" translatable="false">Please Select Event*</string>-->
+
+
+    <string name="resend">Resend</string>
+    <string name="choose_language">Choose Language</string>
+    <string name="hindi">हिंदी</string>
+    <string name="english">English</string>
+    <string name="contact_us">Contact Us</string>
+    <string name="web_portal">Web Portal</string>
+    <string name="settings">Settings</string>
+    <string name="gps_settings">GPS settings</string>
+    <string name="gps_message">GPS is not enabled. Do you want to go to settings menu?</string>
+    <!--<string name="select_event_scheme">Select Scheme/Event</string>-->
+    <string name="location_message">Location cannot be retrieved. Please Switch on your GPS!!</string>
+    <string name="event">Event</string>
+    <string name="event_error">Work cannot be blank!</string>
+    <string name="guidelines">Guidelines</string>
+    <string name="select_work">Select Scheme*</string>
+    <string name="logout_txt">Are you sure, you want to logout?</string>
+    <string name="check_box_txt">Testimonial and captured Photo are Related.</string>
+    <!--    <string name="check_box_txt">प्रशंसापत्र और खींची गई तस्वीर संबंधित हैं.</string>-->
+    <string name="select_work_sub">Select Scheme*</string>
+    <string name="select_sub_event"> Please Select Sub Event*</string>
+    <string name="wrong_work_error">Invalid work</string>
+
+    <string name="fingerprint_auth_msg">Use your fingerprint to proceed</string>
+    <string name="create_pin">Create PIN</string>
+    <string name="enter_pin">Enter PIN</string>
+
+    <string name="confirm_pin">Confirm PIN</string>
+    <string name="set_pin">Set PIN</string>
+    <string name="pin_authentication">PIN Authentication</string>
+
+    <string name="four_digit_pin">Enter 4 Digit PIN</string>
+    <string name="pin_match_error">Both PIN should match</string>
+
+    <string name="invalid_pin">Invalid PIN</string>
+<!--    //Created by Ajit Ranjan on    16/05/2023_time 04:23P-->
+
+</resources>

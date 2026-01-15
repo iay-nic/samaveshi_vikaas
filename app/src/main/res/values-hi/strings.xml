@@ -1,0 +1,149 @@
+<resources xmlns:tools="http://schemas.android.com/tools">
+<!--    //Created by Ajit Ranjan on    16/05/2023_time 04:23P-->
+
+    <!--    <string name="app_name">गरीब कल्याण रोजगार अभियान</string>-->
+    <string name="app_name">समावेशी विकास</string>
+
+    <string name="app_name_heading" translatable="false">समावेशी विकास</string>
+    <string name="location_matched" translatable="false">यह स्थान चयनित जिले से मेल नहीं खाता है।</string>
+    <string name="lat_long" translatable="false">अक्षांश देशांतर</string>
+    <string name="otp_head1" translatable="false">आपके मोबाइल नंबर और ईमेल आईडी पर चार अंकों का वन-टाइम पासवर्ड (OTP) भेजा गया है।</string>
+<!--    <string name="otp_head2" translatable="false">कृपया अपना एसएमएस इनबॉक्स जांचें और ओटीपी दर्ज करें.</string>-->
+    <string name="otp_head2" translatable="false">कृपया अपने मोबाइल नंबर और ईमेल आईडी पर भेजे गए ओटीपी को दर्ज करेंं।</string>
+    <string name="send_otp" translatable="false">ओटीपी भेजे</string>
+    <string name="wrong_otp" translatable="false">गलत ओटीपी</string>
+    <string name="officer" translatable="false">अधिकारी</string>
+    <string name="citizen" translatable="false">नागरिक</string>
+    <string name="version" translatable="false">संस्करण:1.1</string>
+
+    <string name="testimon_chk" translatable="false">प्रशंसापत्र और खींची गई तस्वीर संबंधित हैं।</string>
+
+
+
+    <string name="NIC1">राष्ट्रीय सूचना विज्ञान केंद्र द्वारा होस्ट और अनुरक्षित</string>
+    <string name="select_login_type" translatable="false">लॉगिन प्रकार का चयन करें*</string>
+    <string name="select_campaigns" translatable="false">कृपया कैंपेन चुनें*</string>
+    <string name="login">लॉगिन</string>
+    <string name="reset">रीसेट</string>
+    <string name="loading_data">डेटा लोड हो रहा है</string>
+    <string name="enter_username">उपयोगकर्ता नाम दर्ज करें</string>
+    <string name="enter_password">कृपया पासवर्ड दर्ज करें</string>
+    <string name="enter_mobile">कृपया मोबाइल नंबर दर्ज करें</string>
+    <string name="failure">असफलता</string>
+    <string name="ok">ठीक </string>
+    <string name="citizen_login">नागरिक लॉगिन</string>
+    <string name="data_entry_login">डेटा प्रवेश लॉगिन</string>
+    <string name="upload_photo">अपलोड फोटो / प्रशंसापत्र</string>
+    <string name="select_state">कृपया राज्य चुनें*</string>
+    <string name="select_district">कृपया जिला चुनें*</string>
+    <string name="select_block">कृपया ब्लॉक चुनें*</string>
+    <string name="no_block" translatable="false">ब्लॉक नहीं है।</string>
+    <string name="select_panchayat">पंचायत चुनें</string>
+    <string name="select_scheme">योजना चुनें</string>
+    <string name="error">त्रुटि</string>
+    <string name="compress" >कम्प्रेसिंग हो रही है।</string>
+
+    <string name="blink_eye_to_capture" translatable="false">सेल्फी लेने के लिए आंखें झपकाएं</string>
+
+
+
+    <string name="unable_process">प्रोसेस करने में अक्षम</string>
+    <string name="forget_pwd">पासवर्ड भूल गए?</string>
+    <string name="add_remark">चित्र का शीर्षक </string>
+    <string name="gallery">गैलरी से चुनें</string>
+    <string name="camera">कैमरे का उपयोग करें</string>
+    <string name="upload">अपलोड</string>
+    <string name="name">कृपया नाम दर्ज करें</string>
+    <string name="phone">फ़ोन नंबर*</string>
+    <string name="submit">जमा करें</string>
+    <string name="enter_phone">अपना फ़ोन नंबर दर्ज करें</string>
+    <string name="otp_string">आपको एसएमएस के माध्यम से एक कोड प्राप्त होगा</string>
+    <string name="otp">OTP</string>
+    <string name="mobileNumber">मोबाइल नंबर*</string>
+<!--    <string name="capture_image">कृपया चित्र कैप्चर करें या प्रशंसापत्र लिखें</string>-->
+    <string name="capture_image">कृपया छवि कैप्चर करें</string>
+    <string name="email">ईमेल*</string>
+    <string name="enter_email">कृपया ईमेल दर्ज करें ।</string>
+    <string name="enter_otp">कृपया ओटीपी दर्ज करें ।</string>
+    <string name="number_validation" translatable="false">कृपया 10 अंकों का मोबाइल नंबर दर्ज करें ।</string>
+    <string name="otp_validation" translatable="false">कृपया 4 अंकों का ओटीपी नंबर दर्ज करें ।</string>
+    <string name="capture_image_text">कार्यक्रम की छवि को कैप्चर करें ।</string>
+    <string name="capture_video_text">कार्यक्रम की वीडियो को कैप्चर करें ।</string>
+    <string name="upload_with_logo" translatable="false">आँखमिचौनी पर सेल्फी</string>
+    <string name="write_testimonial_text">कार्यक्रम के लिए प्रशंसापत्र लिखें ।</string>
+
+    <string name="janbhagedari2" translatable="false">कृपया संख्या में जनभागीदारी दर्ज करें ।</string>
+    <string name="invalid_number">अमान्य मोबाइल नंबर</string>
+    <string name="invalid_email">अवैध ईमेल</string>
+    <string name="delete">चित्र हटाएं</string>
+    <string name="delete_image">क्या आप वाकई छवि को हटाना चाहते हैं?</string>
+    <string name="success">सफलता</string>
+    <string name="success_msg">डेटा सफलतापूर्वक अपलोड किया गया ।</string>
+    <string name="upload_video_succss">वीडियो सफलतापूर्वक अपलोड की गई ।</string>
+    <string name="choose_date">घटना की तिथि चुनें</string>
+    <string name="testimonial">गुणों का वर्ण-पत्र</string>
+    <string name="cancel">रद्द करें </string>
+    <string name="username">नाम*</string>
+    <string name="password">पासवर्ड*</string>
+    <string name="exit">निकास</string>
+    <string name="exit_message">क्या आप वाकई ऐप को बंद करना चाहते हैं?</string>
+    <string name="choose_date_error">तिथि चुनें</string>
+    <string name="otp_sent">OTP को सफलतापूर्वक दर्ज किए गए नंबर पर भेजा गया!</string>
+    <string name="drawer_open">Open</string>
+    <string name="drawer_close">Close</string>
+    <string name="logout">लॉग आउट</string>
+    <string name="or">या</string>
+
+    <string name="event_end_date" translatable="false">कार्यक्रम अंतिम तिथि ।</string>
+    <string name="event_start_date" translatable="false">कार्यक्रम आरंभ तिथि ।</string>
+
+    <string name="start_date_first" translatable="false">कृपया पहले आरंभ तिथि चुनें ।</string>
+    <string name="start_date" translatable="false">कृपया कार्यक्रम आरंभ करने की तिथि चुनें ।</string>
+    <string name="event_details" translatable="false">कार्यक्रम की जानकारी </string>
+    <string name="event_details2" translatable="false"> कृपया  विवरण दर्ज करें </string>
+    <string name="janbhagedari" translatable="false">जन भागीदारी </string>
+    <string name="end_date" translatable="false">कृपया कार्यक्रम अंतिम करने की तिथि चुनें ।</string>
+    <string name="login_mode" translatable="false">लॉगिन मोड ।</string>
+    <string name="event_mode" translatable="false"> इवेंट मोड</string>
+    <string name="event_mode2" translatable="false">कृपया इवेंट मोड चुनें ।</string>
+
+
+
+
+
+    <string name="select_event">कृपया ईवेंट चुने*</string>
+    <string name="select_sub_event"> कृपया उप इवेंट चुनें*</string>
+    <string name="select_event_type" translatable="false">कृपया इवेंट का प्रकार चुनें*</string>
+    <string name="resend">पुन: भेजें</string>
+    <string name="choose_language">भाषा चुनिए</string>
+    <string name="hindi">हिंदी</string>
+    <string name="english">English</string>
+    <string name="contact_us">हमसे संपर्क करें</string>
+    <string name="web_portal">वेब पोर्टल</string>
+    <string name="settings">सेटिंग्स</string>
+    <string name="gps_settings">जीपीएस सेटिंग्स</string>
+    <string name="gps_message">जीपीएस सक्षम नहीं है क्या आप सेटिंग मेन्यू पर जाना चाहते हैं।</string>
+    <!--<string name="select_event_scheme">योजना/ईवेंट चुनें</string>-->
+    <string name="location_message">स्थान पुनर्प्राप्त नहीं किया जा सकता है। कृपया अपने जीपीएस पर स्विच करें !!</string>
+    <string name="event">ईवेंट</string>
+    <string name="event_error">कृपया ईवेंट चुने*</string>
+    <string name="guidelines">दिशानिर्देश</string>
+    <string name="rate" translatable="false"> कृपया कैंपेन का मूल्यांकन करें</string>
+    <string name="select_work">योजना का चयन करेंं*</string>
+    <string name="logout_txt">क्या आप लॉग आउट करना चाहते हैं?</string>
+    <string name="check_box_txt">प्रशंसापत्र और फोटो आपस में संबंधित हैं।</string>
+    <string name="select_work_sub">योजना का चयन करें</string>
+
+    <string name="fingerprint_auth_msg">फ़िंगरप्रिंट का उपयोग करें</string>
+    <string name="create_pin">पिन बनाएं</string>
+    <string name="enter_pin">पिन दर्ज करें</string>
+    <string name="confirm_pin">पिन की पुष्टि करें</string>
+
+    <string name="set_pin">पिन सेट करें</string>
+    <string name="pin_authentication">पिन प्रमाणीकरण</string>
+
+    <string name="four_digit_pin">4 अंकों का पिन दर्ज करें</string>
+    <string name="pin_match_error">दोनों पिन का मिलान होना चाहिए</string>
+    <string name="invalid_pin">अमान्य पिन</string>
+
+</resources>
